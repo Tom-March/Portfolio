@@ -1,0 +1,362 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.cisco.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "5",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.cisco.com/ after:2023-08-10 before:2024-08-10",
+        "count": 5,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.176327,
+    "formattedSearchTime": "0.18",
+    "totalResults": "5",
+    "formattedTotalResults": "5"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Securing the LLM Stack - Cisco Blogs",
+      "htmlTitle": "Securing the LLM Stack - Cisco Blogs",
+      "link": "https://blogs.cisco.com/learning/securing-the-llm-stack",
+      "displayLink": "blogs.cisco.com",
+      "snippet": "Mar 26, 2024 ... What is the LLM Stack? \u00b7 Vectorizing Data and Security \u00b7 Indexing and Storage of Embeddings \u00b7 Orchestration Libraries and Frameworks like LangChain \u00b7 AI Front-end\u00a0...",
+      "htmlSnippet": "Mar 26, 2024 <b>...</b> What is the LLM Stack? &middot; Vectorizing Data and Security &middot; Indexing and Storage of Embeddings &middot; Orchestration Libraries and Frameworks like <b>LangChain</b> &middot; AI Front-end&nbsp;...",
+      "formattedUrl": "https://blogs.cisco.com/learning/securing-the-llm-stack",
+      "htmlFormattedUrl": "https://blogs.cisco.com/learning/securing-the-llm-stack",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRimywuZ28Kdw5uMgotde-NjgCLD8FGGExvpNxQ0jUqmBnSZdtbEdX9PHU&s",
+            "width": "312",
+            "height": "162"
+          }
+        ],
+        "metatags": [
+          {
+            "wordcount": "1835",
+            "og:image": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/03/Securing-the-LLM-Stack_Omar-Santos-scaled.jpg",
+            "article:published_time": "2024-03-26T20:38:44+00:00",
+            "og:image:width": "2560",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Cisco Blogs",
+            "twitter:label1": "Written by",
+            "twitter:label2": "Est. reading time",
+            "og:image:type": "image/jpeg",
+            "msapplication-tileimage": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/09/cropped-Cisco-logo-thumb-sky-blue-300x300.jpg",
+            "og:description": "Learn how to secure AI and Large Language Model (LLM) technologies.",
+            "twitter:creator": "@santosomar",
+            "twitter:data1": "Omar Santos",
+            "twitter:data2": "9 minutes",
+            "article:modified_time": "2025-01-14T21:30:05+00:00",
+            "article:category": "Learning",
+            "og:type": "article",
+            "twitter:title": "Securing the LLM Stack",
+            "author": "Omar Santos",
+            "og:title": "Securing the LLM Stack",
+            "og:image:height": "1329",
+            "blogspostdate": "2024-03-26 13:38:44",
+            "blogsposttags": "artificial-intelligence,cybersecurity,featured,llm,security-for-ai",
+            "viewport": "width=device-width, initial-scale=1",
+            "prioritynarrativelist\"": "None",
+            "blogspostcat": "Learning",
+            "blogspostauthor": "Omar Santos",
+            "og:locale": "en_US",
+            "readtime": "440",
+            "og:url": "https://blogs.cisco.com/learning/securing-the-llm-stack"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/03/Securing-the-LLM-Stack_Omar-Santos-scaled.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Using the Power of Artificial Intelligence to Augment Network ...",
+      "htmlTitle": "Using the Power of Artificial Intelligence to Augment Network ...",
+      "link": "https://blogs.cisco.com/developer/using-the-power-of-artificial-intelligence-to-augment-network-automation",
+      "displayLink": "blogs.cisco.com",
+      "snippet": "Mar 6, 2024 ... ... LangChain, Streamlit, and, of course, Cisco pyATS. It's a reflection on how ... langchain-openai langchain-community ... # Install Streamlit, the web\u00a0...",
+      "htmlSnippet": "Mar 6, 2024 <b>...</b> ... <b>LangChain</b>, Streamlit, and, of course, Cisco pyATS. It&#39;s a reflection on how ... <b>langchain</b>-openai <b>langchain</b>-community ... # Install Streamlit, the web&nbsp;...",
+      "formattedUrl": "https://blogs.cisco.com/.../using-the-power-of-artificial-intelligence-to-aug...",
+      "htmlFormattedUrl": "https://blogs.cisco.com/.../using-the-power-of-artificial-intelligence-to-aug...",
+      "pagemap": {
+        "hcard": [
+          {
+            "fn": "Gilmar Jaimes"
+          }
+        ],
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnxFGWvzZv2_UL3sVzC_uq7gzV6klq-58PxEC4Hq8Be2kc-hPRM0xafzfF&s",
+            "width": "316",
+            "height": "159"
+          }
+        ],
+        "metatags": [
+          {
+            "wordcount": "1966",
+            "og:image": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/03/AI-in-network-operations-featured-scaled.jpeg",
+            "article:published_time": "2024-03-06T17:25:28+00:00",
+            "og:image:width": "2560",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Cisco Blogs",
+            "twitter:label1": "Written by",
+            "twitter:label2": "Est. reading time",
+            "og:image:type": "image/jpeg",
+            "msapplication-tileimage": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/09/cropped-Cisco-logo-thumb-sky-blue-300x300.jpg",
+            "og:description": "The integration of artificial intelligence into network operations has opened up unprecedented possibilities for greater levels of efficiency, predictive analysis, and decision-making capabilities. Get a glimpse into the future of network operation, with practical knowledge on harnessing the power of AI to augment the capabilities of network automation, and highlighting the use of Docker, LangChain, Streamlit, and, Cisco pyATS.",
+            "twitter:creator": "@John_Capobianco",
+            "twitter:data1": "John Capobianco",
+            "twitter:data2": "10 minutes",
+            "article:modified_time": "2024-06-25T15:05:38+00:00",
+            "article:category": "Developer",
+            "og:type": "article",
+            "twitter:title": "Using the Power of Artificial Intelligence to Augment Network Automation",
+            "author": "John Capobianco",
+            "og:title": "Using the Power of Artificial Intelligence to Augment Network Automation",
+            "og:image:height": "1293",
+            "blogspostdate": "2024-03-06 09:25:28",
+            "blogsposttags": "ai-developer,artificial-intelligence,network-automation",
+            "viewport": "width=device-width, initial-scale=1",
+            "prioritynarrativelist\"": "None",
+            "blogspostcat": "Developer",
+            "blogspostauthor": "John Capobianco",
+            "twitter:description": "The integration of artificial intelligence into network operations has opened up unprecedented possibilities for greater levels of efficiency, predictive analysis, and decision-making capabilities. Get a glimpse into the future of network operation, with practical knowledge on harnessing the power of AI to augment the capabilities of network automation, and highlighting the use of Docker, LangChain, Streamlit, and, Cisco pyATS.",
+            "og:locale": "en_US",
+            "readtime": "471",
+            "og:url": "https://blogs.cisco.com/developer/using-the-power-of-artificial-intelligence-to-augment-network-automation"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/03/AI-in-network-operations-featured-scaled.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Enabling Network Engineering Skills in an AI World - Cisco Blogs",
+      "htmlTitle": "Enabling Network Engineering Skills in an AI World - Cisco Blogs",
+      "link": "https://blogs.cisco.com/learning/enabling-network-engineering-skills-in-an-ai-world",
+      "displayLink": "blogs.cisco.com",
+      "snippet": "Feb 27, 2024 ... ... Langchain, ChromaDB, and Streamlit. Along with these fundamental tutorials, Cisco U. offers courses and learning paths that provide a personalized learning\u00a0...",
+      "htmlSnippet": "Feb 27, 2024 <b>...</b> ... <b>Langchain</b>, ChromaDB, and Streamlit. Along with these fundamental tutorials, Cisco U. offers courses and learning paths that provide a personalized learning&nbsp;...",
+      "formattedUrl": "https://blogs.cisco.com/.../enabling-network-engineering-skills-in-an-ai-wor...",
+      "htmlFormattedUrl": "https://blogs.cisco.com/.../enabling-network-engineering-skills-in-an-ai-wor...",
+      "pagemap": {
+        "hcard": [
+          {
+            "fn": "Verlaine_Devnet"
+          },
+          {
+            "fn": "Neschay",
+            "nickname": "Neschay"
+          },
+          {
+            "fn": "Deepak Kumar"
+          },
+          {
+            "fn": "George Hanson"
+          },
+          {
+            "fn": "Gilmar Jaimes"
+          },
+          {
+            "fn": "T Nguyen"
+          },
+          {
+            "fn": "Anh Tu Nguyen"
+          },
+          {
+            "fn": "Mike Newton"
+          },
+          {
+            "fn": "peter mckenzie"
+          },
+          {
+            "fn": "Philip Carter"
+          }
+        ],
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6DEFgKIxiOjRl6vHvIjHOYnybnwscqaEAg1QFBnlkuDtRxGBULeKmKv8&s",
+            "width": "312",
+            "height": "162"
+          }
+        ],
+        "metatags": [
+          {
+            "wordcount": "659",
+            "og:image": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/02/108-scaled.jpg",
+            "article:published_time": "2024-02-27T20:17:06+00:00",
+            "og:image:width": "2560",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Cisco Blogs",
+            "twitter:label1": "Written by",
+            "twitter:label2": "Est. reading time",
+            "og:image:type": "image/jpeg",
+            "msapplication-tileimage": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/09/cropped-Cisco-logo-thumb-sky-blue-300x300.jpg",
+            "og:description": "Cisco Learning & Certifications provides continuous upskilling opportunities as organizations look to AI\u2019s transformative capabilities for a more productive and growth-enabled future. Get started on new learning opportunities today.",
+            "twitter:creator": "@par_merat",
+            "twitter:data1": "Par Merat",
+            "twitter:data2": "3 minutes",
+            "article:modified_time": "2024-04-04T21:05:02+00:00",
+            "article:category": "Learning",
+            "og:type": "article",
+            "author": "Par Merat",
+            "og:title": "Enabling Network Engineering Skills in an AI World",
+            "og:image:height": "1329",
+            "blogspostdate": "2024-02-27 12:17:06",
+            "blogsposttags": "artificial-intelligence,cisco-certifications,cisco-u,network-assurance",
+            "viewport": "width=device-width, initial-scale=1",
+            "prioritynarrativelist\"": "None",
+            "blogspostcat": "Learning",
+            "blogspostauthor": "Par Merat",
+            "og:locale": "en_US",
+            "readtime": "158",
+            "og:url": "https://blogs.cisco.com/learning/enabling-network-engineering-skills-in-an-ai-world"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/02/108-scaled.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Maximize Managed Services: Cisco ThousandEyes Drives MSPs ...",
+      "htmlTitle": "Maximize Managed Services: Cisco ThousandEyes Drives MSPs ...",
+      "link": "https://blogs.cisco.com/partner/maximize-managed-services-cisco-thousandeyes-drives-msps-towards-outstanding-client-experiences",
+      "displayLink": "blogs.cisco.com",
+      "snippet": "Apr 12, 2024 ... It's often like searching for a \u201cneedle in a haystack.\u201d The troubleshooting journey to uncover the underlying cause of the IT infrastructure related issues\u00a0...",
+      "htmlSnippet": "Apr 12, 2024 <b>...</b> It&#39;s often like searching for a \u201cneedle in a <b>haystack</b>.\u201d The troubleshooting journey to uncover the underlying cause of the IT infrastructure related issues&nbsp;...",
+      "formattedUrl": "https://blogs.cisco.com/.../maximize-managed-services-cisco-thousandeyes-...",
+      "htmlFormattedUrl": "https://blogs.cisco.com/.../maximize-managed-services-cisco-thousandeyes-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhcsSyxgA_syCo8s-eXez9fmMZxas3VH0zxynUOudPa8VBb3Z1hZo3pPjB&s",
+            "width": "275",
+            "height": "183"
+          }
+        ],
+        "metatags": [
+          {
+            "wordcount": "1562",
+            "og:image": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/04/AR57724.jpg",
+            "article:published_time": "2024-04-12T15:00:37+00:00",
+            "og:image:width": "1280",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Cisco Blogs",
+            "twitter:label1": "Written by",
+            "twitter:label2": "Est. reading time",
+            "og:image:type": "image/jpeg",
+            "msapplication-tileimage": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/09/cropped-Cisco-logo-thumb-sky-blue-300x300.jpg",
+            "og:description": "ThousandEyes enhances organizational capability to deliver high-quality digital services through valuable insights and analytics, which strengthen network management capabilities and facilitate more effective decision-making and issue resolution.",
+            "twitter:data1": "Nathaniel Hang",
+            "twitter:data2": "7 minutes",
+            "article:modified_time": "2024-04-15T17:19:28+00:00",
+            "article:category": "Partner",
+            "og:type": "article",
+            "author": "Nathaniel Hang",
+            "og:title": "Maximize Managed Services: Cisco ThousandEyes Drives MSPs Towards Outstanding Client Experiences\u00a0",
+            "og:image:height": "853",
+            "blogspostdate": "2024-04-12 08:00:37",
+            "blogsposttags": "gomanaged,cisco-managed-services,cisco-partners,cisco-thousandeyes,digital-experience-assurance-dxa,featured,managed-service-provider",
+            "viewport": "width=device-width, initial-scale=1",
+            "prioritynarrativelist\"": "None",
+            "blogspostcat": "Partner",
+            "blogspostauthor": "Nathaniel Hang",
+            "og:locale": "en_US",
+            "readtime": "374",
+            "og:url": "https://blogs.cisco.com/partner/maximize-managed-services-cisco-thousandeyes-drives-msps-towards-outstanding-client-experiences"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/04/AR57724.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "The myth of the long-tail vulnerability - Cisco Blogs",
+      "htmlTitle": "The myth of the long-tail vulnerability - Cisco Blogs",
+      "link": "https://blogs.cisco.com/security/the-myth-of-the-long-tail-vulnerability",
+      "displayLink": "blogs.cisco.com",
+      "snippet": "Oct 30, 2023 ... It only takes one. Finding that one vulnerable, public-facing system at an organization is a needle-in-a-haystack operation for attackers, requiring regular\u00a0...",
+      "htmlSnippet": "Oct 30, 2023 <b>...</b> It only takes one. Finding that one vulnerable, public-facing system at an organization is a needle-in-a-<b>haystack</b> operation for attackers, requiring regular&nbsp;...",
+      "formattedUrl": "https://blogs.cisco.com/security/the-myth-of-the-long-tail-vulnerability",
+      "htmlFormattedUrl": "https://blogs.cisco.com/security/the-myth-of-the-long-tail-vulnerability",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTigdrJhWvNGE8WPyTWqpjp_2rGv5rOGdDfhwA5rt_cFPbh54yNOF4vLs&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "metatags": [
+          {
+            "wordcount": "1526",
+            "og:image": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2023/10/NCSAM_myth_longtail_blog_graphic_1200x628.png",
+            "article:published_time": "2023-10-30T12:00:35+00:00",
+            "og:image:width": "1200",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Cisco Blogs",
+            "twitter:label1": "Written by",
+            "twitter:label2": "Est. reading time",
+            "og:image:type": "image/png",
+            "msapplication-tileimage": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2024/09/cropped-Cisco-logo-thumb-sky-blue-300x300.jpg",
+            "og:description": "A long tail distribution of exploit attempts sounds reasonable. But is this how exploitation attempts really play out? Do attackers abandon exploits after a certain stage? To answer these questions, we\u2019ll look at Snort data from Cisco Secure Firewall.",
+            "twitter:data1": "Ben Nahorney",
+            "twitter:data2": "9 minutes",
+            "article:modified_time": "2024-06-05T10:34:06+00:00",
+            "article:category": "Security",
+            "og:type": "article",
+            "author": "Ben Nahorney",
+            "og:title": "The myth of the long-tail vulnerability",
+            "og:image:height": "628",
+            "blogspostdate": "2023-10-30 05:00:35",
+            "blogsposttags": "cisco-secure-firewall,exploits,featured,snort,vulnerability-assessment",
+            "viewport": "width=device-width, initial-scale=1",
+            "prioritynarrativelist\"": "None",
+            "blogspostcat": "Security",
+            "blogspostauthor": "Ben Nahorney",
+            "og:locale": "en_US",
+            "readtime": "366",
+            "og:url": "https://blogs.cisco.com/security/the-myth-of-the-long-tail-vulnerability"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/blogs-images-new/ciscoblogs/1/2023/10/NCSAM_myth_longtail_blog_graphic_1200x628.png"
+          }
+        ]
+      }
+    }
+  ]
+}

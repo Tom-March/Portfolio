@@ -1,0 +1,392 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://techcommunity.microsoft.com/t5/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "15",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://techcommunity.microsoft.com/t5/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://techcommunity.microsoft.com/t5/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "15",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://techcommunity.microsoft.com/t5/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.285902,
+    "formattedSearchTime": "0.29",
+    "totalResults": "15",
+    "formattedTotalResults": "15"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Create an Azure OpenAI, LangChain, ChromaDB, and Chainlit chat ...",
+      "htmlTitle": "Create an Azure OpenAI, <b>LangChain</b>, ChromaDB, and Chainlit chat ...",
+      "link": "https://techcommunity.microsoft.com/t5/fasttrack-for-azure/create-an-azure-openai-langchain-chromadb-and-chainlit-chat-app/bc-p/4028226/highlight/true",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "May 7, 2024 ... This sample shows how to create two AKS-hosted chat applications that use OpenAI, LangChain, ChromaDB, and Chainlit using Python and deploy them to an AKS.",
+      "htmlSnippet": "May 7, 2024 <b>...</b> This sample shows how to create two AKS-hosted chat applications that use OpenAI, <b>LangChain</b>, ChromaDB, and Chainlit using Python and deploy them to an AKS.",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/fasttrack...langchain.../true",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/fasttrack...<b>langchain</b>.../true",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MDI0MDcwLTU0MDExMWk0RkI1M0YwNTY0QkQzNUNF?revision=7",
+            "next-head-count": "26",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:width": "862",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "article:modified_time": "2024-05-07T05:36:43.762-07:00",
+            "viewport": "width=device-width",
+            "og:title": "Create an Azure OpenAI, LangChain, ChromaDB, and Chainlit chat app in AKS using Terraform | Microsoft Community Hub",
+            "og:image:height": "853",
+            "og:url": "https://techcommunity.microsoft.com/blog/fasttrackforazureblog/create-an-azure-openai-langchain-chromadb-and-chainlit-chat-app-in-aks-using-ter/4024070",
+            "og:description": "This sample shows how to create two AKS-hosted chat applications that use OpenAI, LangChain, ChromaDB, and Chainlit using Python and deploy them to an AKS..."
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MDI0MDcwLTU0MDExMWk0RkI1M0YwNTY0QkQzNUNF?revision=7"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Expanding the Azure AI Model Inference API: Integrating Azure AI ...",
+      "htmlTitle": "Expanding the Azure AI Model Inference API: Integrating Azure AI ...",
+      "link": "https://techcommunity.microsoft.com/t5/ai-machine-learning-blog/expanding-the-azure-ai-model-inference-api-integrating-azure-ai/ba-p/4212883",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "Aug 8, 2024 ... These SDKs can be integrated with LLM App development tools such as prompt flow, LangChain, and Semantic Kernel. ... llama-index-embeddings-azure-inference\u00a0...",
+      "htmlSnippet": "Aug 8, 2024 <b>...</b> These SDKs can be integrated with LLM App development tools such as prompt flow, <b>LangChain</b>, and Semantic Kernel. ... <b>llama-index</b>-embeddings-azure-inference&nbsp;...",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/ai-machine.../4212883",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/ai-machine.../4212883",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MjEyODgzLTYwNzYzMWlBNDEzMDc3RUJEQjY5Njkx?revision=5",
+            "next-head-count": "28",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:width": "975",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "article:modified_time": "2024-08-07T11:01:05.862-07:00",
+            "viewport": "width=device-width",
+            "og:title": "Expanding the Azure AI Model Inference API: Integrating Azure AI into Your Development Environment | Microsoft Community Hub",
+            "og:image:height": "291",
+            "og:url": "https://techcommunity.microsoft.com/blog/aiplatformblog/expanding-the-azure-ai-model-inference-api-integrating-azure-ai-into-your-develo/4212883",
+            "og:description": "Discover how the latest updates to the Azure AI model inference API and SDKs can revolutionize your AI development experience by integrating seamlessly with..."
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MjEyODgzLTYwNzYzMWlBNDEzMDc3RUJEQjY5Njkx?revision=5"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Build apps with advanced RAG using Azure AI Search and ...",
+      "htmlTitle": "Build apps with advanced RAG using Azure AI Search and ...",
+      "link": "https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/advanced-rag-with-azure-ai-search-and-llamaindex/ba-p/4115007",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "Apr 16, 2024 ... I was wondering whether Microsoft's strategy to integrate frameworks such as Llama Index or Langchain is primarily aimed at being developer-friendly, or if\u00a0...",
+      "htmlSnippet": "Apr 16, 2024 <b>...</b> I was wondering whether Microsoft&#39;s strategy to integrate frameworks such as <b>Llama Index</b> or <b>Langchain</b> is primarily aimed at being developer-friendly, or if&nbsp;...",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/ai...llamaindex/ba.../4115007",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/ai...<b>llamaindex</b>/ba.../4115007",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTE1MDA3LTU3MTcxNGlGNzMzNzg1MDRBRjNBNUQy?revision=9",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:alt": "BuildAppswithAdvancedRAG.png",
+            "og:image:width": "2128",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "og:title": "Build apps with advanced RAG using Azure AI Search and LlamaIndex",
+            "og:image:height": "1202",
+            "og:description": "In this post, we will focus on the pre-retrieval and retrieval stages. We will show you how to use LlamaIndex in pre-retrieval for query transformations and...",
+            "next-head-count": "28",
+            "article:modified_time": "2024-11-21T11:45:00.802-08:00",
+            "viewport": "width=device-width",
+            "og:url": "https://techcommunity.microsoft.com/blog/azure-ai-services-blog/advanced-rag-with-azure-ai-search-and-llamaindex/4115007"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTE1MDA3LTU3MTcxNGlGNzMzNzg1MDRBRjNBNUQy?revision=9"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Create Your First Visual Agent Using AOAI and AI Search",
+      "htmlTitle": "Create Your First Visual Agent Using AOAI and AI Search",
+      "link": "https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/create-your-first-visual-agent-using-aoai-and-ai-search-search/ba-p/4175291",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "Jun 25, 2024 ... Search Product Catalog Images Using Azure Search and OpenAI with Langchain. In the ever-evolving landscape of retail, businesses are continually seeking\u00a0...",
+      "htmlSnippet": "Jun 25, 2024 <b>...</b> Search Product Catalog Images Using Azure Search and OpenAI with <b>Langchain</b>. In the ever-evolving landscape of retail, businesses are continually seeking&nbsp;...",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/ai-azure-ai.../4175291",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/ai-azure-ai.../4175291",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTc1MjkxLTU5NDU3Mmk0MDUwM0ZENzM0RDI5MTYz?revision=3",
+            "next-head-count": "30",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:width": "504",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "article:modified_time": "2024-06-30T20:38:46.238-07:00",
+            "viewport": "width=device-width",
+            "og:title": "Create Your First Visual Agent Using AOAI and AI Search",
+            "og:image:height": "698",
+            "og:url": "https://techcommunity.microsoft.com/blog/azure-ai-services-blog/create-your-first-visual-fashion-agent-using-aoai-and-ai-search---search-product/4175291",
+            "og:description": "Create Your First Visual Agent Using AOAI and AI Search"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTc1MjkxLTU5NDU3Mmk0MDUwM0ZENzM0RDI5MTYz?revision=3"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Demystifying Azure Open AI for App developers",
+      "htmlTitle": "Demystifying Azure Open AI for App developers",
+      "link": "https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/demystifying-azure-open-ai-for-app-developers/ba-p/4124867",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "Apr 29, 2024 ... LangChain is modular and supports both Python and JavaScript/TypeScript. It ... microsoft/semantic-kernel (github.com). Vector DB. Vectors and Embeddings.",
+      "htmlSnippet": "Apr 29, 2024 <b>...</b> <b>LangChain</b> is modular and supports both Python and JavaScript/TypeScript. It ... <b>microsoft/semantic-kernel</b> (github.com). Vector DB. Vectors and Embeddings.",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/ai-azure-ai...ai.../4124867",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/ai-azure-ai...ai.../4124867",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTI0ODY3LTU3NDk1NGk1Q0M3NzczOUYzQUMwM0JB?revision=13",
+            "next-head-count": "28",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:width": "739",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "article:modified_time": "2024-04-29T11:09:50.079-07:00",
+            "viewport": "width=device-width",
+            "og:title": "Demystifying Azure Open AI for App developers",
+            "og:image:height": "416",
+            "og:url": "https://techcommunity.microsoft.com/blog/azure-ai-services-blog/demystifying-azure-open-ai-for-app-developers/4124867",
+            "og:description": "Quickly understand Azure Open AI concepts for Application developers with limited understanding of AI Open AI."
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTI0ODY3LTU3NDk1NGk1Q0M3NzczOUYzQUMwM0JB?revision=13"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "AI21 Jamba-Instruct launches on Azure AI Models-as-a-Service",
+      "htmlTitle": "AI21 Jamba-Instruct launches on Azure AI Models-as-a-Service",
+      "link": "https://techcommunity.microsoft.com/t5/ai-ai-platform-blog/ai21-jamba-instruct-launches-on-azure-ai-models-as-a-service/ba-p/4170102",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "Jun 21, 2024 ... ... LangChain, and AI21's Azure client. Based on information from AI21, Jamba-Instruct is their most recent and powerful model to date. With the production\u00a0...",
+      "htmlSnippet": "Jun 21, 2024 <b>...</b> ... <b>LangChain</b>, and AI21&#39;s Azure client. Based on information from AI21, Jamba-Instruct is their most recent and powerful model to date. With the production&nbsp;...",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/ai-ai...blog/.../4170102",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/ai-ai...blog/.../4170102",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTcwMTAyLTU5MzQxOGk4RkM1QTgwRUU0Nzk3QTk3?revision=13",
+            "next-head-count": "28",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:width": "1600",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "article:modified_time": "2024-06-21T09:06:04.160-07:00",
+            "viewport": "width=device-width",
+            "og:title": "AI21 Jamba-Instruct launches on Azure AI Models-as-a-Service",
+            "og:image:height": "768",
+            "og:url": "https://techcommunity.microsoft.com/blog/aiplatformblog/ai21-jamba-instruct-launches-on-azure-ai-models-as-a-service/4170102",
+            "og:description": "Unlock the potential of generative AI with Azure AI's Models-as-a-service, featuring AI21's Jamba-Instruct model. Experience great performance and efficiency..."
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTcwMTAyLTU5MzQxOGk4RkM1QTgwRUU0Nzk3QTk3?revision=13"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Transform RAG and Search with Azure AI Document Intelligence",
+      "htmlTitle": "Transform RAG and Search with Azure AI Document Intelligence",
+      "link": "https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/elevating-rag-and-search-the-synergy-of-azure-ai-document/ba-p/4006348",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "Dec 14, 2023 ... This cookbook shows a simple demo for RAG pattern with Azure AI Document Intelligence as document loader and Azure Search as retriever in Langchain. This\u00a0...",
+      "htmlSnippet": "Dec 14, 2023 <b>...</b> This cookbook shows a simple demo for RAG pattern with Azure AI Document Intelligence as document loader and Azure Search as retriever in <b>Langchain</b>. This&nbsp;...",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/ai-azure-ai.../4006348",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/ai-azure-ai.../4006348",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MDA2MzQ4LTUzNDM1MWlENkQ4NEEwRjBFQ0MyQzg5?revision=13",
+            "next-head-count": "27",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:width": "2630",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "article:modified_time": "2024-04-03T08:21:53.897-07:00",
+            "viewport": "width=device-width",
+            "og:title": "Transform RAG and Search with Azure AI Document Intelligence",
+            "og:image:height": "1443",
+            "og:url": "https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/retrieval-augmented-generation-rag-azure-ai-document-intelligence",
+            "og:description": "Discover how Azure AI Document Intelligence can revolutionize Retrieval Augmented Generation (RAG) and Search. Learn about semantic chunking for efficient..."
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MDA2MzQ4LTUzNDM1MWlENkQ4NEEwRjBFQ0MyQzg5?revision=13"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Announcing Azure AI Studio preview",
+      "htmlTitle": "Announcing Azure AI Studio preview",
+      "link": "https://techcommunity.microsoft.com/t5/ai-ai-platform-blog/azure-ai-studio-1/ba-p/3977692",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "Nov 15, 2023 ... VS Code, GitHub Codespaces, Semantic Kernel, and LangChain integration deliver a code-centric experience. Responsible AI: Azure AI Studio helps developers\u00a0...",
+      "htmlSnippet": "Nov 15, 2023 <b>...</b> VS Code, GitHub Codespaces, Semantic Kernel, and <b>LangChain</b> integration deliver a code-centric experience. Responsible AI: Azure AI Studio helps developers&nbsp;...",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/ai-ai-platform...ai.../3977692",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/ai-ai-platform...ai.../3977692",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZoYoVsnLGjoxSziLIuuTJpbgI4DAStzXiZ4eD57DstA&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS0zOTc3NjkyLTUyNTIyOGkyQ0U1OUUwQUQ4NzFFREVF?revision=15",
+            "next-head-count": "28",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:width": "1718",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "article:modified_time": "2023-11-16T06:04:11.691-08:00",
+            "viewport": "width=device-width",
+            "og:title": "Announcing Azure AI Studio preview",
+            "og:image:height": "2136",
+            "og:url": "https://techcommunity.microsoft.com/t5/ai-ai-platform-blog/azure-ai-studio-1/ba-p/3977692",
+            "og:description": "Microsoft\u2019s Azure AI Studio empowers AI developers with end-to-end platform to explore, build, test, and deploy generative ai solutions and custom copilots..."
+          }
+        ],
+        "cse_image": [
+          {}
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "LeVar Burton joins Vasu Jakkal to share his hope for transformative ...",
+      "htmlTitle": "LeVar Burton joins Vasu Jakkal to share his hope for transformative ...",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-security-copilot-blog/levar-burton-joins-vasu-jakkal-to-share-his-hope-for/ba-p/4122825",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "Apr 26, 2024 ... They simplify the complex to help defenders find a needle in the haystack, or even a specific needle in a needle stack. Jakkal also discussed how AI can\u00a0...",
+      "htmlSnippet": "Apr 26, 2024 <b>...</b> They simplify the complex to help defenders find a needle in the <b>haystack</b>, or even a specific needle in a needle stack. Jakkal also discussed how AI can&nbsp;...",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/microsoft...to.../4122825",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/microsoft...to.../4122825",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTIyODI1LTU3NDI5NWk5QzMzNjcxODE5RjcwMTNB?revision=6",
+            "next-head-count": "30",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:width": "1432",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "article:modified_time": "2024-04-25T14:47:03.169-07:00",
+            "viewport": "width=device-width",
+            "og:title": "LeVar Burton joins Vasu Jakkal to share his hope for transformative technologies like generative AI | Microsoft Community Hub",
+            "og:image:height": "805",
+            "og:url": "https://techcommunity.microsoft.com/blog/securitycopilotblog/levar-burton-joins-vasu-jakkal-to-share-his-hope-for-transformative-technologies/4122825",
+            "og:description": "LeVar Burton sat down for the fireside chat as part of a broader campaign to explain how generative AI will change the world of Security. To learn more about..."
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTIyODI1LTU3NDI5NWk5QzMzNjcxODE5RjcwMTNB?revision=6"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Using Azure OpenAI ChatGPT to automate programming test scoring",
+      "htmlTitle": "Using Azure OpenAI ChatGPT to automate programming test scoring",
+      "link": "https://techcommunity.microsoft.com/t5/educator-developer-blog/using-azure-openai-services-to-automate-programming-test-scoring/ba-p/4007548",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "Dec 14, 2023 ... Finally, we pipe everything together to create a runnable chain. from langchain.chat_models import AzureChatOpenAI from langchain.prompts.chat\u00a0...",
+      "htmlSnippet": "Dec 14, 2023 <b>...</b> Finally, we pipe everything together to create a runnable chain. from <b>langchain</b>.chat_models import AzureChatOpenAI from <b>langchain</b>.prompts.chat&nbsp;...",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/educator...blog/.../4007548",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/educator...blog/.../4007548",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MDA3NTQ4LTUzNDI4NGk3OEZEQjhCNDg2Qjc2RjEy?revision=4",
+            "next-head-count": "28",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:width": "370",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "article:modified_time": "2023-12-14T14:19:22.587-08:00",
+            "viewport": "width=device-width",
+            "og:title": "Using Azure OpenAI ChatGPT to automate programming test scoring",
+            "og:image:height": "200",
+            "og:url": "https://techcommunity.microsoft.com/blog/educatordeveloperblog/using-azure-openai-services-to-automate-programming-test-scoring/4007548",
+            "og:description": "Using Azure OpenAI ChatGPT to automate programming test scoring"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MDA3NTQ4LTUzNDI4NGk3OEZEQjhCNDg2Qjc2RjEy?revision=4"
+          }
+        ]
+      }
+    }
+  ]
+}

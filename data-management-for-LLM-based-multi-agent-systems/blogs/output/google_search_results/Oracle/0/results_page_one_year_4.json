@@ -1,0 +1,486 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "51",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 21,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "51",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 31,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "51",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 41,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.152827,
+    "formattedSearchTime": "0.15",
+    "totalResults": "51",
+    "formattedTotalResults": "51"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Qdrant Hybrid Cloud is now available for OCI customers: Managed ...",
+      "htmlTitle": "Qdrant Hybrid Cloud is now available for OCI customers: Managed ...",
+      "link": "https://blogs.oracle.com/cloud-infrastructure/post/qdrant-hybrid-cloud-now-available-oci-customers",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Apr 16, 2024 ... This use case is focused on building a RAG system for an FAQ, using the strengths of Qdrant Hybrid Cloud, OCI, Cohere models, and Langchain. This step-by\u00a0...",
+      "htmlSnippet": "Apr 16, 2024 <b>...</b> This use case is focused on building a RAG system for an FAQ, using the strengths of Qdrant Hybrid Cloud, OCI, Cohere models, and <b>Langchain</b>. This step-by&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../qdrant-hybrid-cloud-now-available-oci-custome...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../qdrant-hybrid-cloud-now-available-oci-custome...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT540482FED0054BFB999E32301385B7A1/Medium?cb=_cache_be59&format=jpg&channelToken=f7814d202b7d468686f50574164024ec",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Qdrant Hybrid Cloud is Now Available for OCI Customers: Managed Vector Search Engine for Data-Sensitive AI Applications",
+            "author": "Sanjay Basu PhD",
+            "og:title": "Qdrant Hybrid Cloud is Now Available for OCI Customers: Managed Vector Search Engine for Data-Sensitive AI Applications",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/cloud-infrastructure/",
+            "title": "Qdrant Hybrid Cloud is Now Available for OCI Customers: Managed Vector Search Engine for Data-Sensitive AI Applications",
+            "og:description": "Qdrant and Oracle Cloud Infrastructure (OCI) Cloud Engineering are thrilled to announce the ability to deploy Qdrant Hybrid Cloud as a managed service on OCI. This marks the next step in the collaboration between Qdrant and Oracle Cloud Infrastructure, which will enable enterprises to realize the benefits of artificial intelligence powered through scalable vector search",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT540482FED0054BFB999E32301385B7A1/Medium?cb=_cache_be59&format=jpg&channelToken=f7814d202b7d468686f50574164024ec",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Qdrant and Oracle Cloud Infrastructure (OCI) Cloud Engineering are thrilled to announce the ability to deploy Qdrant Hybrid Cloud as a managed service on OCI. This marks the next step in the collaboration between Qdrant and Oracle Cloud Infrastructure, which will enable enterprises to realize the benefits of artificial intelligence powered through scalable vector search",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/cloud-infrastructure/post/qdrant-hybrid-cloud-now-available-oci-customers",
+            "category": "Technical Solutions,Partner Solutions",
+            "publish_date": "April 16, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle Cloud Infrastructure Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT540482FED0054BFB999E32301385B7A1/Medium?cb=_cache_be59&format=jpg&channelToken=f7814d202b7d468686f50574164024ec"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "\u5168\u65b0\u63a8\u51faOCI 2024\u751f\u6210\u5f0fAI\u4e13\u4e1a\u7ea7\u8ba4\u8bc1\u548c\u8bfe\u7a0b",
+      "htmlTitle": "\u5168\u65b0\u63a8\u51faOCI 2024\u751f\u6210\u5f0fAI\u4e13\u4e1a\u7ea7\u8ba4\u8bc1\u548c\u8bfe\u7a0b",
+      "link": "https://blogs.oracle.com/ouchina/post/oci-2024ai",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jun 11, 2024 ... \u7136\u540e\uff0c\u6211\u4eec\u6df1\u5165\u7814\u7a76LangChain\u6846\u67b6\uff0c\u5305\u62ec\u63d0\u793a\u3001\u6a21\u578b\u548c\u94fe\u3002\u63a5\u4e0b\u6765\uff0c\u6211\u4eec\u6dfb\u52a0\u5185\u5b58\u4ee5\u4f7f\u6211\u4eec\u7684\u804a\u5929\u673a\u5668\u4eba\u5177\u6709\u5bf9\u8bdd\u529f\u80fd\uff0c\u5e76\u4f7f\u7528LangChain\u5b9e\u65bdRAG\u3002\u6211\u4eec\u8fd8\u4ecb\u7ecd\u4e86\u5982\u4f55\u8ddf\u8e2aLLM\u00a0...",
+      "htmlSnippet": "Jun 11, 2024 <b>...</b> \u7136\u540e\uff0c\u6211\u4eec\u6df1\u5165\u7814\u7a76<b>LangChain</b>\u6846\u67b6\uff0c\u5305\u62ec\u63d0\u793a\u3001\u6a21\u578b\u548c\u94fe\u3002\u63a5\u4e0b\u6765\uff0c\u6211\u4eec\u6dfb\u52a0\u5185\u5b58\u4ee5\u4f7f\u6211\u4eec\u7684\u804a\u5929\u673a\u5668\u4eba\u5177\u6709\u5bf9\u8bdd\u529f\u80fd\uff0c\u5e76\u4f7f\u7528<b>LangChain</b>\u5b9e\u65bdRAG\u3002\u6211\u4eec\u8fd8\u4ecb\u7ecd\u4e86\u5982\u4f55\u8ddf\u8e2aLLM&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/ouchina/post/oci-2024ai",
+      "htmlFormattedUrl": "https://blogs.oracle.com/ouchina/post/oci-2024ai",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT738379DAF3FA4B818A153C40EAF76E41/Medium?cb=_cache_b1a7&format=jpg&channelToken=8371e83c61f441478c2b9018734c8025",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "\u5168\u65b0\u63a8\u51faOCI 2024\u751f\u6210\u5f0fAI\u4e13\u4e1a\u7ea7\u8ba4\u8bc1\u548c\u8bfe\u7a0b",
+            "author": "Jennifer Wang",
+            "og:title": "\u5168\u65b0\u63a8\u51faOCI 2024\u751f\u6210\u5f0fAI\u4e13\u4e1a\u7ea7\u8ba4\u8bc1\u548c\u8bfe\u7a0b",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ouchina/",
+            "title": "\u5168\u65b0\u63a8\u51faOCI 2024\u751f\u6210\u5f0fAI\u4e13\u4e1a\u7ea7\u8ba4\u8bc1\u548c\u8bfe\u7a0b",
+            "og:description": "OCI 2024\u751f\u6210\u5f0fAI\u4e13\u4e1a\u7ea7\u8ba4\u8bc1\u548c\u8bfe\u7a0b",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT738379DAF3FA4B818A153C40EAF76E41/Medium?cb=_cache_b1a7&format=jpg&channelToken=8371e83c61f441478c2b9018734c8025",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "OCI 2024\u751f\u6210\u5f0fAI\u4e13\u4e1a\u7ea7\u8ba4\u8bc1\u548c\u8bfe\u7a0b",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ouchina/post/oci-2024ai",
+            "publish_date": "June 11, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "\u7532\u9aa8\u6587\u6280\u672f\u4eba\u624d\u53d1\u5c55\u90e8\u5b98\u65b9\u57f9\u8bad\u53ca\u8ba4\u8bc1\u535a\u5ba2"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT738379DAF3FA4B818A153C40EAF76E41/Medium?cb=_cache_b1a7&format=jpg&channelToken=8371e83c61f441478c2b9018734c8025"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "EHR Integrated Clinical Decision Support Support (iCDSS) for Skin ...",
+      "htmlTitle": "EHR Integrated Clinical Decision Support Support (iCDSS) for Skin ...",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/ehr-integrated-clinical-decision-support-cancer-detection",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Dec 6, 2023 ... Deploy LangChain applications as OCI model deployments. Lu Peng | 5 min read. Resources for. About \u00b7 Careers \u00b7 Developers \u00b7 Investors \u00b7 Partners \u00b7 Startups. Why\u00a0...",
+      "htmlSnippet": "Dec 6, 2023 <b>...</b> Deploy <b>LangChain</b> applications as OCI model deployments. Lu Peng | 5 min read. Resources for. About &middot; Careers &middot; Developers &middot; Investors &middot; Partners &middot; Startups. Why&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../ehr-integrated-clinical-decision-support-cancer-...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../ehr-integrated-clinical-decision-support-cancer-...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT6513349B163F40D4A95407C753F2305B/Medium?cb=_cache_f127&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "EHR Integrated Clinical Decision Support Support (iCDSS) for Skin Cancer Detection",
+            "author": "Vivek Acharya",
+            "og:title": "EHR Integrated Clinical Decision Support Support (iCDSS) for Skin Cancer Detection",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "EHR Integrated Clinical Decision Support Support (iCDSS) for Skin Cancer Detection",
+            "og:description": "Clinical Decision Support Systems (CDSS) are transforming healthcare by assisting clinicians in making intricate decisions, facilitating early detection of severe illnesses like skin cancer through physician support, and enabling individuals to use at-home applications for early symptom recognition. The goal is to develop a deep learning model that can categorize images of skin cells and identify skin cancer, contributing to the CDSS services through Oracle's Perceptual Service.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT6513349B163F40D4A95407C753F2305B/Medium?cb=_cache_f127&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Clinical Decision Support Systems (CDSS) are transforming healthcare by assisting clinicians in making intricate decisions, facilitating early detection of severe illnesses like skin cancer through physician support, and enabling individuals to use at-home applications for early symptom recognition. The goal is to develop a deep learning model that can categorize images of skin cells and identify skin cancer, contributing to the CDSS services through Oracle's Perceptual Service.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/ehr-integrated-clinical-decision-support-cancer-detection",
+            "category": "Oracle AI,Use Cases,AI in Business",
+            "publish_date": "December 6, 2023",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT6513349B163F40D4A95407C753F2305B/Medium?cb=_cache_f127&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Brokering OCI IAM Short-Lived Session Tokens for Multi-Cloud ...",
+      "htmlTitle": "Brokering OCI IAM Short-Lived Session Tokens for Multi-Cloud ...",
+      "link": "https://blogs.oracle.com/ateam/post/brokering-oci-iam-tokens-for-multicloud-applications",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Sep 18, 2023 ... ... LangChain Prompt Templates for Few-Shot learning. Rekha Mathew | 7 min read. Next Post. Extending SaaS by AI/ML features - Part 5: Modelling using a SaaS Data\u00a0...",
+      "htmlSnippet": "Sep 18, 2023 <b>...</b> ... <b>LangChain</b> Prompt Templates for Few-Shot learning. Rekha Mathew | 7 min read. Next Post. Extending SaaS by AI/ML features - Part 5: Modelling using a SaaS Data&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../brokering-oci-iam-tokens-for-multicloud-applic...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../brokering-oci-iam-tokens-for-multicloud-applic...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Brokering OCI IAM Short-Lived Session Tokens for Multi-Cloud Applications",
+            "author": "Ty Stahl",
+            "og:title": "Brokering OCI IAM Short-Lived Session Tokens for Multi-Cloud Applications",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ateam/",
+            "title": "Brokering OCI IAM Short-Lived Session Tokens for Multi-Cloud Applications",
+            "og:description": "Use short-lived tokens to interact with OCI IAM APIs retrieved with OAuth2 tokens via a function through an API Gateway service",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Use short-lived tokens to interact with OCI IAM APIs retrieved with OAuth2 tokens via a function through an API Gateway service",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ateam/post/brokering-oci-iam-tokens-for-multicloud-applications",
+            "category": "Identity Access Management and Security",
+            "publish_date": "September 18, 2023",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "A-Team Chronicles"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "OCI Generative AI \u2013 What the experts are saying",
+      "htmlTitle": "OCI Generative AI \u2013 What the experts are saying",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/oci-generative-ai-experts-saying",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jan 23, 2024 ... Bridging cloud and conversational AI: LangChain and OCI Data Science platform. Ming Kang | 4 min read. Next Post. Generative AI made easy in OCI Data Science.",
+      "htmlSnippet": "Jan 23, 2024 <b>...</b> Bridging cloud and conversational AI: <b>LangChain</b> and OCI Data Science platform. Ming Kang | 4 min read. Next Post. Generative AI made easy in OCI Data Science.",
+      "formattedUrl": "https://blogs.oracle.com/ai-and.../post/oci-generative-ai-experts-saying",
+      "htmlFormattedUrl": "https://blogs.oracle.com/ai-and.../post/oci-generative-ai-experts-saying",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTAC2AEF192E4A48B3B2228B8359D3142E/Medium?cb=_cache_c993&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "OCI Generative AI \u2013 What the experts are saying",
+            "author": "Barry Mostert",
+            "og:title": "OCI Generative AI \u2013 What the experts are saying",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "OCI Generative AI \u2013 What the experts are saying",
+            "og:description": "Industry analysts have provided the following comments on Oracle\u2019s new generative AI services.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTAC2AEF192E4A48B3B2228B8359D3142E/Medium?cb=_cache_c993&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Industry analysts have provided the following comments on Oracle\u2019s new generative AI services.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/oci-generative-ai-experts-saying",
+            "category": "Oracle AI",
+            "publish_date": "January 23, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTAC2AEF192E4A48B3B2228B8359D3142E/Medium?cb=_cache_c993&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "OCI JCA provider use case: Generate CSR",
+      "htmlTitle": "OCI JCA provider use case: Generate CSR",
+      "link": "https://blogs.oracle.com/ateam/post/oci-jca-provider-use-case-generate-csr",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Feb 7, 2024 ... ... LangChain Use Cases. Dipak Chhablani | 8 min read. Next Post. Fusion Applications Integration with Microsoft Teams : Adding Multi-Lingual Support. Dipak\u00a0...",
+      "htmlSnippet": "Feb 7, 2024 <b>...</b> ... <b>LangChain</b> Use Cases. Dipak Chhablani | 8 min read. Next Post. Fusion Applications Integration with Microsoft Teams : Adding Multi-Lingual Support. Dipak&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/ateam/post/oci-jca-provider-use-case-generate-csr",
+      "htmlFormattedUrl": "https://blogs.oracle.com/ateam/post/oci-jca-provider-use-case-generate-csr",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTdx8fJ22X1Y2fonhDJSblsOY-Tfzmr8aIRE_v-aLN1o1XOYYKBSMyuevn&s",
+            "width": "318",
+            "height": "159"
+          }
+        ],
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTB85D808407DD42B4820B4932901C656E/Medium?cb=_cache_df40&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "OCI JCA provider use case: Generate CSR",
+            "author": "Kiran Thakkar",
+            "og:title": "OCI JCA provider use case: Generate CSR",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ateam/",
+            "title": "OCI JCA provider use case: Generate CSR",
+            "og:description": "This blog talks about using OCI JCA provider and keytool to generate CSR (Certificate Signing Request).",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTB85D808407DD42B4820B4932901C656E/Medium?cb=_cache_df40&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "This blog talks about using OCI JCA provider and keytool to generate CSR (Certificate Signing Request).",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ateam/post/oci-jca-provider-use-case-generate-csr",
+            "publish_date": "February 7, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "A-Team Chronicles"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "x-raw-image:///513871b6a6107f267392cfa98195b0cc43ff94e0bb1490861914836dc38a871c"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Serving LLM using HuggingFace and Kubernetes on OCI - Part II",
+      "htmlTitle": "Serving LLM using HuggingFace and Kubernetes on OCI - Part II",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/serving-llm-using-huggingface-kubernetes-oci-ii",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jun 21, 2024 ... Revolutionizing Healthcare with AI: Building an Advanced Chatbot Using Mixtral, Oracle 23AI, RAG, LangChain, and Streamlit. Srikanta Prasad (Sri) | 12 min\u00a0...",
+      "htmlSnippet": "Jun 21, 2024 <b>...</b> Revolutionizing Healthcare with AI: Building an Advanced Chatbot Using Mixtral, Oracle 23AI, RAG, <b>LangChain</b>, and Streamlit. Srikanta Prasad (Sri) | 12 min&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../serving-llm-using-huggingface-kubernetes-oci-ii",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../serving-llm-using-huggingface-kubernetes-oci-ii",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT51E41A2533024BEBAABF865902D020BA/Medium?cb=_cache_f127&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Serving LLM using HuggingFace TGI and Kubernetes on OCI \u2013 Part II",
+            "author": "Joanne Lei",
+            "og:title": "Serving LLM using HuggingFace TGI and Kubernetes on OCI \u2013 Part II",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Serving LLM using HuggingFace TGI and Kubernetes on OCI \u2013 Part II",
+            "og:description": "This is a following up blog to provide detail steps on implementing the solution depicts in the previous blog.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT51E41A2533024BEBAABF865902D020BA/Medium?cb=_cache_f127&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "This is a following up blog to provide detail steps on implementing the solution depicts in the previous blog.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/serving-llm-using-huggingface-kubernetes-oci-ii",
+            "category": "Learn Data Science",
+            "publish_date": "June 21, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT51E41A2533024BEBAABF865902D020BA/Medium?cb=_cache_f127&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Navigating the frontier: Key considerations for developing a ...",
+      "htmlTitle": "Navigating the frontier: Key considerations for developing a ...",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/considerations-generative-ai-integration-strategy",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Feb 9, 2024 ... Developing AI applications with OCI Generative AI and LangChain. Rave Harpaz | 5 min read. Next Post. Comprehensive tactics for optimizing large language\u00a0...",
+      "htmlSnippet": "Feb 9, 2024 <b>...</b> Developing AI applications with OCI Generative AI and <b>LangChain</b>. Rave Harpaz | 5 min read. Next Post. Comprehensive tactics for optimizing large language&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/ai.../considerations-generative-ai-integration-strateg...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/ai.../considerations-generative-ai-integration-strateg...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT509F914860574547A5320C60BD9C42EC/Medium?cb=_cache_24f4&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Navigating the frontier: Key considerations for developing a generative AI integration strategy for the enterprise",
+            "author": "Sid Padgaonkar,Jyotika Singh",
+            "og:title": "Navigating the frontier: Key considerations for developing a generative AI integration strategy for the enterprise",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Navigating the frontier: Key considerations for developing a generative AI integration strategy for the enterprise",
+            "og:description": "Generative AI adoption is trending, and Fortune 500 leaders are eager to create adoption plans for their enterprise. A huge part of adoption is educating customers. This post is the first of a six-part series that equips you to harness generative AI\u2019s potential effectively.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT509F914860574547A5320C60BD9C42EC/Medium?cb=_cache_24f4&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Generative AI adoption is trending, and Fortune 500 leaders are eager to create adoption plans for their enterprise. A huge part of adoption is educating customers. This post is the first of a six-part series that equips you to harness generative AI\u2019s potential effectively.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/considerations-generative-ai-integration-strategy",
+            "category": "Oracle AI,AI in Business",
+            "publish_date": "February 9, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT509F914860574547A5320C60BD9C42EC/Medium?cb=_cache_24f4&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Presentaci\u00f3n del curso y certificaci\u00f3n profesional de OCI Generative ...",
+      "htmlTitle": "Presentaci\u00f3n del curso y certificaci\u00f3n profesional de OCI Generative ...",
+      "link": "https://blogs.oracle.com/oracle-latinoamerica/post/certificacin-profesional-de-oci-generative-ai",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "May 8, 2024 ... A continuaci\u00f3n, agregamos memoria para que nuestro chatbot sea conversacional e implementamos RAG con LangChain. Tambi\u00e9n cubrimos c\u00f3mo rastrear llamadas de LLM\u00a0...",
+      "htmlSnippet": "May 8, 2024 <b>...</b> A continuaci\u00f3n, agregamos memoria para que nuestro chatbot sea conversacional e implementamos RAG con <b>LangChain</b>. Tambi\u00e9n cubrimos c\u00f3mo rastrear llamadas de LLM&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/oracle.../certificacin-profesional-de-oci-generative-...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/oracle.../certificacin-profesional-de-oci-generative-...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4F6F4D6AD09F44838C6F45D2C87F9CC9/Medium?cb=_cache_4c02&format=jpg&channelToken=1c1bfee24de1450c888eeeb2b75b058a",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Presentaci\u00f3n del curso y certificaci\u00f3n profesional de OCI Generative AI 2024",
+            "author": "Rohit Rahi",
+            "og:title": "Presentaci\u00f3n del curso y certificaci\u00f3n profesional de OCI Generative AI 2024",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/oracle-latinoamerica/",
+            "title": "Presentaci\u00f3n del curso y certificaci\u00f3n profesional de OCI Generative AI 2024",
+            "og:description": "La IA generativa se encuentra en la vanguardia de una revoluci\u00f3n tecnol\u00f3gica, lista para dar inicio a una nueva era de innovaci\u00f3n.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4F6F4D6AD09F44838C6F45D2C87F9CC9/Medium?cb=_cache_4c02&format=jpg&channelToken=1c1bfee24de1450c888eeeb2b75b058a",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "La IA generativa se encuentra en la vanguardia de una revoluci\u00f3n tecnol\u00f3gica, lista para dar inicio a una nueva era de innovaci\u00f3n.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/oracle-latinoamerica/post/certificacin-profesional-de-oci-generative-ai",
+            "publish_date": "May 8, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle Latinoam\u00e9rica Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4F6F4D6AD09F44838C6F45D2C87F9CC9/Medium?cb=_cache_4c02&format=jpg&channelToken=1c1bfee24de1450c888eeeb2b75b058a"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Call wrap-up with AI automation",
+      "htmlTitle": "Call wrap-up with AI automation",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/call-wrapup-with-ai-automation",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Mar 22, 2024 ... Understand the differences between AI, GenAI, and ML \u00b7 Developing AI applications with OCI Generative AI and LangChain \u00b7 Guide to prompt engineering\u00a0...",
+      "htmlSnippet": "Mar 22, 2024 <b>...</b> Understand the differences between AI, GenAI, and ML &middot; Developing AI applications with OCI Generative AI and <b>LangChain</b> &middot; Guide to prompt engineering&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/ai-and.../post/call-wrapup-with-ai-automation",
+      "htmlFormattedUrl": "https://blogs.oracle.com/ai-and.../post/call-wrapup-with-ai-automation",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT498FA3BE38D54C18BD62AF489D644332/Medium?cb=_cache_8671&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Call wrap-up with AI automation",
+            "author": "Oleg Kobchenko",
+            "og:title": "Call wrap-up with AI automation",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Call wrap-up with AI automation",
+            "og:description": "AI is making a significant impact on utilities, of which customer service is a key focus.  In particular, AI is proving to be successful in automating repetitive customer inquiries and enhancing the overall customer experience. In this blog post, we show how AI improves a typical call wrap-up process based on live calls and chat transcripts.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT498FA3BE38D54C18BD62AF489D644332/Medium?cb=_cache_8671&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "AI is making a significant impact on utilities, of which customer service is a key focus.  In particular, AI is proving to be successful in automating repetitive customer inquiries and enhancing the overall customer experience. In this blog post, we show how AI improves a typical call wrap-up process based on live calls and chat transcripts.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/call-wrapup-with-ai-automation",
+            "category": "Oracle AI,AI in Business",
+            "publish_date": "March 22, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT498FA3BE38D54C18BD62AF489D644332/Medium?cb=_cache_8671&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    }
+  ]
+}

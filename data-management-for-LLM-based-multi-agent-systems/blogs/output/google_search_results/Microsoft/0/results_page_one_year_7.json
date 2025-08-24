@@ -1,0 +1,650 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1890",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 51,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1890",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 61,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1890",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 71,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.449564,
+    "formattedSearchTime": "0.45",
+    "totalResults": "1890",
+    "formattedTotalResults": "1,890"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Image to Text with Semantic Kernel and HuggingFace | Semantic ...",
+      "htmlTitle": "Image to Text with Semantic Kernel and HuggingFace | Semantic ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/image-to-text-with-semantic-kernel-and-huggingface/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Mar 21, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Mar 21, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../image-to-text-with-semantic-kernel-and-...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../image-to-text-with-semantic-kernel-and-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHq0clWECqa3D6jryuGKfTIufJZS2sD80A3Tt4h00d9PiOC6pla1NKcqM1&s",
+            "width": "302",
+            "height": "167"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Tutorial.png",
+            "og:type": "article",
+            "article:published_time": "2024-03-21T17:27:39+00:00",
+            "og:image:width": "327",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Sophia Lagerkrans-Pandey",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Image to Text with Semantic Kernel and HuggingFace | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "181",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "We are thrilled to introduce a new feature within Semantic Kernel that promises to improve AI capabilities: Image to Text modality service abstraction, with a new HuggingFace Service implementation using this capability. A Glimpse into the Demonstration In the video below, we\u2019ll walk through a compelling demonstration of a simple Windows Forms application, showcasing the [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2024-03-27T15:32:31+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/image-to-text-with-semantic-kernel-and-huggingface/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Tutorial.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Customer Case Study: Visma Spcs Improves Customer Experience ...",
+      "htmlTitle": "Customer Case Study: Visma Spcs Improves Customer Experience ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/customer-study-visma-improves-customer-experience-with-semantic-kernel/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Mar 25, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic ... Learn more about Semantic Kernel: GitHub Microsoft Semantic Kernel, Semantic Kernel documentation | Microsoft Learn.",
+      "htmlSnippet": "Mar 25, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic ... Learn more about Semantic Kernel: GitHub <b>Microsoft Semantic Kernel</b>, Semantic Kernel documentation | Microsoft Learn.",
+      "formattedUrl": "https://devblogs.microsoft.com/.../customer-study-visma-improves-custome...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../customer-study-visma-improves-custome...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuo0AVZWzjB7Yfi_0rm5pr2BS7OcMAcf8gRDbAK4ilf5TRbKIgiGkA1pQ&s",
+            "width": "302",
+            "height": "167"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/og_sk_visma_spcs.png",
+            "og:type": "article",
+            "article:published_time": "2024-03-25T20:35:06+00:00",
+            "og:image:width": "327",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Sophia Lagerkrans-Pandey",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Customer Case Study: Visma Spcs Improves Customer Experience with Semantic Kernel | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "181",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "Today we will dive into a customer case study. Thanks to the Visma team on their amazing partnership! Visma Spcs, is a leading software company providing modern services to simplify accounting, HR, payroll, and more, and they\u2019ve successfully integrated AI and Semantic Kernel to revolutionize their customer experience. With hundreds of thousands of customers across [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2024-03-27T14:58:36+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/customer-study-visma-improves-customer-experience-with-semantic-kernel/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/og_sk_visma_spcs.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Get Hands-On with Visual Studio and Azure: Live at Microsoft HQ ...",
+      "htmlTitle": "Get Hands-On with Visual Studio and Azure: Live at Microsoft HQ ...",
+      "link": "https://devblogs.microsoft.com/visualstudio/visual-studio-live-2024-microsoft-hq/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Jul 15, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Jul 15, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../visual-studio-live-2024-microsoft-hq/",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../visual-studio-live-2024-microsoft-hq/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZVcnExzp0vYez9bwjD5Zut9vNmqOtLbtR6I32aUC6s0Pp7e4DHJw2HXI&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2024/07/vslive-redmond-wa-2024.jpg",
+            "og:type": "article",
+            "article:published_time": "2024-07-15T14:45:58+00:00",
+            "og:image:width": "1200",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Visual Studio Blog",
+            "author": "Jim Harrer",
+            "apple-mobile-web-app-title": "Visual Studio Blog - The official source of product insight from the Visual Studio Engineering Team",
+            "og:title": "Get Hands-On with Visual Studio and Azure: Live at Microsoft HQ this August! - Visual Studio Blog",
+            "awa-pagetype": "post",
+            "og:image:height": "628",
+            "og:image:type": "image/jpeg",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2018/10/Microsoft-Favicon.png",
+            "og:description": "Join us for Visual Studio LIVE! 2024 at Microsoft HQ from August 5-9. Sharpen your skills with hands-on sessions, network with industry leaders, and explore the latest innovations in Visual Studio, Azure, GitHub, and AI technologies. Limited spots available\u2014register now!",
+            "twitter:creator": "@https://twitter.com/JimHarrer",
+            "awa-product": "Visual Studio Blog",
+            "article:modified_time": "2024-07-15T14:47:34+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/visualstudio/visual-studio-live-2024-microsoft-hq/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2024/07/vslive-redmond-wa-2024.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Using Phi-3 & C# with ONNX for text and vision samples - .NET Blog",
+      "htmlTitle": "Using Phi-3 &amp; C# with ONNX for text and vision samples - .NET Blog",
+      "link": "https://devblogs.microsoft.com/dotnet/using-phi3-csharp-with-onnx-for-text-and-vision-samples-md/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Jun 19, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Jun 19, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../using-phi3-csharp-with-onnx-for-text-an...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../using-phi3-csharp-with-onnx-for-text-an...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR88lkgmLZfbZONrHSBnZn8SbiOmCGtL8zM1AAeKbsIzIkNvE3ysohh_fg&s",
+            "width": "270",
+            "height": "187"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2024/06/30SampleVisionConsole.gif",
+            "og:type": "article",
+            "article:published_time": "2024-06-19T17:05:00+00:00",
+            "og:image:width": "640",
+            "twitter:card": "summary_large_image",
+            "og:site_name": ".NET Blog",
+            "author": "Bruno Capuano",
+            "apple-mobile-web-app-title": ".NET Blog - Free. Cross-platform. Open source. A developer platform for building all your apps.",
+            "og:title": "Using Phi-3 & C# with ONNX for text and vision samples - .NET Blog",
+            "awa-pagetype": "post",
+            "og:image:height": "444",
+            "og:image:type": "image/gif",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "Harness the power of Phi-3 SLMs and ONNX for AI-driven .NET applications, showcasing C# integration for advanced tasks like image analysis and interactive Q&A.",
+            "twitter:creator": "@www.twitter.com/elbruno",
+            "awa-product": ".NET Blog",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/dotnet/using-phi3-csharp-with-onnx-for-text-and-vision-samples-md/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2024/06/30SampleVisionConsole.gif"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Using Handlebars Planner in Semantic Kernel | Semantic Kernel",
+      "htmlTitle": "Using Handlebars Planner in Semantic Kernel | Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/using-handlebars-planner-in-semantic-kernel/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Apr 11, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages ... AIhandlebarshandlebars plannerMicrosoft Semantic KernelSemantic\u00a0...",
+      "htmlSnippet": "Apr 11, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages ... AIhandlebarshandlebars planner<b>Microsoft Semantic Kernel</b>Semantic&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../using-handlebars-planner-in-semantic-ke...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../using-handlebars-planner-in-semantic-ke...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHq0clWECqa3D6jryuGKfTIufJZS2sD80A3Tt4h00d9PiOC6pla1NKcqM1&s",
+            "width": "302",
+            "height": "167"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Tutorial.png",
+            "og:type": "article",
+            "article:published_time": "2024-04-11T20:03:32+00:00",
+            "og:image:width": "327",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Sophia Lagerkrans-Pandey",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Using Handlebars Planner in Semantic Kernel | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "181",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "We are excited to dive into the Handlebars Planner, a powerful tool for creating customized plans. This comprehensive guide will provide you with a thorough understanding on how to create your own plans using the Handlebars Planner and explain some of the planner options you can customize, such as providing additional information when creating the [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2024-04-12T23:06:55+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/using-handlebars-planner-in-semantic-kernel/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Tutorial.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Use Semantic Kernel to create a Restaurant Bookings Sample with ...",
+      "htmlTitle": "Use Semantic Kernel to create a Restaurant Bookings Sample with ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/use-semantic-kernel-to-create-a-restaurant-bookings-sample-with-java/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "May 17, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform ... AIJavaMicrosoft Semantic KernelSemantic Kernel. Author.",
+      "htmlSnippet": "May 17, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform ... AIJava<b>Microsoft Semantic Kernel</b>Semantic Kernel. Author.",
+      "formattedUrl": "https://devblogs.microsoft.com/.../use-semantic-kernel-to-create-a-restauran...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../use-semantic-kernel-to-create-a-restauran...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHq0clWECqa3D6jryuGKfTIufJZS2sD80A3Tt4h00d9PiOC6pla1NKcqM1&s",
+            "width": "302",
+            "height": "167"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Tutorial.png",
+            "og:type": "article",
+            "article:published_time": "2024-05-17T17:38:17+00:00",
+            "og:image:width": "327",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Sophia Lagerkrans-Pandey",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Use Semantic Kernel to create a Restaurant Bookings Sample with Java | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "181",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "We\u2019re looking forward to highlight a Java sample today focused on a Restaurant Bookings sample here. Booking\u00a0Restaurant\u00a0\u2013\u00a0Demo\u00a0Application This\u00a0sample\u00a0provides\u00a0a\u00a0practical\u00a0demonstration\u00a0of\u00a0how\u00a0to leverage\u00a0features\u00a0from the\u00a0Semantic Kernel\u00a0to build a\u00a0console\u00a0application. Specifically, the application utilizes the\u00a0Business Schedule and\u00a0Booking\u00a0API\u00a0through\u00a0Microsoft\u00a0Graph\u00a0to\u00a0enable\u00a0a Large Language Model (LLM) to book restaurant appointments efficiently. This guide will walk you\u00a0through\u00a0the\u00a0necessary\u00a0steps\u00a0to integrate these technologies seamlessly. This sample will introduce a kernel syntax [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/use-semantic-kernel-to-create-a-restaurant-bookings-sample-with-java/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Tutorial.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Now in Beta: Explore the Enhanced Python SDK for Semantic Kernel",
+      "htmlTitle": "Now in Beta: Explore the Enhanced Python SDK for Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/now-in-beta-explore-the-enhanced-python-sdk-for-semantic-kernel/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Mar 4, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Mar 4, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../now-in-beta-explore-the-enhanced-pytho...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../now-in-beta-explore-the-enhanced-pytho...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT_CYaAQ4CsN_nYYV_suVtI9ny2HnGAoKhT_gST6OSi0TvIorLD-eX0Rw&s",
+            "width": "296",
+            "height": "170"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Screenshot-2024-03-05-at-9.43.19\u202fAM.png",
+            "og:type": "article",
+            "article:published_time": "2024-03-04T19:24:02+00:00",
+            "og:image:width": "2500",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Evan Mattson",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Now in Beta: Explore the Enhanced Python SDK for Semantic Kernel | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "1436",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "The Semantic Kernel team is excited to announce we are on the brink of releasing v1.0.0 of our Python SDK. In our journey towards this significant milestone, the latest beta release (0.9.0b1) has brought essential breaking changes, aligning our Python SDK\u2019s capabilities with those of our .NET SDK. Our commitment to Pythonic best practices shines [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2024-03-15T15:14:05+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/now-in-beta-explore-the-enhanced-python-sdk-for-semantic-kernel/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Screenshot-2024-03-05-at-9.43.19%E2%80%AFAM.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Release Candidate 1 for the Semantic Kernel .NET SDK is now live ...",
+      "htmlTitle": "Release Candidate 1 for the Semantic Kernel .NET SDK is now live ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/release-candidate-1-for-the-semantic-kernel-net-sdk-is-now-live/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Dec 5, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Dec 5, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../release-candidate-1-for-the-semantic-ker...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../release-candidate-1-for-the-semantic-ker...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSauV6lspXMpBAdA35jBUienxLWy3OGLvxHytJ-svPVXokZfqV3MqRmzuSZ&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/12/Screenshot-2023-12-05-at-11.13.58\u202fPM.png",
+            "og:type": "article",
+            "article:published_time": "2023-12-05T23:14:33+00:00",
+            "og:image:width": "2500",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Matthew Bolanos",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Release Candidate 1 for the Semantic Kernel .NET SDK is now live. | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "1406",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "Semantic Kernel v1.0 has shipped and the contents of this blog entry is now out of date. Since the interface is getting extremely close to its final v1.0.0 structure, we\u2019re excited to release v1.0.0 RC1 of the .NET Semantic Kernel SDK. During the next two weeks we\u2019ll be focused on bug fixes and making minor [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2024-01-10T23:12:55+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/release-candidate-1-for-the-semantic-kernel-net-sdk-is-now-live/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/12/Screenshot-2023-12-05-at-11.13.58%E2%80%AFPM.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Get Started with Milvus Vector DB in .NET - .NET Blog",
+      "htmlTitle": "Get Started with Milvus Vector DB in .NET - .NET Blog",
+      "link": "https://devblogs.microsoft.com/dotnet/get-started-milvus-vector-db-dotnet/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Mar 6, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Mar 6, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/dotnet/get-started-milvus-vector-db-dotnet/",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/dotnet/get-started-milvus-vector-db-dotnet/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5xBE0iVBvAomVjaJ75yROtsid8UBa6QWHdTDQcmNO5NmcZBgvfqZj04_C&s",
+            "width": "297",
+            "height": "170"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2024/03/milvus-logo-official.png",
+            "og:type": "article",
+            "article:published_time": "2024-03-06T18:05:00+00:00",
+            "og:image:width": "2033",
+            "twitter:card": "summary_large_image",
+            "og:site_name": ".NET Blog",
+            "author": "Luis Quintanilla",
+            "apple-mobile-web-app-title": ".NET Blog - Free. Cross-platform. Open source. A developer platform for building all your apps.",
+            "og:title": "Get Started with Milvus Vector DB in .NET - .NET Blog",
+            "awa-pagetype": "post",
+            "og:image:height": "1162",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "Learn how to get started managing embedding vectors for search and Retrieval Augmented Generation (RAG) scenarios using the Milvus vector database with .NET.",
+            "twitter:creator": "@https://twitter.com/ljquintanilla",
+            "awa-product": ".NET Blog",
+            "article:modified_time": "2024-12-13T21:59:46+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/dotnet/get-started-milvus-vector-db-dotnet/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2024/03/milvus-logo-official.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Say hello to Semantic Kernel V1.0.1 | Semantic Kernel",
+      "htmlTitle": "Say hello to Semantic Kernel V1.0.1 | Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/semantic-kernel-v1-0-1-has-arrived-to-help-you-build-agents/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Dec 19, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Dec 19, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../semantic-kernel-v1-0-1-has-arrived-to-he...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../semantic-kernel-v1-0-1-has-arrived-to-he...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaGa1FsKHb8OqLw0NSibiT3WM_yy3c1AlipyPH1QocOt87fkZiLgnWDQ&s",
+            "width": "398",
+            "height": "126"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/12/Screenshot-2023-12-19-at-4.36.03\u202fPM.png",
+            "og:type": "article",
+            "article:published_time": "2023-12-19T16:29:26+00:00",
+            "og:image:width": "2500",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Matthew Bolanos",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Say hello to Semantic Kernel V1.0.1 | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "1402",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "The Semantic Kernel team is proud to announce that we have published V1.0.1 of Semantic Kernel for C#. With V1, C# developers now have a solid foundation to build AI agents for their AI powered applications. We are extremely thankful to the many people who tested our release candidates over the past two weeks. The [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2023-12-20T16:49:54+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/semantic-kernel-v1-0-1-has-arrived-to-help-you-build-agents/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/12/types-of-agents-1.png"
+          }
+        ]
+      }
+    }
+  ]
+}

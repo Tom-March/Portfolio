@@ -1,0 +1,612 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1890",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1890",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1890",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 21,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.274314,
+    "formattedSearchTime": "0.27",
+    "totalResults": "1890",
+    "formattedTotalResults": "1,890"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Tag: Microsoft Semantic Kernel from Semantic Kernel",
+      "htmlTitle": "Tag: <b>Microsoft Semantic Kernel</b> from Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/tag/microsoft-semantic-kernel/page/10/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Apr 11, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform ... Showing results for Tag: Microsoft Semantic Kernel from Semantic Kernel. Apr\u00a0...",
+      "htmlSnippet": "Apr 11, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform ... Showing results for Tag: <b>Microsoft Semantic Kernel</b> from Semantic Kernel. Apr&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/semantic.../microsoft-semantic-kernel/.../10/",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/semantic.../<b>microsoft-semantic-kernel</b>/.../10/",
+      "pagemap": {
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:type": "article",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Microsoft Semantic Kernel Archives",
+            "awa-pagetype": "tag",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/tag/microsoft-semantic-kernel/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Building your own DB Copilot for Azure SQL with Azure OpenAI GPT-4",
+      "htmlTitle": "Building your own DB Copilot for Azure SQL with Azure OpenAI GPT-4",
+      "link": "https://devblogs.microsoft.com/azure-sql/building-your-own-db-copilot-for-azure-sql-with-azure-openai-gpt-4/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Aug 25, 2023 ... Use LangChain with Azure SQL to query data using natural language. Learn how ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform.",
+      "htmlSnippet": "Aug 25, 2023 <b>...</b> Use <b>LangChain</b> with Azure SQL to query data using natural language. Learn how ... <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform.",
+      "formattedUrl": "https://devblogs.microsoft.com/.../building-your-own-db-copilot-for-azure-...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../building-your-own-db-copilot-for-azure-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSOFpwkIvjpb5lmPJHHjNrk2hA0_hB2jQI9dqvtCmnt0najZKe4d-IUTI&s",
+            "width": "301",
+            "height": "168"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://cdn-images-1.medium.com/max/800/1*pMgvjfupl9VypmPDVRFnXw.png",
+            "og:type": "article",
+            "article:published_time": "2023-08-25T19:42:35+00:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Azure SQL Devs\u2019 Corner",
+            "author": "Valentina Alto",
+            "apple-mobile-web-app-title": "Azure SQL Devs\u2019 Corner - Voices from the Azure SQL PM Team, focusing on development and developers",
+            "og:title": "Building your own DB Copilot for Azure\u00a0SQL with Azure OpenAI GPT-4 - Azure SQL Devs\u2019 Corner",
+            "awa-pagetype": "post",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/azure-sql/wp-content/uploads/sites/56/2021/03/Microsoft-Favicon.png",
+            "og:description": "Use LangChain with Azure SQL to query data using natural language. Learn how to build your own Copilot for Azure SQL with Python.",
+            "awa-product": "Azure SQL Devs\u2019 Corner",
+            "article:modified_time": "2023-08-25T19:48:00+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/azure-sql/building-your-own-db-copilot-for-azure-sql-with-azure-openai-gpt-4/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://cdn-images-1.medium.com/max/800/1*pMgvjfupl9VypmPDVRFnXw.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Semantic Kernel's new icon and the art of teamwork | Semantic Kernel",
+      "htmlTitle": "Semantic Kernel&#39;s new icon and the art of teamwork | Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/semantic-kernels-new-icon-and-the-art-of-teamwork/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Mar 20, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform ... One year in, Microsoft Semantic Kernel has already begun reshaping how AI\u00a0...",
+      "htmlSnippet": "Mar 20, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform ... One year in, <b>Microsoft Semantic Kernel</b> has already begun reshaping how AI&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../semantic-kernels-new-icon-and-the-art-of...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../semantic-kernels-new-icon-and-the-art-of...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGSz2DOWk1NvkJNtf9NVOlFmkNf5-uniGa5JX20HUoXA2iIPsV9ErOCxI&s",
+            "width": "225",
+            "height": "225"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Screenshot-2024-03-20-at-1.19.18\u202fPM.png",
+            "og:type": "article",
+            "article:published_time": "2024-03-20T20:21:25+00:00",
+            "og:image:width": "1890",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Matthew Bolanos",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Semantic Kernel's new icon and the art of teamwork | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "1060",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "One year in, Microsoft Semantic Kernel has already begun reshaping how AI and application development teams collaborate to conquer complex problems with smart solutions. In line with that spirit, today\u2019s logo upgrade isn\u2019t just cosmetic \u2013 it\u2019s the unveiling of a logo that represents the harmonious partnership we foster daily. Let\u2019s take a closer look [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/semantic-kernels-new-icon-and-the-art-of-teamwork/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Large_SK_Logo-300x300.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Java 1.0 Release Candidate for Semantic Kernel now available ...",
+      "htmlTitle": "Java 1.0 Release Candidate for Semantic Kernel now available ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/java-1-0-release-candidate-for-semantic-kernel-now-available/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Mar 5, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI ... 0-rc2 as our first public Release Candidate of the Microsoft Semantic Kernel for Java!",
+      "htmlSnippet": "Mar 5, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI ... 0-rc2 as our first public Release Candidate of the <b>Microsoft Semantic Kernel</b> for Java!",
+      "formattedUrl": "https://devblogs.microsoft.com/.../java-1-0-release-candidate-for-semantic-...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../java-1-0-release-candidate-for-semantic-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT89JTld1yiNy9uwm58eM5y2mYGgjqglSREaqMZjNTnSLbrA6Z3x3Um-42U&s",
+            "width": "297",
+            "height": "170"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Screenshot-2024-03-05-at-9.12.15\u202fPM.png",
+            "og:type": "article",
+            "article:published_time": "2024-03-05T21:13:24+00:00",
+            "og:image:width": "2056",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Martijn Verburg",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Java 1.0 Release Candidate for Semantic Kernel now available | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "1176",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "On the 19th of July 2023, we announced the first public alpha release of the\u00a0Microsoft Semantic Kernel for Java. Today, we are thrilled to announce 1.0.0-rc2 as our first public Release Candidate of the Microsoft Semantic Kernel for Java! This Java library opens new developer possibilities by seamlessly integrating AI services like OpenAI and Azure [\u2026]",
+            "twitter:creator": "@https://www.twitter.com/karianna",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2024-03-06T17:51:48+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/java-1-0-release-candidate-for-semantic-kernel-now-available/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Screenshot-2024-03-05-at-9.12.15%E2%80%AFPM.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Consuming Azure OpenAI resources in AKS with Workload Identities ...",
+      "htmlTitle": "Consuming Azure OpenAI resources in AKS with Workload Identities ...",
+      "link": "https://devblogs.microsoft.com/ise/consuming-azure-openai-resources-in-aks-with-workload-identities/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Feb 23, 2024 ... AutoGen ... Collaborating closely, we developed a chatbot system, powered by Azure OpenAI and LangChain, designed to give quick answers to queries in a Q&A format\u00a0...",
+      "htmlSnippet": "Feb 23, 2024 <b>...</b> <b>AutoGen</b> ... Collaborating closely, we developed a chatbot system, powered by Azure OpenAI and <b>LangChain</b>, designed to give quick answers to queries in a Q&amp;A format&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../consuming-azure-openai-resources-in-ak...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../consuming-azure-openai-resources-in-ak...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiAewdqKr8V6R4yNqnqRKvcXa13zcZDUMALNiCfOftyvQ8zgyfOqJ6WA&s",
+            "width": "510",
+            "height": "99"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/ise/wp-content/uploads/sites/55/2024/02/aks-workload-identity-and-azure-openai-running.png",
+            "og:type": "article",
+            "article:published_time": "2024-02-23T16:54:14+00:00",
+            "og:image:width": "3605",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "ISE Developer Blog",
+            "author": "Juan Burckhardt",
+            "apple-mobile-web-app-title": "ISE Developer Blog - Solving global tech challenges, sharing insights, and empowering developers",
+            "og:title": "Consuming Azure OpenAI resources in AKS with Workload Identities - ISE Developer Blog",
+            "awa-pagetype": "post",
+            "og:image:height": "700",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/ise/wp-content/uploads/sites/55/2021/03/Microsoft-Favicon.png",
+            "og:description": "This post will showcase the use of Azure OpenAI from AKS without the need for sharing secrets.",
+            "twitter:creator": "@x.com/jsburckhardt",
+            "awa-product": "ISE Developer Blog",
+            "article:modified_time": "2024-07-18T19:00:51+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/ise/consuming-azure-openai-resources-in-aks-with-workload-identities/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/ise/wp-content/uploads/sites/55/2024/02/aks-workload-identity-and-azure-openai-running.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Anaiya Raisinghani, Author at Semantic Kernel",
+      "htmlTitle": "Anaiya Raisinghani, Author at Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/author/anaiyaraisinghani/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Nov 13, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform ... Microsoft Semantic Kernel. With this integration, users can bring the power\u00a0...",
+      "htmlSnippet": "Nov 13, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform ... <b>Microsoft Semantic Kernel</b>. With this integration, users can bring the power&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/semantic-kernel/author/anaiyaraisinghani/",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/semantic-kernel/author/anaiyaraisinghani/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5O4tjPLOJ-LK9lmqE6egqktenJ84PVrtdKe4YRVtsKmf21jGOVg_WuEST&s",
+            "width": "225",
+            "height": "225"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://secure.gravatar.com/avatar/2025132bc333f4255433436633943f8f?s=500&d=mm&r=g",
+            "og:type": "profile",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Anaiya Raisinghani",
+            "awa-pagetype": "author",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/author/anaiyaraisinghani/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://secure.gravatar.com/avatar/2025132bc333f4255433436633943f8f?s=500&d=mm&r=g"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "How to Get Started using Semantic Kernel .NET | Semantic Kernel",
+      "htmlTitle": "How to Get Started using Semantic Kernel .NET | Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/how-to-get-started-using-semantic-kernel-net/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "May 13, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI ... Clone semantic kernel repository in (https://github.com/microsoft/semantic-kernel.git)\u00a0...",
+      "htmlSnippet": "May 13, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI ... Clone semantic kernel repository in (https://github.com/<b>microsoft/semantic-kernel</b>.git)&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../how-to-get-started-using-semantic-kernel...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../how-to-get-started-using-semantic-kernel...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS992E3PfHTpJMALYoLIRyTesuD4zSAgjpq5V3Dr2wxACB2tFcrWEDA&s",
+            "width": "198",
+            "height": "109"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Tutorial-Blog-Post-Featured-IMage.png",
+            "og:type": "article",
+            "article:published_time": "2024-05-14T01:37:06+00:00",
+            "og:image:width": "198",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Sophia Lagerkrans-Pandey",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "How to Get Started using Semantic Kernel .NET | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "109",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "Hi all, With Microsoft Build approaching, we wanted to share some walk throughs of using Semantic Kernel to get started if you haven\u2019t already. Today we\u2019re going to dive into the Getting Started guide we have in the main Semantic Kernel GitHub repository for .NET. Getting Started with Semantic Kernel\u00a0 We are excited to announce [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2024-05-14T09:38:36+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/how-to-get-started-using-semantic-kernel-net/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Tutorial-Blog-Post-Featured-IMage.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Martijn Verburg, Author at Semantic Kernel",
+      "htmlTitle": "Martijn Verburg, Author at Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/author/maverbur/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Mar 5, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI ... 0-rc2 as our first public Release Candidate of the Microsoft Semantic Kernel for Java!",
+      "htmlSnippet": "Mar 5, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI ... 0-rc2 as our first public Release Candidate of the <b>Microsoft Semantic Kernel</b> for Java!",
+      "formattedUrl": "https://devblogs.microsoft.com/semantic-kernel/author/maverbur/",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/semantic-kernel/author/maverbur/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS_gLhIuSuWLcNZjSMx3ov_CXAl8i70k3HcNnC0YNpKR2m9ks9qvawBXT_&s",
+            "width": "225",
+            "height": "225"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://secure.gravatar.com/avatar/a0470c4b2ad91cdb9e480d326df1e9dd?s=500&d=mm&r=g",
+            "og:type": "profile",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Martijn Verburg",
+            "awa-pagetype": "author",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/author/maverbur/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://secure.gravatar.com/avatar/a0470c4b2ad91cdb9e480d326df1e9dd?s=500&d=mm&r=g"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "OpenAI Assistants: a first look into using OpenAI Assistants with ...",
+      "htmlTitle": "OpenAI Assistants: a first look into using OpenAI Assistants with ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/assistants-a-first-look-into-using-openai-assistants-with-semantic-kernel/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Nov 9, 2023 ... This functionality has been highly influenced by the work pioneered by the Autogen team. ... Building AI Applications with Microsoft Semantic Kernel and\u00a0...",
+      "htmlSnippet": "Nov 9, 2023 <b>...</b> This functionality has been highly influenced by the work pioneered by the <b>Autogen</b> team. ... Building AI Applications with <b>Microsoft Semantic Kernel</b> and&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../assistants-a-first-look-into-using-openai-a...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../assistants-a-first-look-into-using-openai-a...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqVkbHt26QFBJeauxoAvoK2tTMBoDdGbD98jCAB2yFFubyW-_hz9PiSMsB&s",
+            "width": "288",
+            "height": "175"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/11/Screenshot-2023-11-10-at-12.06.08\u202fAM.png",
+            "og:type": "article",
+            "article:published_time": "2023-11-10T00:33:29+00:00",
+            "og:image:width": "2500",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Matthew Bolanos",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "OpenAI Assistants: a first look into using OpenAI Assistants with Semantic Kernel | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "1400",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "On Monday, we shared that the future of Semantic Kernel will leverage OpenAI Assistants so you can take advantage of the ease-of-use they provide in creating agents and copilots. In this blog post, we wanted to pick up where we left off and share an incremental update on our current progress while also diving into [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2023-11-10T13:32:26+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/assistants-a-first-look-into-using-openai-assistants-with-semantic-kernel/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/11/user-to-assistant-to-assistant-1024x623.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Customer Case Study: Accenture and Semantic Kernel | Semantic ...",
+      "htmlTitle": "Customer Case Study: Accenture and Semantic Kernel | Semantic ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/customer-case-study-accenture-and-semantic-kernel/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Mar 26, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI ... DEX uses Microsoft Fabric and Microsoft Semantic Kernel with an open-source library.",
+      "htmlSnippet": "Mar 26, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI ... DEX uses Microsoft Fabric and <b>Microsoft Semantic Kernel</b> with an open-source library.",
+      "formattedUrl": "https://devblogs.microsoft.com/.../customer-case-study-accenture-and-sema...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../customer-case-study-accenture-and-sema...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS7EzSDORWs_mumz6w_PJCFr524647SHuMp0Twxw3toXLeCWzidNu1ZidP&s",
+            "width": "306",
+            "height": "165"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Accenture-blog-post.png",
+            "og:type": "article",
+            "article:published_time": "2024-03-26T22:59:47+00:00",
+            "og:image:width": "357",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Sophia Lagerkrans-Pandey",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Customer Case Study: Accenture and Semantic Kernel | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "193",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "Below we\u2019ve provided a brief overview of the Customer Story of Accenture. Check out the entire Accenture Customer Story featured here: Accenture evolves its data analytics with Microsoft Fabric to calibrate the new \u201cexperience office\u201d Accenture created DEX, an AI-enhanced experience measurement framework. Leveraging Microsoft Fabric, DEX transforms data collection and analysis with AI, prioritizing [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/customer-case-study-accenture-and-semantic-kernel/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Accenture-blog-post.png"
+          }
+        ]
+      }
+    }
+  ]
+}

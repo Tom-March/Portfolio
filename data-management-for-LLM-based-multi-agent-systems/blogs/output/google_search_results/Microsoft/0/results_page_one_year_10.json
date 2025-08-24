@@ -1,0 +1,592 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1890",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 81,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1890",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 91,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1890",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 101,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.317787,
+    "formattedSearchTime": "0.32",
+    "totalResults": "1890",
+    "formattedTotalResults": "1,890"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "MicroAgents: Exploring Agentic Architecture with Microservices ...",
+      "htmlTitle": "MicroAgents: Exploring Agentic Architecture with Microservices ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/microagents-exploring-agentic-architecture-with-microservices/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Jan 22, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Jan 22, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../microagents-exploring-agentic-architectu...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../microagents-exploring-agentic-architectu...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvZoeKP6wAYWYZ-zy9bDZ4PqVRwsnU9cWjzBk5kJfZHV0KZAc9boQ1kjI&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/01/microagents.png",
+            "og:type": "article",
+            "article:published_time": "2024-01-22T15:59:41+00:00",
+            "og:image:width": "2188",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Chris Rickman",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "MicroAgents: Exploring Agentic Architecture with Microservices | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "1365",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "AI agent architecture using Semantic Kernel",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2024-02-06T02:13:15+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/microagents-exploring-agentic-architecture-with-microservices/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/01/microagents.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Building ChatGPT-Like Experiences with Azure: A Guide to Retrieval ...",
+      "htmlTitle": "Building ChatGPT-Like Experiences with Azure: A Guide to Retrieval ...",
+      "link": "https://devblogs.microsoft.com/azure-sdk/building-chatgpt-like-experiences-with-azure-a-guide-to-retrieval-augmented-generation-for-javascript-applications/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Nov 15, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel ... Additionally, the sample integrates with LangChain, a highly favored AI framework among JavaScript developers.",
+      "htmlSnippet": "Nov 15, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel ... Additionally, the sample integrates with <b>LangChain</b>, a highly favored AI framework among JavaScript developers.",
+      "formattedUrl": "https://devblogs.microsoft.com/.../building-chatgpt-like-experiences-with-a...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../building-chatgpt-like-experiences-with-a...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaCL3bOciF3lb0Nv9DYBn37KniefkeJUSlF99BE-Fh5xKl1PqYNsZJ_Ghp&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/azure-sdk/wp-content/uploads/sites/58/2023/11/RAG-JS.png",
+            "og:type": "article",
+            "article:published_time": "2023-11-15T20:30:24+00:00",
+            "og:image:width": "600",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Azure SDK Blog",
+            "author": "Hector Norzagaray",
+            "apple-mobile-web-app-title": "Azure SDK Blog - Develop Azure solutions with the Azure SDKs aka.ms/azsdk",
+            "og:title": "Building ChatGPT-Like Experiences with Azure: A Guide to Retrieval Augmented Generation for JavaScript applications",
+            "awa-pagetype": "post",
+            "og:image:height": "314",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/azure-sdk/wp-content/uploads/sites/58/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "Advances in artificial intelligence and machine learning help companies improve their customer experiences, such as the Retrieval Augmented Generation (RAG) pattern. RAG empowers businesses to create ChatGPT-like interactions tailored to their specific data sets. Using Azure OpenAI Service and Azure AI Search SDK, the RAG pattern can revolutionize the customer support experience.",
+            "twitter:creator": "@https://twitter.com/HectorOnAzure",
+            "awa-product": "Azure SDK Blog",
+            "article:modified_time": "2023-11-20T21:01:39+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/azure-sdk/building-chatgpt-like-experiences-with-azure-a-guide-to-retrieval-augmented-generation-for-javascript-applications/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/azure-sdk/wp-content/uploads/sites/58/2023/11/RAG-JS.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Automate Text Summarization with OpenAI and PowerShell ...",
+      "htmlTitle": "Automate Text Summarization with OpenAI and PowerShell ...",
+      "link": "https://devblogs.microsoft.com/powershell-community/automate-text-summarization-with-openai-powershell/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Nov 20, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Nov 20, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../automate-text-summarization-with-opena...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../automate-text-summarization-with-opena...",
+      "pagemap": {
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:type": "article",
+            "article:published_time": "2023-11-20T20:57:54+00:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "PowerShell Community",
+            "author": "Piyush Tripathi",
+            "apple-mobile-web-app-title": "PowerShell Community - A place for the community to learn PowerShell and share insights",
+            "og:title": "Automate Text Summarization with OpenAI and PowerShell - PowerShell Community",
+            "awa-pagetype": "post",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/powershell-community/wp-content/uploads/sites/69/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "This easy-to-follow guide shows you how to use PowerShell to summarize text using OpenAI's GPT-3.5 API.",
+            "awa-product": "PowerShell Community",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/powershell-community/automate-text-summarization-with-openai-powershell/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Tag: Plugin from Semantic Kernel",
+      "htmlTitle": "Tag: Plugin from Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/tag/plugin/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "May 21, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "May 21, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/semantic-kernel/tag/plugin/",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/semantic-kernel/tag/plugin/",
+      "pagemap": {
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:type": "article",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Plugin Archives",
+            "awa-pagetype": "tag",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/tag/plugin/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Road to v1.0 for the Python Semantic Kernel SDK | Semantic Kernel",
+      "htmlTitle": "Road to v1.0 for the Python Semantic Kernel SDK | Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/road-to-v1-0-for-the-python-semantic-kernel-sdk/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Jan 23, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Jan 23, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../road-to-v1-0-for-the-python-semantic-ke...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../road-to-v1-0-for-the-python-semantic-ke...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfbOvFebsPeLWnPxVgtm37Saw2BR5hxGYFMOR52Zkr062T-LwwZ9cB_kYc&s",
+            "width": "305",
+            "height": "165"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/01/Screenshot-2024-01-23-at-2.59.27\u202fPM.png",
+            "og:type": "article",
+            "article:published_time": "2024-01-23T23:09:02+00:00",
+            "og:image:width": "2372",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Matthew Bolanos",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Road to v1.0 for the Python Semantic Kernel SDK | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "1332",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "Want to contribute to the Python SDK? Come join the Python Development Syncs every other Wednesday at 9 AM PST. Click here to download the calendar invite. Last year, we finished shipping the v1.0.1 version of the .NET Semantic Kernel SDK. As part of this move, we made the SDK much easier to use while [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/road-to-v1-0-for-the-python-semantic-kernel-sdk/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/01/Screenshot-2024-01-23-at-1.43.03%E2%80%AFPM-copy-1024x557.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Azure Developer CLI (azd) - May 2024 Release - Azure SDK Blog",
+      "htmlTitle": "Azure Developer CLI (azd) - May 2024 Release - Azure SDK Blog",
+      "link": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-may-2024-release/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "May 16, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform ... Serverless AI Chat with RAG using LangChain.js. Do you have an azd template\u00a0...",
+      "htmlSnippet": "May 16, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform ... Serverless AI Chat with RAG using <b>LangChain</b>.js. Do you have an azd template&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../azure-developer-cli-azd-may-2024-releas...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../azure-developer-cli-azd-may-2024-releas...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNEn8qm0LvFwNcP5pmXmpPUvxI43kRDOq5wGlRDxwgYIGHllrCsnzigFK2&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/azure-sdk/wp-content/uploads/sites/58/2022/07/Azure-Developer-CLI-WP.png",
+            "og:type": "article",
+            "article:published_time": "2024-05-16T15:56:58+00:00",
+            "og:image:width": "2504",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Azure SDK Blog",
+            "author": "Grace Kulin",
+            "apple-mobile-web-app-title": "Azure SDK Blog - Develop Azure solutions with the Azure SDKs aka.ms/azsdk",
+            "og:title": "Azure Developer CLI (azd) - May 2024 Release",
+            "awa-pagetype": "post",
+            "og:image:height": "1309",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/azure-sdk/wp-content/uploads/sites/58/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "May 2024 release (version 1.9.0) of the Azure Developer CLI (azd) is now available. You can learn about how to get started with the Azure Developer CLI by visiting our documentation.",
+            "awa-product": "Azure SDK Blog",
+            "article:modified_time": "2024-07-19T22:10:33+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-may-2024-release/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/azure-sdk/wp-content/uploads/sites/58/2022/07/Azure-Developer-CLI-WP.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Write Your Git Commits with GitHub Copilot - Visual Studio Blog",
+      "htmlTitle": "Write Your Git Commits with GitHub Copilot - Visual Studio Blog",
+      "link": "https://devblogs.microsoft.com/visualstudio/write-your-git-commits-with-github-copilot/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Nov 28, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Nov 28, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../write-your-git-commits-with-github-copil...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../write-your-git-commits-with-github-copil...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfJC0jobg7PNJlXIM9fyuZwkylyn4Wof-FMl7-Kedv_qqRxu0NZdnkXp7f&s",
+            "width": "336",
+            "height": "150"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2023/11/Generated-Commit-Message.png",
+            "og:type": "article",
+            "article:published_time": "2023-11-28T16:00:49+00:00",
+            "og:image:width": "1317",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Visual Studio Blog",
+            "author": "Jessie Houghton",
+            "apple-mobile-web-app-title": "Visual Studio Blog - The official source of product insight from the Visual Studio Engineering Team",
+            "og:title": "Write Your Git Commits with GitHub Copilot - Visual Studio Blog",
+            "awa-pagetype": "post",
+            "og:image:height": "588",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2018/10/Microsoft-Favicon.png",
+            "og:description": "Use the new Generated Commit Message to help you describe your set of changes and write your Git commits with GitHub Copilot.",
+            "awa-product": "Visual Studio Blog",
+            "article:modified_time": "2023-12-18T17:43:52+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/visualstudio/write-your-git-commits-with-github-copilot/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/visualstudio/wp-content/uploads/sites/4/2023/11/Generated-Commit-Message.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "How To Use Microsoft Fabric with Semantic Kernel | Semantic Kernel",
+      "htmlTitle": "How To Use Microsoft Fabric with Semantic Kernel | Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/how-to-use-microsoft-fabric-with-semantic-kernel/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Aug 14, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Aug 14, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../how-to-use-microsoft-fabric-with-semant...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../how-to-use-microsoft-fabric-with-semant...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfj_rTJWEOXx5E9kBTleWq_DBEuGngpDSBPQpyGVZsGQDG1F4G9PxkvaY&s",
+            "width": "253",
+            "height": "199"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/08/\u200esk-blog.\u200e003.jpeg",
+            "og:type": "article",
+            "article:published_time": "2023-08-14T16:59:52+00:00",
+            "og:image:width": "1920",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "John Maeda",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "How To Use Microsoft Fabric with Semantic Kernel | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "1080",
+            "og:image:type": "image/jpeg",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "For lovers of Microsoft Fabric as their data tool of choice, there\u2019s a terrific post up on the Fabric blog on how to get started using Semantic Kernel with your \u201cLakehouse\u201d of choice. Semantic Kernel is used for the \u201cAI Orchestration\u201d layer in the Copilot Stack as featured at Build 2023. Kinfey Lo details how [\u2026]",
+            "twitter:creator": "@https://twitter.com/semantic_kernel",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/how-to-use-microsoft-fabric-with-semantic-kernel/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/08/copilot-stack.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Tag: getting started from Semantic Kernel",
+      "htmlTitle": "Tag: getting started from Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/tag/getting-started/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "May 13, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "May 13, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/semantic-kernel/tag/getting-started/",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/semantic-kernel/tag/getting-started/",
+      "pagemap": {
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:type": "article",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "getting started Archives",
+            "awa-pagetype": "tag",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/tag/getting-started/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Microsoft Graph APIs for Teams meeting transcripts now available",
+      "htmlTitle": "Microsoft Graph APIs for Teams meeting transcripts now available",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/microsoft-graph-apis-for-microsoft-teams-meeting-transcripts-now-generally-available/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Nov 1, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Nov 1, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../microsoft-graph-apis-for-microsoft-teams...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../microsoft-graph-apis-for-microsoft-teams...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKza06Ge5n1AUN9s2H6bPPNQe2dJrYJo85-B8IvHqLncgE7aPKH_TQHEO9&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2023/11/sdk-scaled.jpg",
+            "og:type": "article",
+            "article:published_time": "2023-10-31T18:35:53+00:00",
+            "og:image:width": "2500",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft 365 Developer Blog",
+            "author": "Ayan Chakraborty",
+            "apple-mobile-web-app-title": "Microsoft 365 Developer Blog - A developer platform for building collaborative apps for hybrid work",
+            "og:title": "Microsoft Graph APIs for Microsoft Teams meeting transcripts now generally available - Microsoft 365 Developer Blog",
+            "awa-pagetype": "post",
+            "og:image:height": "1406",
+            "og:image:type": "image/jpeg",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2021/08/msft-logo.png",
+            "og:description": "Use Microsoft Graph APIs to build apps that fetch the transcript content for meetings and apply AI to power scenarios on top of that.",
+            "awa-product": "Microsoft 365 Developer Blog",
+            "article:modified_time": "2023-11-02T14:36:26+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/microsoft365dev/microsoft-graph-apis-for-microsoft-teams-meeting-transcripts-now-generally-available/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2023/11/sdk-scaled.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

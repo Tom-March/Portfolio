@@ -1,0 +1,466 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "51",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "51",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.198214,
+    "formattedSearchTime": "0.20",
+    "totalResults": "51",
+    "formattedTotalResults": "51"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Developing AI applications with OCI Generative AI and LangChain",
+      "htmlTitle": "Developing AI applications with OCI Generative AI and <b>LangChain</b>",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/developing-ai-apps-oci-generative-ai-langchain",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Feb 7, 2024 ... Unlocking new opportunities with LangChain and OCI Generative AI. LangChain is the fastest growing open source framework for developing applications powered by\u00a0...",
+      "htmlSnippet": "Feb 7, 2024 <b>...</b> Unlocking new opportunities with <b>LangChain</b> and OCI Generative AI. <b>LangChain</b> is the fastest growing open source framework for developing applications powered by&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/ai.../developing-ai-apps-oci-generative-ai-langchai...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/ai.../developing-ai-apps-oci-generative-ai-<b>langchai</b>...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT9D6C89EA84E84FF09DB53A6F35EC3805/Medium?cb=_cache_c721&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Developing AI applications with OCI Generative AI and LangChain",
+            "author": "Rave Harpaz,Arthur Cheng",
+            "og:title": "Developing AI applications with OCI Generative AI and LangChain",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Developing AI applications with OCI Generative AI and LangChain",
+            "og:description": "OCI Generative AI and LangChain now provide organizations the ability to harness OCI's Generative AI service in combination with LangChain, a partnership that unlocks new opportunities by leveraging the capabilities of both platforms.This blog post provides a guide with examples of utilizing OCI Generative AI in combination with LangChain.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT9D6C89EA84E84FF09DB53A6F35EC3805/Medium?cb=_cache_c721&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "OCI Generative AI and LangChain now provide organizations the ability to harness OCI's Generative AI service in combination with LangChain, a partnership that unlocks new opportunities by leveraging the capabilities of both platforms.This blog post provides a guide with examples of utilizing OCI Generative AI in combination with LangChain.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/developing-ai-apps-oci-generative-ai-langchain",
+            "category": "Oracle AI",
+            "publish_date": "February 7, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT9D6C89EA84E84FF09DB53A6F35EC3805/Medium?cb=_cache_c721&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Extending SaaS by AI/ML features - Part 8: OCI Generative AI ...",
+      "htmlTitle": "Extending SaaS by AI/ML features - Part 8: OCI Generative AI ...",
+      "link": "https://blogs.oracle.com/ateam/post/oci-generative-ai-integration-with-langchain-usecases",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Feb 6, 2024 ... The following code initializes the OCI Gen AI LLM from the LangChain library, providing model, endpoint, compartment, and model parameters. It then sets the\u00a0...",
+      "htmlSnippet": "Feb 6, 2024 <b>...</b> The following code initializes the OCI Gen AI LLM from the <b>LangChain</b> library, providing model, endpoint, compartment, and model parameters. It then sets the&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../oci-generative-ai-integration-with-langchain-use...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../oci-generative-ai-integration-with-<b>langchain</b>-use...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTC67720F1D99D4715BC0D22A49E759F28/Medium?cb=_cache_3c4f&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "OCI Generative AI Integration with LangChain UseCases",
+            "author": "Dipak Chhablani",
+            "og:title": "OCI Generative AI Integration with LangChain UseCases",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ateam/",
+            "title": "OCI Generative AI Integration with LangChain UseCases",
+            "og:description": "OCI Generative AI Integration with LangChain UseCases",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTC67720F1D99D4715BC0D22A49E759F28/Medium?cb=_cache_3c4f&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "OCI Generative AI Integration with LangChain UseCases",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ateam/post/oci-generative-ai-integration-with-langchain-usecases",
+            "publish_date": "February 6, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "A-Team Chronicles"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTC67720F1D99D4715BC0D22A49E759F28/Medium?cb=_cache_3c4f&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Leveraging LangChain and LLM for Seamless Oracle Database ...",
+      "htmlTitle": "Leveraging <b>LangChain</b> and LLM for Seamless Oracle Database ...",
+      "link": "https://blogs.oracle.com/ateam/post/leveraging-langchain-and-llm-for-seamless-oracle-database-queries",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Aug 16, 2023 ... This blog delves into the intriguing synergy between LangChain, an innovative language interface, and a robust language model, to effortlessly query the\u00a0...",
+      "htmlSnippet": "Aug 16, 2023 <b>...</b> This blog delves into the intriguing synergy between <b>LangChain</b>, an innovative language interface, and a robust language model, to effortlessly query the&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../leveraging-langchain-and-llm-for-seamless-oracl...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../leveraging-<b>langchain</b>-and-llm-for-seamless-oracl...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Leveraging LangChain and LLM for Seamless Oracle Database Queries",
+            "author": "Derek Kam",
+            "og:title": "Leveraging LangChain and LLM for Seamless Oracle Database Queries",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ateam/",
+            "title": "Leveraging LangChain and LLM for Seamless Oracle Database Queries",
+            "og:description": "This blog delves into the intriguing synergy between LangChain, an innovative language interface, and a robust language model, to effortlessly query the Oracle Database.",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "This blog delves into the intriguing synergy between LangChain, an innovative language interface, and a robust language model, to effortlessly query the Oracle Database.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ateam/post/leveraging-langchain-and-llm-for-seamless-oracle-database-queries",
+            "publish_date": "August 16, 2023",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "A-Team Chronicles"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Deploy LangChain applications as OCI model deployments",
+      "htmlTitle": "Deploy <b>LangChain</b> applications as OCI model deployments",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/deploy-langchain-application-as-model-deployment",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Dec 13, 2023 ... A comprehensive example to demonstrate the deployment of LangChain application on OCI Data Science model deployment using Oracle Accelerated Data Science\u00a0...",
+      "htmlSnippet": "Dec 13, 2023 <b>...</b> A comprehensive example to demonstrate the deployment of <b>LangChain</b> application on OCI Data Science model deployment using Oracle Accelerated Data Science&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../deploy-langchain-application-as-model-deploy...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../deploy-<b>langchain</b>-application-as-model-deploy...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT99DA63B874D4463AA6635948162EA379/Medium?cb=_cache_f127&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Deploy LangChain Application as OCI Model Deployment",
+            "author": "Lu Peng,Qiu Qin",
+            "og:title": "Deploy LangChain Application as OCI Model Deployment",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Deploy LangChain Application as OCI Model Deployment",
+            "og:description": "A comprehensive example to demonstrate the deployment of LangChain application on OCI Data Science model deployment using Oracle Accelerated Data Science SDK.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT99DA63B874D4463AA6635948162EA379/Medium?cb=_cache_f127&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "A comprehensive example to demonstrate the deployment of LangChain application on OCI Data Science model deployment using Oracle Accelerated Data Science SDK.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/deploy-langchain-application-as-model-deployment",
+            "category": "Oracle AI,Use Cases,Best Practices",
+            "publish_date": "December 13, 2023",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT99DA63B874D4463AA6635948162EA379/Medium?cb=_cache_f127&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Bridging cloud and conversational AI: LangChain and OCI Data ...",
+      "htmlTitle": "Bridging cloud and conversational AI: <b>LangChain</b> and OCI Data ...",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/cloud-conversational-ai-langchain-oci-data-science",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jan 8, 2024 ... Bridging Cloud and Conversational AI: LangChain and Oracle Cloud Infrastructure (OCI) Data Science Platform.",
+      "htmlSnippet": "Jan 8, 2024 <b>...</b> Bridging Cloud and Conversational AI: <b>LangChain</b> and Oracle Cloud Infrastructure (OCI) Data Science Platform.",
+      "formattedUrl": "https://blogs.oracle.com/.../cloud-conversational-ai-langchain-oci-data-scien...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../cloud-conversational-ai-<b>langchain</b>-oci-data-scien...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT97831D70068E428DA1A103929B8BA8D2/Medium?cb=_cache_c993&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Bridging Cloud and Conversational AI: LangChain and Oracle Cloud Infrastructure (OCI) Data Science Platform",
+            "author": "Qiu Qin,Ming Kang",
+            "og:title": "Bridging Cloud and Conversational AI: LangChain and Oracle Cloud Infrastructure (OCI) Data Science Platform",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Bridging Cloud and Conversational AI: LangChain and Oracle Cloud Infrastructure (OCI) Data Science Platform",
+            "og:description": "Bridging Cloud and Conversational AI: LangChain and Oracle Cloud Infrastructure (OCI) Data Science Platform",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT97831D70068E428DA1A103929B8BA8D2/Medium?cb=_cache_c993&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Bridging Cloud and Conversational AI: LangChain and Oracle Cloud Infrastructure (OCI) Data Science Platform",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/cloud-conversational-ai-langchain-oci-data-science",
+            "category": "Oracle AI,Use Cases,Best Practices",
+            "publish_date": "January 8, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT97831D70068E428DA1A103929B8BA8D2/Medium?cb=_cache_c993&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Extending SaaS by AI/ML - Part 4: Using SaaS data with LangChain ...",
+      "htmlTitle": "Extending SaaS by AI/ML - Part 4: Using SaaS data with <b>LangChain</b> ...",
+      "link": "https://blogs.oracle.com/ateam/post/extending-saas-by-aimlpart-using-langchain-prompt-templates-few-shot-learning",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Sep 14, 2023 ... This blog showcases how LLM can be used on SaaS data set for few-shot learning. LangChain prompt templates are used with Vector store to generate dynamic p.",
+      "htmlSnippet": "Sep 14, 2023 <b>...</b> This blog showcases how LLM can be used on SaaS data set for few-shot learning. <b>LangChain</b> prompt templates are used with Vector store to generate dynamic p.",
+      "formattedUrl": "https://blogs.oracle.com/.../extending-saas-by-aimlpart-using-langchain-pro...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../extending-saas-by-aimlpart-using-<b>langchain</b>-pro...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4D60BF1F57CA496F87BE6672475BEFDF/Medium?cb=_cache_395f&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Extending SaaS by AI/ML - Part 4: Using SaaS data with LangChain Prompt Templates for Few-shot learning",
+            "author": "Rekha Mathew",
+            "og:title": "Extending SaaS by AI/ML - Part 4: Using SaaS data with LangChain Prompt Templates for Few-shot learning",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ateam/",
+            "title": "Extending SaaS by AI/ML - Part 4: Using SaaS data with LangChain Prompt Templates for Few-shot learning",
+            "og:description": "This blog showcases how LLM can be used on SaaS data set for few-shot learning. LangChain prompt templates are used with Vector store to generate dynamic prompting.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4D60BF1F57CA496F87BE6672475BEFDF/Medium?cb=_cache_395f&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "This blog showcases how LLM can be used on SaaS data set for few-shot learning. LangChain prompt templates are used with Vector store to generate dynamic prompting.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ateam/post/extending-saas-by-aimlpart-using-langchain-prompt-templates-few-shot-learning",
+            "category": "Architecture,SaaS Extension and Customization",
+            "publish_date": "September 14, 2023",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "A-Team Chronicles"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4D60BF1F57CA496F87BE6672475BEFDF/Medium?cb=_cache_395f&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Generative AI Chatbot using LLaMA-2, Qdrant, RAG, LangChain ...",
+      "htmlTitle": "Generative AI Chatbot using LLaMA-2, Qdrant, RAG, <b>LangChain</b> ...",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/ai-chatbot-llama2-qdrant-rag-langchain-streamlit",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Dec 21, 2023 ... This blog delves into creating an advanced chatbot using the LLaMA-2 model, Qdrant vector database, RAG framework, and LangChain, highlighting their\u00a0...",
+      "htmlSnippet": "Dec 21, 2023 <b>...</b> This blog delves into creating an advanced chatbot using the LLaMA-2 model, Qdrant vector database, RAG framework, and <b>LangChain</b>, highlighting their&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../ai-chatbot-llama2-qdrant-rag-langchain-streamlit",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../ai-chatbot-llama2-qdrant-rag-<b>langchain</b>-streamlit",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT1589F668467A4F7F984EE55FE32A2589/Medium?cb=_cache_8671&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Building an Advanced AI Chatbot with LLaMA-2, Qdrant, RAG, LangChain, and Streamlit",
+            "author": "Srikanta,Sudhi Murthy,Abhinav Kumar,Anees  Anakkot,Gaurav Chauhan",
+            "og:title": "Building an Advanced AI Chatbot with LLaMA-2, Qdrant, RAG, LangChain, and Streamlit",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Building an Advanced AI Chatbot with LLaMA-2, Qdrant, RAG, LangChain, and Streamlit",
+            "og:description": "This blog delves into creating an advanced chatbot using the LLaMA-2 model, Qdrant vector database, RAG framework, and LangChain, highlighting their integration in a user-friendly Streamlit web app.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT1589F668467A4F7F984EE55FE32A2589/Medium?cb=_cache_8671&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "This blog delves into creating an advanced chatbot using the LLaMA-2 model, Qdrant vector database, RAG framework, and LangChain, highlighting their integration in a user-friendly Streamlit web app.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/ai-chatbot-llama2-qdrant-rag-langchain-streamlit",
+            "category": "Oracle AI,Learn Data Science",
+            "publish_date": "December 21, 2023",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT1589F668467A4F7F984EE55FE32A2589/Medium?cb=_cache_8671&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Revolutionizing Healthcare with AI: Building an Advanced Chatbot ...",
+      "htmlTitle": "Revolutionizing Healthcare with AI: Building an Advanced Chatbot ...",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/ai-health-mixtral-oracle-23ai-rag-langchain-streamlit",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jun 25, 2024 ... Revolutionizing Healthcare with AI: Building an Advanced Chatbot Using Mixtral, Oracle 23AI, RAG, LangChain, and Streamlit \u00b7 High Level Solution Overview\u00a0...",
+      "htmlSnippet": "Jun 25, 2024 <b>...</b> Revolutionizing Healthcare with AI: Building an Advanced Chatbot Using Mixtral, Oracle 23AI, RAG, <b>LangChain</b>, and Streamlit &middot; High Level Solution Overview&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../ai-health-mixtral-oracle-23ai-rag-langchain-strea...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../ai-health-mixtral-oracle-23ai-rag-<b>langchain</b>-strea...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTA593EB3A52CE42FFB637C021BD38089C/Medium?cb=_cache_24f4&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Revolutionizing Healthcare with AI: Building an Advanced Chatbot Using Mixtral, Oracle 23AI, RAG, LangChain, and Streamlit",
+            "author": "Srikanta,Sudhi Murthy,Gaurav Kumar,Gaurav Chauhan,Tzvi Keisar",
+            "og:title": "Revolutionizing Healthcare with AI: Building an Advanced Chatbot Using Mixtral, Oracle 23AI, RAG, LangChain, and Streamlit",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Revolutionizing Healthcare with AI: Building an Advanced Chatbot Using Mixtral, Oracle 23AI, RAG, LangChain, and Streamlit",
+            "og:description": "This blog focuses on creating an advanced AI-powered healthcare chatbot by integrating Mixtral, Oracle 23AI, Retrieval-Augmented Generation (RAG), LangChain, and Streamlit. The chatbot leverages the PubMed library to augment the data for RAG wherein accessing a vast repository of medical research, ensuring accurate and up-to-date information for users. By combining these cutting-edge technologies, the chatbot aims to provide reliable, efficient, and interactive healthcare support",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTA593EB3A52CE42FFB637C021BD38089C/Medium?cb=_cache_24f4&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "This blog focuses on creating an advanced AI-powered healthcare chatbot by integrating Mixtral, Oracle 23AI, Retrieval-Augmented Generation (RAG), LangChain, and Streamlit. The chatbot leverages the PubMed library to augment the data for RAG wherein accessing a vast repository of medical research, ensuring accurate and up-to-date information for users. By combining these cutting-edge technologies, the chatbot aims to provide reliable, efficient, and interactive healthcare support",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/ai-health-mixtral-oracle-23ai-rag-langchain-streamlit",
+            "category": "Learn Data Science",
+            "publish_date": "June 25, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTA593EB3A52CE42FFB637C021BD38089C/Medium?cb=_cache_24f4&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Extending SaaS by AI/ML - Blog Series",
+      "htmlTitle": "Extending SaaS by AI/ML - Blog Series",
+      "link": "https://blogs.oracle.com/ateam/post/extending-saas-by-aiml-blog-series",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Oct 4, 2023 ... Explore how to enable AI in Fusion Applications using OCI Generative AI Large Language Models and LangChain integration. Thanks to Ulrich Janke, Dipak Chhablani\u00a0...",
+      "htmlSnippet": "Oct 4, 2023 <b>...</b> Explore how to enable AI in Fusion Applications using OCI Generative AI Large Language Models and <b>LangChain</b> integration. Thanks to Ulrich Janke, Dipak Chhablani&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/ateam/post/extending-saas-by-aiml-blog-series",
+      "htmlFormattedUrl": "https://blogs.oracle.com/ateam/post/extending-saas-by-aiml-blog-series",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT7CE4133E09E84FFB87E9A1F6438768FA/Medium?cb=_cache_3c4f&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Extending Oracle Fusion SaaS by AI/ML - Blog Series",
+            "author": "Rekha Mathew",
+            "og:title": "Extending Oracle Fusion SaaS by AI/ML - Blog Series",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ateam/",
+            "title": "Extending Oracle Fusion SaaS(ERP,HCM,SCM,Marketing, Sales, Service) by AI/ML - Blog Series",
+            "og:description": "This is a blog series that talks about various approaches and patterns you can consider for adding AI capabilities to  Oracle Fusion SaaS applications(ERP,HCM,SCM,Marketing, Sales, Service)",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT7CE4133E09E84FFB87E9A1F6438768FA/Medium?cb=_cache_3c4f&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "This is a blog series that talks about various approaches and patterns you can consider for adding AI capabilities to  Oracle Fusion SaaS applications(ERP,HCM,SCM,Marketing, Sales, Service)",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ateam/post/extending-saas-by-aiml-blog-series",
+            "category": "Architecture,Cloud Native,SaaS Extension and Customization",
+            "publish_date": "October 4, 2023",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "A-Team Chronicles"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT7CE4133E09E84FFB87E9A1F6438768FA/Medium?cb=_cache_3c4f&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Creating LLM powered applications using OCI Generative AI",
+      "htmlTitle": "Creating LLM powered applications using OCI Generative AI",
+      "link": "https://blogs.oracle.com/ateam/post/creating-ai-applications-using-oci-generative-ai",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Oct 27, 2023 ... Do explore other Langchain features to make robust LLM applications. Architecture. Let's consider a practical use case: creating an application that generates\u00a0...",
+      "htmlSnippet": "Oct 27, 2023 <b>...</b> Do explore other <b>Langchain</b> features to make robust LLM applications. Architecture. Let&#39;s consider a practical use case: creating an application that generates&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../creating-ai-applications-using-oci-generative-ai",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../creating-ai-applications-using-oci-generative-ai",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTBA0E9099BDB047A388B4128DFFC99866/Medium?cb=_cache_7710&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Creating LLM powered applications using OCI Generative AI and LangChain",
+            "author": "Rekha Mathew",
+            "og:title": "Creating LLM powered applications using OCI Generative AI and LangChain",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ateam/",
+            "title": "Creating LLM powered applications using OCI Generative AI and LangChain",
+            "og:description": "This blog showcases using OCI Generative AI to create applications that can generate content",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTBA0E9099BDB047A388B4128DFFC99866/Medium?cb=_cache_7710&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "This blog showcases using OCI Generative AI to create applications that can generate content",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ateam/post/creating-ai-applications-using-oci-generative-ai",
+            "publish_date": "October 27, 2023",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "A-Team Chronicles"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTBA0E9099BDB047A388B4128DFFC99866/Medium?cb=_cache_7710&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358"
+          }
+        ]
+      }
+    }
+  ]
+}

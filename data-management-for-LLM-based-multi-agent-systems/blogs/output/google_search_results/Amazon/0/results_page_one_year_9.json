@@ -1,0 +1,914 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 71,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 81,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 91,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.226018,
+    "formattedSearchTime": "0.23",
+    "totalResults": "160",
+    "formattedTotalResults": "160"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Unlock the potential of generative AI in industrial operations | AWS ...",
+      "htmlTitle": "Unlock the potential of generative AI in industrial operations | AWS ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/unlock-the-potential-of-generative-ai-in-industrial-operations/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Mar 19, 2024 ... ... LangChain and PandasAI: cd unlocking-the-potential-of-generative-ai-in-industrial-operations/src chmod +x ./setup.sh ./setup.sh. Bash. Run the Streamlit app\u00a0...",
+      "htmlSnippet": "Mar 19, 2024 <b>...</b> ... <b>LangChain</b> and PandasAI: cd unlocking-the-potential-of-generative-ai-in-industrial-operations/src chmod +x ./setup.sh ./setup.sh. Bash. Run the Streamlit app&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../unlock-the-potential-of-generative-ai-in-industri...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../unlock-the-potential-of-generative-ai-in-industri...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREgWjcdBHglbfPJe3w0-BeVGFXidgzolwb8dPA4Bn5k6j5kIGDxeUlE5M&s",
+            "width": "271",
+            "height": "186"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-03-19T07:55:32-08:00",
+            "noopener": "Generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/03/19/industrial-use-case-diagram-1-919x630.jpg",
+            "articleBody": "In the evolving landscape of manufacturing, the transformative power of AI and machine learning (ML) is evident, driving a digital revolution that streamlines operations and boosts productivity....",
+            "name": "Unlock the potential of generative AI in industrial operations",
+            "inLanguage": "en-US",
+            "headline": "Unlock the potential of generative AI in industrial operations",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/unlock-the-potential-of-generative-ai-in-industrial-operations/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/03/19/industrial-use-case-diagram-1-919x630.jpg",
+            "og:image:width": "919",
+            "article:published_time": "2024-03-19T07:55:32-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In this post, multi-shot prompts are retrieved from an embedding containing successful Python code run on a similar data type (for example, high-resolution time series data from Internet of Things devices). The dynamically constructed multi-shot prompt provides the most relevant context to the FM, and boosts the FM\u2019s capability in advanced math calculation, time series data processing, and data acronym understanding. This improved response facilitates enterprise workers and operational teams in engaging with data, deriving insights without requiring extensive data science skills.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/03/19/industrial-use-case-diagram-1-919x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-08-29T13:27:35-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/03/19/industrial-use-case-diagram-1-919x630.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Unlock the potential of generative AI in industrial operations | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Unlock the potential of generative AI in industrial operations | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-08-29T13:27:35-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In this post, multi-shot prompts are retrieved from an embedding containing successful Python code run on a similar data type (for example, high-resolution time series data from Internet of Things devices). The dynamically constructed multi-shot prompt provides the most relevant context to the FM, and boosts the FM\u2019s capability in advanced math calculation, time series data processing, and data acronym understanding. This improved response facilitates enterprise workers and operational teams in engaging with data, deriving insights without requiring extensive data science skills.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/unlock-the-potential-of-generative-ai-in-industrial-operations/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/03/19/industrial-use-case-diagram-1-919x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Engage online sports fans with live event commentary using ...",
+      "htmlTitle": "Engage online sports fans with live event commentary using ...",
+      "link": "https://aws.amazon.com/blogs/media/engage-online-sports-fans-with-live-event-commentary-using-generative-ai-on-amazon-bedrock/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Feb 29, 2024 ... This includes the process by which we combine live statistics and match facts from the race with the prompts to invoke the LLM model. We use LangChain open-\u00a0...",
+      "htmlSnippet": "Feb 29, 2024 <b>...</b> This includes the process by which we combine live statistics and match facts from the race with the prompts to invoke the LLM model. We use <b>LangChain</b> open-&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../engage-online-sports-fans-with-live-event-com...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../engage-online-sports-fans-with-live-event-com...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhV5IdtwQrDPg8360tSO5nLHPwDgw9LiWTPrfarF-Biv7YJexEVjrxMSWF&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-02-29T18:14:45+00:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2024/02/27/genaisportscommentary-1204x630.png",
+            "articleBody": "Live sports online streaming is a fast-growing market, forecast to grow from USD $18.6B in 2021 to USD $93.1B by 2027, a compound annual growth rate of 24.64% from 2022 to 2030. Sports streaming...",
+            "name": "Engage online sports fans with live event commentary using generative AI on Amazon Bedrock",
+            "inLanguage": "en-US",
+            "headline": "Engage online sports fans with live event commentary using generative AI on Amazon Bedrock",
+            "articleSection": "Amazon API Gateway",
+            "url": "https://aws.amazon.com/blogs/media/engage-online-sports-fans-with-live-event-commentary-using-generative-ai-on-amazon-bedrock/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2024/02/27/genaisportscommentary-1204x630.png",
+            "image": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2024/02/27/genaisportscommentary-1204x630.png",
+            "og:type": "article",
+            "og:image:width": "1204",
+            "article:section": "Amazon API Gateway",
+            "article:published_time": "2024-02-29T18:14:45+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Engage online sports fans with live event commentary using generative AI on Amazon Bedrock | Amazon Web Services",
+            "og:site_name": "Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Engage online sports fans with live event commentary using generative AI on Amazon Bedrock | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-05-30T13:07:03+00:00",
+            "og:description": "Live sports online streaming is a fast-growing market, forecast to grow from USD $18.6B in 2021 to USD $93.1B by 2027, a compound annual growth rate of\u00a024.64% from 2022 to 2030. Sports streaming platforms continually advance, employing diverse strategies to delight users and enrich viewer engagement. These tactics encompass extended statistics and match facts, augmented [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2024/02/27/genaisportscommentary-1204x630.png",
+            "article:tag": "Amazon API Gateway",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-05-30T13:07:03+00:00",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Live sports online streaming is a fast-growing market, forecast to grow from USD $18.6B in 2021 to USD $93.1B by 2027, a compound annual growth rate of\u00a024.64% from 2022 to 2030. Sports streaming platforms continually advance, employing diverse strategies to delight users and enrich viewer engagement. These tactics encompass extended statistics and match facts, augmented [\u2026]",
+            "og:locale": "en_US",
+            "og:url": "https://aws.amazon.com/blogs/media/engage-online-sports-fans-with-live-event-commentary-using-generative-ai-on-amazon-bedrock/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/fb644351560d8296fe6da332236b1f8d61b2828a/2024/02/27/genaisportscommentary-1204x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Amazon SageMaker JumpStart | AWS Machine Learning Blog",
+      "htmlTitle": "Amazon SageMaker JumpStart | AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/category/artificial-intelligence/sagemaker/amazon-sagemaker-jumpstart/page/9/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 7, 2023 ... Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models. by Jin Tan Ruan, Arjun\u00a0...",
+      "htmlSnippet": "Nov 7, 2023 <b>...</b> Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, <b>LangChain</b>, and large language models. by Jin Tan Ruan, Arjun&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/artificial.../9/",
+      "htmlFormattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/artificial.../9/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgmZcIzJxW0l-QuUKg6BLRJZ_GiKKbTPTEJrxMFv-_vPZgGwe5ngvKxhyb&s",
+            "width": "285",
+            "height": "177"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-07T09:31:33-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15684-00-1-1017x630.png",
+            "bookmark": "Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models",
+            "name": "Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models",
+            "inLanguage": "en-US",
+            "description": "Large language models (LLMs) with their broad knowledge, can generate human-like text on almost any topic. However, their training on massive datasets also limits their usefulness for specialized...",
+            "headline": "Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models",
+            "articleSection": "Amazon Bedrock",
+            "url": "Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models"
+          },
+          {
+            "datePublished": "2023-11-06T08:26:23-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/06/stream-large-language-models-1.jpg",
+            "bookmark": "Stream large language model responses in Amazon SageMaker JumpStart",
+            "name": "Stream large language model responses in Amazon SageMaker JumpStart",
+            "inLanguage": "en-US",
+            "description": "We are excited to announce that Amazon SageMaker JumpStart can now stream large language model (LLM) inference responses. Token streaming allows you to see the model response output as it is...",
+            "headline": "Stream large language model responses in Amazon SageMaker JumpStart",
+            "articleSection": "Advanced (300)",
+            "url": "Stream large language model responses in Amazon SageMaker JumpStart"
+          },
+          {
+            "datePublished": "2023-11-01T08:54:51-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/01/dialogue-guided-visual-language-1260x628.jpg",
+            "bookmark": "Dialogue-guided visual language processing with Amazon SageMaker JumpStart",
+            "name": "Dialogue-guided visual language processing with Amazon SageMaker JumpStart",
+            "inLanguage": "en-US",
+            "description": "Visual language processing (VLP) is at the forefront of generative AI, driving advancements in multimodal learning that encompasses language intelligence, vision understanding, and processing....",
+            "headline": "Dialogue-guided visual language processing with Amazon SageMaker JumpStart",
+            "articleSection": "Advanced (300)",
+            "url": "Dialogue-guided visual language processing with Amazon SageMaker JumpStart"
+          },
+          {
+            "datePublished": "2023-10-30T09:33:11-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/30/deploy-and-tune-foundation-models-1258x630.jpg",
+            "bookmark": "Deploy and fine-tune foundation models in Amazon SageMaker JumpStart with two lines of code",
+            "name": "Deploy and fine-tune foundation models in Amazon SageMaker JumpStart with two lines of code",
+            "inLanguage": "en-US",
+            "description": "We are excited to announce a simplified version of the Amazon SageMaker JumpStart SDK that makes it straightforward to build, train, and deploy foundation models. The code for prediction is...",
+            "headline": "Deploy and fine-tune foundation models in Amazon SageMaker JumpStart with two lines of code",
+            "articleSection": "Advanced (300)",
+            "url": "Deploy and fine-tune foundation models in Amazon SageMaker JumpStart with two lines of code"
+          },
+          {
+            "datePublished": "2023-10-17T11:43:52-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/17/ML-15416-pic4-arch-1-1170x630.png",
+            "bookmark": "Learn how Amazon Pharmacy created their LLM-based chat-bot using Amazon SageMaker",
+            "name": "Learn how Amazon Pharmacy created their LLM-based chat-bot using Amazon SageMaker",
+            "inLanguage": "en-US",
+            "description": "Amazon Pharmacy is a full-service pharmacy on Amazon.com that offers transparent pricing, clinical and customer support, and free delivery right to your door. Customer care agents play a crucial...",
+            "headline": "Learn how Amazon Pharmacy created their LLM-based chat-bot using Amazon SageMaker",
+            "articleSection": "Amazon SageMaker",
+            "url": "Learn how Amazon Pharmacy created their LLM-based chat-bot using Amazon SageMaker"
+          },
+          {
+            "datePublished": "2023-10-10T09:09:35-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/02/ML-15311-image001-1225x630.jpg",
+            "bookmark": "Whisper models for automatic speech recognition now available in Amazon SageMaker JumpStart",
+            "name": "Whisper models for automatic speech recognition now available in Amazon SageMaker JumpStart",
+            "inLanguage": "en-US",
+            "description": "Today, we\u2019re excited to announce that the OpenAI Whisper foundation model is available for customers using Amazon SageMaker JumpStart. Whisper is a pre-trained model for automatic speech...",
+            "headline": "Whisper models for automatic speech recognition now available in Amazon SageMaker JumpStart",
+            "articleSection": "Amazon SageMaker",
+            "url": "Whisper models for automatic speech recognition now available in Amazon SageMaker JumpStart"
+          },
+          {
+            "datePublished": "2023-10-09T13:37:48-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/09/mistral-7b-sagemaker-jumpstart.jpg",
+            "bookmark": "Mistral 7B foundation models from Mistral AI are now available in Amazon SageMaker JumpStart",
+            "name": "Mistral 7B foundation models from Mistral AI are now available in Amazon SageMaker JumpStart",
+            "inLanguage": "en-US",
+            "description": "Today, we are excited to announce that the Mistral 7B foundation models, developed by Mistral AI, are available for customers through Amazon SageMaker JumpStart to deploy with one click for...",
+            "headline": "Mistral 7B foundation models from Mistral AI are now available in Amazon SageMaker JumpStart",
+            "articleSection": "Amazon SageMaker",
+            "url": "Mistral 7B foundation models from Mistral AI are now available in Amazon SageMaker JumpStart"
+          },
+          {
+            "datePublished": "2023-10-04T10:50:15-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/04/hcls-document-repository-falcon.jpg",
+            "bookmark": "Create an HCLS document summarization application with Falcon using Amazon SageMaker JumpStart",
+            "name": "Create an HCLS document summarization application with Falcon using Amazon SageMaker JumpStart",
+            "inLanguage": "en-US",
+            "description": "Healthcare and life sciences (HCLS) customers are adopting generative AI as a tool to get more from their data. Use cases include document summarization to help readers focus on key points...",
+            "headline": "Create an HCLS document summarization application with Falcon using Amazon SageMaker JumpStart",
+            "articleSection": "Amazon SageMaker JumpStart",
+            "url": "Create an HCLS document summarization application with Falcon using Amazon SageMaker JumpStart"
+          },
+          {
+            "datePublished": "2023-10-02T13:30:04-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/02/code-llama-jumpstart.jpg",
+            "bookmark": "Code Llama code generation models from Meta are now available via Amazon SageMaker JumpStart",
+            "name": "Code Llama code generation models from Meta are now available via Amazon SageMaker JumpStart",
+            "inLanguage": "en-US",
+            "description": "Today, we are excited to announce Code Llama foundation models, developed by Meta, are available for customers through Amazon SageMaker JumpStart to deploy with one click for running inference....",
+            "headline": "Code Llama code generation models from Meta are now available via Amazon SageMaker JumpStart",
+            "articleSection": "Amazon SageMaker",
+            "url": "Code Llama code generation models from Meta are now available via Amazon SageMaker JumpStart"
+          }
+        ],
+        "metatags": [
+          {
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15684-00-1-1017x630.png",
+            "inlanguage": "en-US",
+            "viewport": "width=device-width, initial-scale=1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15684-00-1-1024x634.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Generative AI | AWS Machine Learning Blog",
+      "htmlTitle": "Generative AI | AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/category/artificial-intelligence/generative-ai/page/38/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Dec 22, 2023 ... Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain. by Kyle Blocksom on 22 DEC 2023 in Amazon Bedrock\u00a0...",
+      "htmlSnippet": "Dec 22, 2023 <b>...</b> Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and <b>LangChain</b>. by Kyle Blocksom on 22 DEC 2023 in Amazon Bedrock&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/artificial.../38/",
+      "htmlFormattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/artificial.../38/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyK8LrsBSG8eEUUZEGipW-1fl4Kp6fPVpGlxEq0aPpBYWIhaK-cwX73DM&s",
+            "width": "345",
+            "height": "146"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-12-22T08:38:29-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/19/ML-15256-agent-1260x536.png",
+            "bookmark": "Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain",
+            "name": "Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain",
+            "inLanguage": "en-US",
+            "description": "Generative AI agents are capable of producing human-like responses and engaging in natural language conversations by orchestrating a chain of calls to foundation models (FMs) and other augmenting...",
+            "headline": "Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain",
+            "articleSection": "Amazon Bedrock",
+            "url": "Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain"
+          },
+          {
+            "datePublished": "2023-12-14T13:48:11-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/14/ML-16046-image001-879x630.jpg",
+            "bookmark": "Boost productivity on Amazon SageMaker Studio: Introducing JupyterLab Spaces and generative AI tools",
+            "name": "Boost productivity on Amazon SageMaker Studio: Introducing JupyterLab Spaces and generative AI tools",
+            "inLanguage": "en-US",
+            "description": "Amazon SageMaker Studio offers a broad set of fully managed integrated development environments (IDEs) for machine learning (ML) development, including JupyterLab, Code Editor based on Code-OSS...",
+            "headline": "Boost productivity on Amazon SageMaker Studio: Introducing JupyterLab Spaces and generative AI tools",
+            "articleSection": "Advanced (300)",
+            "url": "Boost productivity on Amazon SageMaker Studio: Introducing JupyterLab Spaces and generative AI tools"
+          },
+          {
+            "datePublished": "2023-12-13T08:16:28-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/13/fine-tune-llama-2-qlora.jpg",
+            "bookmark": "Fine-tune Llama 2 using QLoRA and Deploy it on Amazon SageMaker with AWS Inferentia2",
+            "name": "Fine-tune Llama 2 using QLoRA and Deploy it on Amazon SageMaker with AWS Inferentia2",
+            "inLanguage": "en-US",
+            "description": "In this post, we showcase fine-tuning a Llama 2 model using a Parameter-Efficient Fine-Tuning (PEFT) method and deploy the fine-tuned model on AWS Inferentia2. We use the AWS Neuron software...",
+            "headline": "Fine-tune Llama 2 using QLoRA and Deploy it on Amazon SageMaker with AWS Inferentia2",
+            "articleSection": "Amazon SageMaker",
+            "url": "Fine-tune Llama 2 using QLoRA and Deploy it on Amazon SageMaker with AWS Inferentia2"
+          },
+          {
+            "datePublished": "2023-12-12T10:28:35-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/12/frugality-meets-accuracy.jpg",
+            "bookmark": "Frugality meets Accuracy: Cost-efficient training of GPT NeoX and Pythia models with AWS Trainium",
+            "name": "Frugality meets Accuracy: Cost-efficient training of GPT NeoX and Pythia models with AWS Trainium",
+            "inLanguage": "en-US",
+            "description": "Large language models (or LLMs) have become a topic of daily conversations. Their quick adoption is evident by the amount of time required to reach a 100 million users, which has gone from...",
+            "headline": "Frugality meets Accuracy: Cost-efficient training of GPT NeoX and Pythia models with AWS Trainium",
+            "articleSection": "Artificial Intelligence",
+            "url": "Frugality meets Accuracy: Cost-efficient training of GPT NeoX and Pythia models with AWS Trainium"
+          },
+          {
+            "datePublished": "2023-12-06T07:12:53-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/20/ML_15164_image004-1078x630.png",
+            "bookmark": "Boosting RAG-based intelligent document assistants using entity extraction, SQL querying, and agents with Amazon Bedrock",
+            "name": "Boosting RAG-based intelligent document assistants using entity extraction, SQL querying, and agents with Amazon Bedrock",
+            "inLanguage": "en-US",
+            "description": "Conversational AI has come a long way in recent years thanks to the rapid developments in generative AI, especially the performance improvements of large language models (LLMs) introduced by...",
+            "headline": "Boosting RAG-based intelligent document assistants using entity extraction, SQL querying, and agents with Amazon Bedrock",
+            "articleSection": "Amazon Bedrock",
+            "url": "Boosting RAG-based intelligent document assistants using entity extraction, SQL querying, and agents with Amazon Bedrock"
+          },
+          {
+            "datePublished": "2023-12-05T09:36:42-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/19/AWS-Blog-Fig3_SGTDeploymentOptions-1113x630.jpg",
+            "bookmark": "Foundational data protection for enterprise LLM acceleration with Protopia AI",
+            "name": "Foundational data protection for enterprise LLM acceleration with Protopia AI",
+            "inLanguage": "en-US",
+            "description": "The post describes how you can overcome the challenges of retaining data ownership and preserving data privacy while using LLMs by deploying Protopia AI\u2019s Stained Glass Transform to protect...",
+            "headline": "Foundational data protection for enterprise LLM acceleration with Protopia AI",
+            "articleSection": "Artificial Intelligence",
+            "url": "Foundational data protection for enterprise LLM acceleration with Protopia AI"
+          },
+          {
+            "datePublished": "2023-11-30T14:36:24-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/08/GenAI-Stack-1120x630.jpg",
+            "bookmark": "Welcome to a New Era of Building in the Cloud with Generative AI on AWS",
+            "name": "Welcome to a New Era of Building in the Cloud with Generative AI on AWS",
+            "inLanguage": "en-US",
+            "description": "We believe generative AI has the potential over time to transform virtually every customer experience we know. The number of companies launching generative AI applications on AWS is substantial...",
+            "headline": "Welcome to a New Era of Building in the Cloud with Generative AI on AWS",
+            "articleSection": "Amazon Bedrock",
+            "url": "Welcome to a New Era of Building in the Cloud with Generative AI on AWS"
+          },
+          {
+            "datePublished": "2023-11-30T09:43:22-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/29/featured-images-ML-15531-1120x630.jpg",
+            "bookmark": "Easily build semantic image search using Amazon Titan",
+            "name": "Easily build semantic image search using Amazon Titan",
+            "inLanguage": "en-US",
+            "description": "Digital publishers are continuously looking for ways to streamline and automate their media workflows to generate and publish new content as rapidly as they can, but without foregoing quality....",
+            "headline": "Easily build semantic image search using Amazon Titan",
+            "articleSection": "Amazon Bedrock",
+            "url": "Easily build semantic image search using Amazon Titan"
+          },
+          {
+            "datePublished": "2023-11-29T17:19:49-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/21/ML15636_01-1260x305.png",
+            "bookmark": "Operationalize LLM Evaluation at Scale using Amazon SageMaker Clarify and MLOps services",
+            "name": "Operationalize LLM Evaluation at Scale using Amazon SageMaker Clarify and MLOps services",
+            "inLanguage": "en-US",
+            "description": "In the last few years Large Language Models (LLMs) have risen to prominence as outstanding tools capable of understanding, generating and manipulating text with unprecedented proficiency. Their...",
+            "headline": "Operationalize LLM Evaluation at Scale using Amazon SageMaker Clarify and MLOps services",
+            "articleSection": "Amazon SageMaker",
+            "url": "Operationalize LLM Evaluation at Scale using Amazon SageMaker Clarify and MLOps services"
+          }
+        ],
+        "metatags": [
+          {
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/19/ML-15256-agent-1260x536.png",
+            "inlanguage": "en-US",
+            "viewport": "width=device-width, initial-scale=1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/19/ML-15256-agent-1024x435.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Solutions for building modern applications with Amazon ElastiCache ...",
+      "htmlTitle": "Solutions for building modern applications with Amazon ElastiCache ...",
+      "link": "https://aws.amazon.com/blogs/database/solutions-for-building-modern-applications-with-amazon-elasticache-and-amazon-memorydb-for-redis/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Dec 1, 2023 ... It allows applications to be context-aware. LangChain's ConversationSummaryBufferMemory uses ElastiCache by retrieving and summarizing past conversations, which\u00a0...",
+      "htmlSnippet": "Dec 1, 2023 <b>...</b> It allows applications to be context-aware. <b>LangChain&#39;s</b> ConversationSummaryBufferMemory uses ElastiCache by retrieving and summarizing past conversations, which&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../solutions-for-building-modern-applications-with...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../solutions-for-building-modern-applications-with...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_4bvCZRrx4_u7E8D06uXu3snYsFDIFjhxkJc8KD1TxbeTR0cZo--u5a0&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-12-01T13:34:58-07:00",
+            "noopener": "In-memory databases",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2023/11/29/DBBLOG-3737-featured-images-1120x630.jpg",
+            "articleBody": "In-memory databases are ideal for applications that require microsecond response times and high throughput, such as caching, gaming, session stores, geo-spatial services, queuing, real-time...",
+            "name": "Solutions for building modern applications with Amazon ElastiCache and Amazon MemoryDB for Redis",
+            "inLanguage": "en-US",
+            "headline": "Solutions for building modern applications with Amazon ElastiCache and Amazon MemoryDB for Redis",
+            "articleSection": "Amazon ElastiCache",
+            "url": "https://aws.amazon.com/blogs/database/solutions-for-building-modern-applications-with-amazon-elasticache-and-amazon-memorydb-for-redis/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2023/11/29/DBBLOG-3737-featured-images-1120x630.jpg",
+            "og:image:width": "1120",
+            "article:published_time": "2023-12-01T13:34:58-07:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In-memory databases are ideal for applications that require microsecond response times and high throughput, such as caching, gaming, session stores, geo-spatial services, queuing, real-time data analytics and feature stores for machine learning (ML). In this In-Memory Database Bluebook, we provide you with a list of Amazon ElastiCache and Amazon MemoryDB for Redis code samples and [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2023/11/29/DBBLOG-3737-featured-images-1120x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-12-01T13:34:58-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2023/11/29/DBBLOG-3737-featured-images-1120x630.jpg",
+            "og:type": "article",
+            "article:section": "Amazon ElastiCache",
+            "twitter:title": "Solutions for building modern applications with Amazon ElastiCache and Amazon MemoryDB for Redis | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Solutions for building modern applications with Amazon ElastiCache and Amazon MemoryDB for Redis | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2023-12-01T13:34:58-07:00",
+            "article:tag": "Amazon ElastiCache",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In-memory databases are ideal for applications that require microsecond response times and high throughput, such as caching, gaming, session stores, geo-spatial services, queuing, real-time data analytics and feature stores for machine learning (ML). In this In-Memory Database Bluebook, we provide you with a list of Amazon ElastiCache and Amazon MemoryDB for Redis code samples and [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/database/solutions-for-building-modern-applications-with-amazon-elasticache-and-amazon-memorydb-for-redis/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2023/11/29/DBBLOG-3737-featured-images-1120x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Generative AI Assistants Enhance Productivity and Personalize the ...",
+      "htmlTitle": "Generative AI Assistants Enhance Productivity and Personalize the ...",
+      "link": "https://aws.amazon.com/blogs/apn/generative-ai-assistants-enhance-productivity-and-personalize-the-self-service-employee-experience/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Dec 15, 2023 ... LangChain, a publicly available framework for building generative AI applications, is used for orchestration between Amazon Kendra and Amazon Bedrock.",
+      "htmlSnippet": "Dec 15, 2023 <b>...</b> <b>LangChain</b>, a publicly available framework for building generative AI applications, is used for orchestration between Amazon Kendra and Amazon Bedrock.",
+      "formattedUrl": "https://aws.amazon.com/.../generative-ai-assistants-enhance-productivity-an...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../generative-ai-assistants-enhance-productivity-an...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSokh-zd22MuzKO9Pe55x_S5AFY9GOzOD_7Q16opNse7LXycYmkhCnCQZia&s",
+            "width": "318",
+            "height": "159"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-12-15T10:00:31-08:00",
+            "noopener": "Cognizant",
+            "image": "https://d2908q01vomqb2.cloudfront.net/77de68daecd823babbb58edb1c8e14d7106e83bb/2023/12/15/Cognizant-APN-Blog-121523-1260x630.png",
+            "keywords": "AWS Competency Partners, AWS MSP Partner Program, AWS Partner Guest Post, AWS Partner Solutions Architects (SA), AWS Partner Success Stories, AWS Premier Tier Services Partners, AWS Public...",
+            "articleBody": "By Manish Madhukar, Client Partner \u2013 Cognizant By ManojKumar Kotakonda, Technical Lead \u2013 Cognizant By Bala KP and Deepak Singh, Sr. Partner Solutions Architects \u2013 AWS By Jasmine Rasheed...",
+            "name": "Generative AI Assistants Enhance Productivity and Personalize the Self-Service Employee Experience",
+            "inLanguage": "en-US",
+            "tag": "AWS Competency Partners",
+            "headline": "Generative AI Assistants Enhance Productivity and Personalize the Self-Service Employee Experience",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/apn/generative-ai-assistants-enhance-productivity-and-personalize-the-self-service-employee-experience/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/77de68daecd823babbb58edb1c8e14d7106e83bb/2023/12/15/Cognizant-APN-Blog-121523-1260x630.png",
+            "og:image:width": "1260",
+            "article:published_time": "2023-12-15T10:00:31-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Organizations face challenges managing and sharing knowledge. Traditionally, employees waste time searching documents or asking experts for guidance. AI assistants address this by quickly providing relevant, personalized responses. As Cognizant's HR assistant use case shows, generative AI solutions enable self-service access to tailored knowledge that can reshape workplace efficiency by streamlining processes, reducing response times, and empowering employees.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/77de68daecd823babbb58edb1c8e14d7106e83bb/2023/12/15/Cognizant-APN-Blog-121523-1260x630.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-01-04T12:11:38-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/77de68daecd823babbb58edb1c8e14d7106e83bb/2023/12/15/Cognizant-APN-Blog-121523-1260x630.png",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Generative AI Assistants Enhance Productivity and Personalize the Self-Service Employee Experience | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Generative AI Assistants Enhance Productivity and Personalize the Self-Service Employee Experience | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-01-04T12:11:38-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Organizations face challenges managing and sharing knowledge. Traditionally, employees waste time searching documents or asking experts for guidance. AI assistants address this by quickly providing relevant, personalized responses. As Cognizant's HR assistant use case shows, generative AI solutions enable self-service access to tailored knowledge that can reshape workplace efficiency by streamlining processes, reducing response times, and empowering employees.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/apn/generative-ai-assistants-enhance-productivity-and-personalize-the-self-service-employee-experience/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/77de68daecd823babbb58edb1c8e14d7106e83bb/2023/12/15/Cognizant-APN-Blog-121523-1260x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Automate the insurance claim lifecycle using Amazon Bedrock ...",
+      "htmlTitle": "Automate the insurance claim lifecycle using Amazon Bedrock ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/automate-the-insurance-claim-lifecycle-using-agents-and-knowledge-bases-for-amazon-bedrock/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Feb 8, 2024 ... For other key considerations, refer to Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain. Conclusion.",
+      "htmlSnippet": "Feb 8, 2024 <b>...</b> For other key considerations, refer to Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and <b>LangChain</b>. Conclusion.",
+      "formattedUrl": "https://aws.amazon.com/.../automate-the-insurance-claim-lifecycle-using-ag...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../automate-the-insurance-claim-lifecycle-using-ag...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSejD5GnqT4odCozm_khgBFshgpujyf0QeQ1jiU9p4B-WmGrglM6JaZYEc&s",
+            "width": "277",
+            "height": "182"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-02-08T09:37:14-08:00",
+            "noopener": "Generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/02/05/ML-15921-kb-embeddings-960x630.png",
+            "articleBody": "Generative AI agents are a versatile and powerful tool for large enterprises. They can enhance operational efficiency, customer service, and decision-making while reducing costs and enabling...",
+            "name": "Automate the insurance claim lifecycle using Amazon Bedrock Agents and Knowledge Bases",
+            "inLanguage": "en-US",
+            "headline": "Automate the insurance claim lifecycle using Amazon Bedrock Agents and Knowledge Bases",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/automate-the-insurance-claim-lifecycle-using-agents-and-knowledge-bases-for-amazon-bedrock/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/02/05/ML-15921-kb-embeddings-960x630.png",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/02/05/ML-15921-kb-embeddings-960x630.png",
+            "og:type": "article",
+            "og:image:width": "960",
+            "article:section": "Amazon Bedrock",
+            "article:published_time": "2024-02-08T09:37:14-08:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Automate the insurance claim lifecycle using Amazon Bedrock Agents and Knowledge Bases | Amazon Web Services",
+            "og:site_name": "Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Automate the insurance claim lifecycle using Amazon Bedrock Agents and Knowledge Bases | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-08-29T10:32:53-08:00",
+            "og:description": "Generative AI agents are a versatile and powerful tool for large enterprises. They can enhance operational efficiency, customer service, and decision-making while reducing costs and enabling innovation. These agents excel at automating a wide range of routine and repetitive tasks, such as data entry, customer support inquiries, and content generation. Moreover, they can orchestrate complex, [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/02/05/ML-15921-kb-embeddings-960x630.png",
+            "article:tag": "Amazon Bedrock",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-08-29T10:32:53-08:00",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Generative AI agents are a versatile and powerful tool for large enterprises. They can enhance operational efficiency, customer service, and decision-making while reducing costs and enabling innovation. These agents excel at automating a wide range of routine and repetitive tasks, such as data entry, customer support inquiries, and content generation. Moreover, they can orchestrate complex, [\u2026]",
+            "og:locale": "en_US",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/automate-the-insurance-claim-lifecycle-using-agents-and-knowledge-bases-for-amazon-bedrock/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/02/05/ML-15921-kb-embeddings-960x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "A generative AI-powered solution on Amazon SageMaker to help ...",
+      "htmlTitle": "A generative AI-powered solution on Amazon SageMaker to help ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/a-generative-ai-powered-solution-on-amazon-sagemaker-to-help-amazon-eu-design-and-construction/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Sep 27, 2023 ... If not, you can use RAG to generate the response. LangChain \u2013 We use LangChain to build a workflow to respond to the incoming questions. End-user UI \u2013 This is\u00a0...",
+      "htmlSnippet": "Sep 27, 2023 <b>...</b> If not, you can use RAG to generate the response. <b>LangChain</b> \u2013 We use <b>LangChain</b> to build a workflow to respond to the incoming questions. End-user UI \u2013 This is&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../a-generative-ai-powered-solution-on-amazon-sa...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../a-generative-ai-powered-solution-on-amazon-sa...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmoqE5Fm9OJfaKTJnKYksT5QxvDj8fvuxB2joDZTUI3xzmJFfSMzDNL3hg&s",
+            "width": "333",
+            "height": "152"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-09-27T10:50:49-08:00",
+            "noopener": "generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/12/GESS_LLM_architecture_V4.1.png",
+            "articleBody": "The Amazon EU Design and Construction (Amazon D&C) team is the engineering team designing and constructing Amazon Warehouses across Europe and the MENA region. The design and deployment processes...",
+            "name": "A generative AI-powered solution on Amazon SageMaker to help Amazon EU Design and Construction",
+            "inLanguage": "en-US",
+            "headline": "A generative AI-powered solution on Amazon SageMaker to help Amazon EU Design and Construction",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/a-generative-ai-powered-solution-on-amazon-sagemaker-to-help-amazon-eu-design-and-construction/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/12/GESS_LLM_architecture_V4.1.png",
+            "og:image:width": "1115",
+            "article:published_time": "2023-09-27T10:50:49-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "The Amazon EU Design and Construction (Amazon D&C) team is the engineering team designing and constructing Amazon Warehouses across Europe and the MENA region. The design and deployment processes of projects involve many types of Requests for Information (RFIs) about engineering requirements regarding Amazon and project-specific guidelines. These requests range from simple retrieval of baseline [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/12/GESS_LLM_architecture_V4.1.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-09-29T14:41:46-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/12/GESS_LLM_architecture_V4.1.png",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "A generative AI-powered solution on Amazon SageMaker to help Amazon EU Design and Construction | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "A generative AI-powered solution on Amazon SageMaker to help Amazon EU Design and Construction | Amazon Web Services",
+            "og:image:height": "509",
+            "og:updated_time": "2023-09-29T14:41:46-08:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "The Amazon EU Design and Construction (Amazon D&C) team is the engineering team designing and constructing Amazon Warehouses across Europe and the MENA region. The design and deployment processes of projects involve many types of Requests for Information (RFIs) about engineering requirements regarding Amazon and project-specific guidelines. These requests range from simple retrieval of baseline [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/a-generative-ai-powered-solution-on-amazon-sagemaker-to-help-amazon-eu-design-and-construction/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/12/GESS_LLM_architecture_V4.1.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Amazon Bedrock | AWS Machine Learning Blog",
+      "htmlTitle": "Amazon Bedrock | AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/category/artificial-intelligence/amazon-machine-learning/amazon-bedrock/page/39/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Oct 27, 2023 ... Gartner predicts that \u201cby 2025, 30% of outbound marketing messages [\u2026] Intelligent document processing with Amazon Textract, Amazon Bedrock, and LangChain. by\u00a0...",
+      "htmlSnippet": "Oct 27, 2023 <b>...</b> Gartner predicts that \u201cby 2025, 30% of outbound marketing messages [\u2026] Intelligent document processing with Amazon Textract, Amazon Bedrock, and <b>LangChain</b>. by&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/.../39/",
+      "htmlFormattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/.../39/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPtd5ETrSXHs9AKrOFydflxH-cIC_SPMLPXStGKMiD8wg3M_Yu4Kd5YpQ&s",
+            "width": "318",
+            "height": "159"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-10-27T08:30:52-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/27/elevate-your-marketing-1260x630.jpg",
+            "bookmark": "Elevate your marketing solutions with Amazon Personalize and generative AI",
+            "name": "Elevate your marketing solutions with Amazon Personalize and generative AI",
+            "inLanguage": "en-US",
+            "description": "Generative artificial intelligence is transforming how enterprises do business. Organizations are using AI to improve data-driven decisions, enhance omnichannel experiences, and drive next-generati...",
+            "headline": "Elevate your marketing solutions with Amazon Personalize and generative AI",
+            "articleSection": "Amazon Bedrock",
+            "url": "Elevate your marketing solutions with Amazon Personalize and generative AI"
+          },
+          {
+            "datePublished": "2023-10-24T12:52:03-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/13/map-reduce-workflow-1260x604.png",
+            "bookmark": "Intelligent document processing with Amazon Textract, Amazon Bedrock, and LangChain",
+            "name": "Intelligent document processing with Amazon Textract, Amazon Bedrock, and LangChain",
+            "inLanguage": "en-US",
+            "description": "In today\u2019s information age, the vast volumes of data housed in countless documents present both a challenge and an opportunity for businesses. Traditional document processing methods often...",
+            "headline": "Intelligent document processing with Amazon Textract, Amazon Bedrock, and LangChain",
+            "articleSection": "Amazon Bedrock",
+            "url": "Intelligent document processing with Amazon Textract, Amazon Bedrock, and LangChain"
+          },
+          {
+            "datePublished": "2023-09-21T08:48:28-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/11/Optimize_generative_AI_workloads_for_Sustainabilit_11092023_1-1.png",
+            "bookmark": "Optimize generative AI workloads for environmental sustainability",
+            "name": "Optimize generative AI workloads for environmental sustainability",
+            "inLanguage": "en-US",
+            "description": "To add to our guidance for optimizing deep learning workloads for sustainability on AWS, this post provides recommendations that are specific to generative AI workloads. In particular, we provide...",
+            "headline": "Optimize generative AI workloads for environmental sustainability",
+            "articleSection": "Amazon Bedrock",
+            "url": "Optimize generative AI workloads for environmental sustainability"
+          },
+          {
+            "datePublished": "2023-09-19T08:23:49-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/08/Picture1-6-1203x630.png",
+            "bookmark": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets",
+            "name": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets",
+            "inLanguage": "en-US",
+            "description": "Multi-modal data is a valuable component of the financial industry, encompassing market, economic, customer, news and social media, and risk data. Financial organizations generate, collect,...",
+            "headline": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets",
+            "articleSection": "Amazon Bedrock",
+            "url": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets"
+          },
+          {
+            "datePublished": "2023-09-06T10:01:44-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/06/featured-images-ML-14330-1120x630.jpg",
+            "bookmark": "Build a secure enterprise application with Generative AI and RAG using Amazon SageMaker JumpStart",
+            "name": "Build a secure enterprise application with Generative AI and RAG using Amazon SageMaker JumpStart",
+            "inLanguage": "en-US",
+            "description": "In this post, we build a secure enterprise application using AWS Amplify that invokes an Amazon SageMaker JumpStart foundation model, Amazon SageMaker endpoints, and Amazon OpenSearch Service...",
+            "headline": "Build a secure enterprise application with Generative AI and RAG using Amazon SageMaker JumpStart",
+            "articleSection": "Amazon Bedrock",
+            "url": "Build a secure enterprise application with Generative AI and RAG using Amazon SageMaker JumpStart"
+          },
+          {
+            "datePublished": "2023-09-01T07:33:46-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/01/featured-images-ML-14962-1120x630.jpg",
+            "bookmark": "FMOps/LLMOps: Operationalize generative AI and differences with MLOps",
+            "name": "FMOps/LLMOps: Operationalize generative AI and differences with MLOps",
+            "inLanguage": "en-US",
+            "description": "Nowadays, the majority of our customers is excited about large language models (LLMs) and thinking how generative AI could transform their business. However, bringing such solutions and models...",
+            "headline": "FMOps/LLMOps: Operationalize generative AI and differences with MLOps",
+            "articleSection": "Amazon Bedrock",
+            "url": "FMOps/LLMOps: Operationalize generative AI and differences with MLOps"
+          },
+          {
+            "datePublished": "2023-08-03T13:03:51-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/07/26/How-to-get-started.png",
+            "bookmark": "Enhancing AWS intelligent document processing with generative AI",
+            "name": "Enhancing AWS intelligent document processing with generative AI",
+            "inLanguage": "en-US",
+            "description": "Data classification, extraction, and analysis can be challenging for organizations that deal with volumes of documents. Traditional document processing solutions are manual, expensive, error...",
+            "headline": "Enhancing AWS intelligent document processing with generative AI",
+            "articleSection": "Amazon Bedrock",
+            "url": "Enhancing AWS intelligent document processing with generative AI"
+          }
+        ],
+        "metatags": [
+          {
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/27/elevate-your-marketing-1260x630.jpg",
+            "inlanguage": "en-US",
+            "viewport": "width=device-width, initial-scale=1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/27/elevate-your-marketing-1024x512.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Streamline financial workflows with generative AI for email ...",
+      "htmlTitle": "Streamline financial workflows with generative AI for email ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/streamline-financial-workflows-with-generative-ai-for-email-automation/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Jun 18, 2024 ... ... LangChain as a document loader to extract data from documents and use generative AI capabilities within the various IDP phases. The following imports are\u00a0...",
+      "htmlSnippet": "Jun 18, 2024 <b>...</b> ... <b>LangChain</b> as a document loader to extract data from documents and use generative AI capabilities within the various IDP phases. The following imports are&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../streamline-financial-workflows-with-generative-...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../streamline-financial-workflows-with-generative-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRftvZ_d3VSPxkenRcIXuwPMMIEHmqUazb7EXWfRGpzfNqo6XIu5H8NdVU&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-06-18T09:04:36-08:00",
+            "noopener": "generative artificial intelligence (AI)",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/18/streamling-financial-workflows.jpg",
+            "articleBody": "Many companies across all industries still rely on laborious, error-prone, manual procedures to handle documents, especially those that are sent to them by email. Despite the availability of...",
+            "name": "Streamline financial workflows with generative AI for email automation",
+            "inLanguage": "en-US",
+            "headline": "Streamline financial workflows with generative AI for email automation",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/streamline-financial-workflows-with-generative-ai-for-email-automation/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/18/streamling-financial-workflows.jpg",
+            "og:image:width": "827",
+            "article:published_time": "2024-06-18T09:04:36-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "This post explains a generative artificial intelligence (AI) technique to extract insights from business emails and attachments. It examines how AI can optimize financial workflow processes by automatically summarizing documents, extracting data, and categorizing information from email attachments. This enables companies to serve more clients, direct employees to higher-value tasks, speed up processes, lower expenses, enhance data accuracy, and increase efficiency.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/18/streamling-financial-workflows.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-06-18T09:04:36-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/18/streamling-financial-workflows.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Streamline financial workflows with generative AI for email automation | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Streamline financial workflows with generative AI for email automation | Amazon Web Services",
+            "og:image:height": "464",
+            "og:updated_time": "2024-06-18T09:04:36-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "This post explains a generative artificial intelligence (AI) technique to extract insights from business emails and attachments. It examines how AI can optimize financial workflow processes by automatically summarizing documents, extracting data, and categorizing information from email attachments. This enables companies to serve more clients, direct employees to higher-value tasks, speed up processes, lower expenses, enhance data accuracy, and increase efficiency.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/streamline-financial-workflows-with-generative-ai-for-email-automation/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/18/streamling-financial-workflows.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

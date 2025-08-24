@@ -1,0 +1,478 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "51",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "51",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 21,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "51",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 31,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.153676,
+    "formattedSearchTime": "0.15",
+    "totalResults": "51",
+    "formattedTotalResults": "51"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Announcing OCI 2024 Data Science Professional Certification and ...",
+      "htmlTitle": "Announcing OCI 2024 Data Science Professional Certification and ...",
+      "link": "https://blogs.oracle.com/oracleuniversity/post/announcing-oci-2024-data-science-professional-certification-and-course",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jul 11, 2024 ... What's new in the 2024 course \u00b7 Deploy LangChain based RAG to OCI Data Science \u00b7 OCI AI Quick Actions \u00b7 Model Deployment with Autoscaling \u00b7 Operators\u00a0...",
+      "htmlSnippet": "Jul 11, 2024 <b>...</b> What&#39;s new in the 2024 course &middot; Deploy <b>LangChain</b> based RAG to OCI Data Science &middot; OCI AI Quick Actions &middot; Model Deployment with Autoscaling &middot; Operators&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../announcing-oci-2024-data-science-professional-...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../announcing-oci-2024-data-science-professional-...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4E8E79AD369F4C3090FE153CBEEDF53E/Medium?cb=_cache_ba9e&format=jpg&channelToken=9a3042b6c13246159a7ca7e3b2634337",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Announcing OCI 2024 Data Science Professional Certification and Course",
+            "author": "Himanshu Raj",
+            "og:title": "Announcing OCI 2024 Data Science Professional Certification and Course",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/oracleuniversity/",
+            "title": "Announcing OCI 2024 Data Science Professional Certification and Course",
+            "og:description": "Data science is driving a transformative wave in technology, heralding an era of unprecedented innovation. Mastery of data science is essential for organizations aiming to stay ahead and foster creativity.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4E8E79AD369F4C3090FE153CBEEDF53E/Medium?cb=_cache_ba9e&format=jpg&channelToken=9a3042b6c13246159a7ca7e3b2634337",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Data science is driving a transformative wave in technology, heralding an era of unprecedented innovation. Mastery of data science is essential for organizations aiming to stay ahead and foster creativity.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/oracleuniversity/post/announcing-oci-2024-data-science-professional-certification-and-course",
+            "publish_date": "July 11, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle University Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4E8E79AD369F4C3090FE153CBEEDF53E/Medium?cb=_cache_ba9e&format=jpg&channelToken=9a3042b6c13246159a7ca7e3b2634337"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "The Future of Generative AI: What Enterprises Need to Know",
+      "htmlTitle": "The Future of Generative AI: What Enterprises Need to Know",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/future-generative-ai-what-enterprises-need-to-know",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Mar 5, 2024 ... We've also added improvements to make it easier to work with LLMs with functionality such as LangChain integration, endpoint management, and content moderation.",
+      "htmlSnippet": "Mar 5, 2024 <b>...</b> We&#39;ve also added improvements to make it easier to work with LLMs with functionality such as <b>LangChain</b> integration, endpoint management, and content moderation.",
+      "formattedUrl": "https://blogs.oracle.com/.../future-generative-ai-what-enterprises-need-to-kn...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../future-generative-ai-what-enterprises-need-to-kn...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT5D806D7C2E69448CAA65280E3CAC3FCF/Medium?cb=_cache_c721&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "The Future of Generative AI: What Enterprises Need to Know",
+            "author": "Greg Pavlik",
+            "og:title": "The Future of Generative AI: What Enterprises Need to Know",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "The Future of Generative AI: What Enterprises Need to Know",
+            "og:description": "tbd",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT5D806D7C2E69448CAA65280E3CAC3FCF/Medium?cb=_cache_c721&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "tbd",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/future-generative-ai-what-enterprises-need-to-know",
+            "category": "Oracle AI",
+            "publish_date": "March 5, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT5D806D7C2E69448CAA65280E3CAC3FCF/Medium?cb=_cache_c721&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "OCI Flow Logs Unveils Enhancements To Streamline Your Network ...",
+      "htmlTitle": "OCI Flow Logs Unveils Enhancements To Streamline Your Network ...",
+      "link": "https://blogs.oracle.com/cloud-infrastructure/post/oci-flow-logs-enhancements-network-monitoring",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Oct 10, 2023 ... Capturing purposeful real-time network flow data can be unruly, like trying to find a needle in a haystack without a magnet. Flow logs now offer a new\u00a0...",
+      "htmlSnippet": "Oct 10, 2023 <b>...</b> Capturing purposeful real-time network flow data can be unruly, like trying to find a needle in a <b>haystack</b> without a magnet. Flow logs now offer a new&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../oci-flow-logs-enhancements-network-monitorin...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../oci-flow-logs-enhancements-network-monitorin...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTD32DD350DFAC4DDE8F6FAF507908D441/Medium?cb=_cache_be59&format=jpg&channelToken=f7814d202b7d468686f50574164024ec",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "OCI Flow Logs: Announcing Simplified User Experience, Capture Filters and Targeted Enablement Points",
+            "author": "Troy Levin",
+            "og:title": "OCI Flow Logs: Announcing Simplified User Experience, Capture Filters and Targeted Enablement Points",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/cloud-infrastructure/",
+            "title": "OCI Flow Logs: Announcing Simplified User Experience, Capture Filters and Targeted Enablement Points",
+            "og:description": "We are pleased to announce the general availability of exciting new features for OCI Flow Logs service in all commercial regions. These features offer simplified user experience, granular filtering option and targeted enablement.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTD32DD350DFAC4DDE8F6FAF507908D441/Medium?cb=_cache_be59&format=jpg&channelToken=f7814d202b7d468686f50574164024ec",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "We are pleased to announce the general availability of exciting new features for OCI Flow Logs service in all commercial regions. These features offer simplified user experience, granular filtering option and targeted enablement.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/cloud-infrastructure/post/oci-flow-logs-enhancements-network-monitoring",
+            "category": "Technical Solutions,Product News",
+            "publish_date": "October 10, 2023",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle Cloud Infrastructure Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTD32DD350DFAC4DDE8F6FAF507908D441/Medium?cb=_cache_be59&format=jpg&channelToken=f7814d202b7d468686f50574164024ec"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Announcing OCI 2024 Generative AI Professional Certification and ...",
+      "htmlTitle": "Announcing OCI 2024 Generative AI Professional Certification and ...",
+      "link": "https://blogs.oracle.com/oracleuniversity/post/announcing-oci-2024-generative-ai-professional-certification-and-course",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Apr 23, 2024 ... Then, we dive-deep into the LangChain framework, including Prompts, Models and Chains. Next, we add memory to make our chatbot conversational and implement RAG\u00a0...",
+      "htmlSnippet": "Apr 23, 2024 <b>...</b> Then, we dive-deep into the <b>LangChain</b> framework, including Prompts, Models and Chains. Next, we add memory to make our chatbot conversational and implement RAG&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../announcing-oci-2024-generative-ai-professional...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../announcing-oci-2024-generative-ai-professional...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT25E298BAA6E646EF999B2DF4F9703D11/Medium?cb=_cache_458f&format=jpg&channelToken=9a3042b6c13246159a7ca7e3b2634337",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Announcing OCI 2024 Generative AI Professional Certification and Course",
+            "author": "Rohit Rahi",
+            "og:title": "Announcing OCI 2024 Generative AI Professional Certification and Course",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/oracleuniversity/",
+            "title": "Announcing OCI 2024 Generative AI Professional Certification and Course",
+            "og:description": "Get free certification through July 31, 2024",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT25E298BAA6E646EF999B2DF4F9703D11/Medium?cb=_cache_458f&format=jpg&channelToken=9a3042b6c13246159a7ca7e3b2634337",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Get free certification through July 31, 2024",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/oracleuniversity/post/announcing-oci-2024-generative-ai-professional-certification-and-course",
+            "publish_date": "April 23, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle University Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT25E298BAA6E646EF999B2DF4F9703D11/Medium?cb=_cache_458f&format=jpg&channelToken=9a3042b6c13246159a7ca7e3b2634337"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Troubleshooting HTTP 429 errors in Oracle Integration",
+      "htmlTitle": "Troubleshooting HTTP 429 errors in Oracle Integration",
+      "link": "https://blogs.oracle.com/ateam/post/troubleshooting-http-429-errors-in-oracle-integration",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Aug 20, 2023 ... Shreenidhi Raghuram \u00b7 Leveraging LangChain and LLM for Seamless Oracle Database Queries \u00b7 OCI IAM RADIUS Proxy (Part 1) - Enforce Strong Authentication (MFA) For\u00a0...",
+      "htmlSnippet": "Aug 20, 2023 <b>...</b> Shreenidhi Raghuram &middot; Leveraging <b>LangChain</b> and LLM for Seamless Oracle Database Queries &middot; OCI IAM RADIUS Proxy (Part 1) - Enforce Strong Authentication (MFA) For&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../troubleshooting-http-429-errors-in-oracle-integr...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../troubleshooting-http-429-errors-in-oracle-integr...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Troubleshooting HTTP 429 errors in Oracle Integration",
+            "author": "Shreenidhi Raghuram",
+            "og:title": "Troubleshooting HTTP 429 errors in Oracle Integration",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ateam/",
+            "title": "Troubleshooting HTTP 429 errors in Oracle Integration",
+            "og:description": "In this blog we will see the scenarios under which we receive HTTP 429 errors with Oracle Integration and what is required to resolve the errors",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "In this blog we will see the scenarios under which we receive HTTP 429 errors with Oracle Integration and what is required to resolve the errors",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ateam/post/troubleshooting-http-429-errors-in-oracle-integration",
+            "publish_date": "August 20, 2023",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "A-Team Chronicles"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Oracle Announces General Availability of AI Vector Search in Oracle ...",
+      "htmlTitle": "Oracle Announces General Availability of AI Vector Search in Oracle ...",
+      "link": "https://blogs.oracle.com/database/post/oracle-announces-general-availability-of-ai-vector-search-in-oracle-database-23ai",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "May 2, 2024 ... Oracle AI Vector Search is also fully integrated in popular 3rd party Generative-AI frameworks such as LangChain. Oracle AI Vector Search includes native\u00a0...",
+      "htmlSnippet": "May 2, 2024 <b>...</b> Oracle AI Vector Search is also fully integrated in popular 3rd party Generative-AI frameworks such as <b>LangChain</b>. Oracle AI Vector Search includes native&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../oracle-announces-general-availability-of-ai-vect...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../oracle-announces-general-availability-of-ai-vect...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT311C4AFF1F04472185B208E3445A3F53/Medium?cb=_cache_6d2e&format=jpg&channelToken=af5d837e3d34400dbe9ae6cec73ee9b7",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Oracle Announces General Availability of AI Vector Search in Oracle Database 23ai",
+            "author": "Doug Hood,Profile",
+            "og:title": "Oracle Announces General Availability of AI Vector Search in Oracle Database 23ai",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/database/",
+            "title": "Oracle Announces General Availability of AI Vector Search in Oracle Database 23ai",
+            "og:description": "Oracle Database\u2019s ability to store vector data marks a significant milestone in the evolution of database technology by unifying enterprise business data with AI data. AI Vector Search enables a new class of applications by enhancing traditional business search with semantic search. The feature allows you to generate, store, index, and query vector embeddings along with other business data, using the full power of SQL",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT311C4AFF1F04472185B208E3445A3F53/Medium?cb=_cache_6d2e&format=jpg&channelToken=af5d837e3d34400dbe9ae6cec73ee9b7",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Oracle Database\u2019s ability to store vector data marks a significant milestone in the evolution of database technology by unifying enterprise business data with AI data. AI Vector Search enables a new class of applications by enhancing traditional business search with semantic search. The feature allows you to generate, store, index, and query vector embeddings along with other business data, using the full power of SQL",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/database/post/oracle-announces-general-availability-of-ai-vector-search-in-oracle-database-23ai",
+            "category": "Vector Search",
+            "publish_date": "May 2, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle Database Insider"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT311C4AFF1F04472185B208E3445A3F53/Medium?cb=_cache_6d2e&format=jpg&channelToken=af5d837e3d34400dbe9ae6cec73ee9b7"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "OCI Redundant IPSec Connections for GCP Connectivity",
+      "htmlTitle": "OCI Redundant IPSec Connections for GCP Connectivity",
+      "link": "https://blogs.oracle.com/ateam/post/oci-redundant-ipsec-connections-for-gcp-connectivity",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Feb 3, 2024 ... Extending SaaS by AI/ML features - Part 8: OCI Generative AI Integration with LangChain Use Cases. Dipak Chhablani | 8 min read. Resources for. About \u00b7 Careers\u00a0...",
+      "htmlSnippet": "Feb 3, 2024 <b>...</b> Extending SaaS by AI/ML features - Part 8: OCI Generative AI Integration with <b>LangChain</b> Use Cases. Dipak Chhablani | 8 min read. Resources for. About &middot; Careers&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../oci-redundant-ipsec-connections-for-gcp-conne...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../oci-redundant-ipsec-connections-for-gcp-conne...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT9037FB9D021A4B56B459451B9CEEB2E3/Medium?cb=_cache_3df6&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "OCI Redundant IPSec Connections for GCP Connectivity",
+            "author": "Mohsin Kamal",
+            "og:title": "OCI Redundant IPSec Connections for GCP Connectivity",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ateam/",
+            "title": "OCI Redundant IPSec Connections for GCP Connectivity",
+            "og:description": "OCI Redundant IPSec connections for GCP Connectivity",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT9037FB9D021A4B56B459451B9CEEB2E3/Medium?cb=_cache_3df6&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "OCI Redundant IPSec connections for GCP Connectivity",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ateam/post/oci-redundant-ipsec-connections-for-gcp-connectivity",
+            "publish_date": "February 3, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "A-Team Chronicles"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT9037FB9D021A4B56B459451B9CEEB2E3/Medium?cb=_cache_3df6&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Guide to prompt engineering: Translating natural language to SQL ...",
+      "htmlTitle": "Guide to prompt engineering: Translating natural language to SQL ...",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/prompt-engineering-natural-language-sql-llama2",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jan 31, 2024 ... Developing AI applications with OCI Generative AI and LangChain. Rave Harpaz | 5 min read. Resources for. About \u00b7 Careers \u00b7 Developers \u00b7 Investors \u00b7 Partners\u00a0...",
+      "htmlSnippet": "Jan 31, 2024 <b>...</b> Developing AI applications with OCI Generative AI and <b>LangChain</b>. Rave Harpaz | 5 min read. Resources for. About &middot; Careers &middot; Developers &middot; Investors &middot; Partners&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../prompt-engineering-natural-language-sql-llama...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../prompt-engineering-natural-language-sql-llama...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTC646975454B24A18BAAD3FEBE504F74F/Medium?cb=_cache_a94e&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Prompt Engineering for Natural Language to SQL with LLama2",
+            "author": "Anshuk Pal Chaudhuri,Lyudmil Pelov",
+            "og:title": "Prompt Engineering for Natural Language to SQL with LLama2",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Prompt Engineering for Natural Language to SQL with LLama2",
+            "og:description": "This post is an illustration of using prompt-tuned version of the Gena AI model of Llama2 - Code Llama2 with 13 billion parameters, specifically tailored for text-to-SQL tasks. Set with the objective to generate SQL queries given a database schema and a natural language question, using vector database and Code Llama2",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTC646975454B24A18BAAD3FEBE504F74F/Medium?cb=_cache_a94e&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "This post is an illustration of using prompt-tuned version of the Gena AI model of Llama2 - Code Llama2 with 13 billion parameters, specifically tailored for text-to-SQL tasks. Set with the objective to generate SQL queries given a database schema and a natural language question, using vector database and Code Llama2",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/prompt-engineering-natural-language-sql-llama2",
+            "category": "Oracle AI,Use Cases,AI in Business",
+            "publish_date": "January 31, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTC646975454B24A18BAAD3FEBE504F74F/Medium?cb=_cache_a94e&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Oracle Cloud Infrastructure(OCI)\uff1a\u65b0\u7740\u6280\u8853\u60c5\u5831(2024\u5e744\u6708)",
+      "htmlTitle": "Oracle Cloud Infrastructure(OCI)\uff1a\u65b0\u7740\u6280\u8853\u60c5\u5831(2024\u5e744\u6708)",
+      "link": "https://blogs.oracle.com/oracle4engineer/post/oci-technical-info-202404",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "May 9, 2024 ... OCI OpenSearch\u306ek-NN\u3092langchain\u3067\u8a66\u3057\u3066\u307f\u308b \u00b7 Oracle Analytics Cloud\uff1a\u30a4\u30f3\u30b9\u30bf\u30f3\u30b9\u306e\u4f5c\u6210 OCI IAM\u30a2\u30a4\u30c7\u30f3\u30c6\u30a3\u30c6\u30a3\u30fb\u30c9\u30e1\u30a4\u30f3\u3067\u306e\u30b7\u30f3\u30d7\u30eb\u7248 \u00b7 Oracle Analytics\u00a0...",
+      "htmlSnippet": "May 9, 2024 <b>...</b> OCI OpenSearch\u306ek-NN\u3092<b>langchain</b>\u3067\u8a66\u3057\u3066\u307f\u308b &middot; Oracle Analytics Cloud\uff1a\u30a4\u30f3\u30b9\u30bf\u30f3\u30b9\u306e\u4f5c\u6210 OCI IAM\u30a2\u30a4\u30c7\u30f3\u30c6\u30a3\u30c6\u30a3\u30fb\u30c9\u30e1\u30a4\u30f3\u3067\u306e\u30b7\u30f3\u30d7\u30eb\u7248 &middot; Oracle Analytics&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/oracle4engineer/post/oci-technical-info-202404",
+      "htmlFormattedUrl": "https://blogs.oracle.com/oracle4engineer/post/oci-technical-info-202404",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT5075E54CD68640C48346B74B3B88DCE7/Medium?cb=_cache_61e4&format=jpg&channelToken=ac762360c5154a66bebe1ebca4a3b6dc",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Oracle Cloud Infrastructure(OCI)\uff1a\u65b0\u7740\u6280\u8853\u60c5\u5831(2024\u5e744\u6708)",
+            "author": "Yusuke Yamamoto",
+            "og:title": "Oracle Cloud Infrastructure(OCI)\uff1a\u65b0\u7740\u6280\u8853\u60c5\u5831(2024\u5e744\u6708)",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/oracle4engineer/",
+            "title": "Oracle Cloud Infrastructure(OCI)\uff1a\u65b0\u7740\u6280\u8853\u60c5\u5831(2024\u5e744\u6708)",
+            "og:description": "2024\u5e744\u6708\u306b\u66f4\u65b0\u3055\u308c\u307e\u3057\u305fOracle Cloud Infrastructure(OCI)\u306e\u6280\u8853\u60c5\u5831\u3092\u304a\u77e5\u3089\u305b\u3057\u307e\u3059\u3002",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT5075E54CD68640C48346B74B3B88DCE7/Medium?cb=_cache_61e4&format=jpg&channelToken=ac762360c5154a66bebe1ebca4a3b6dc",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "2024\u5e744\u6708\u306b\u66f4\u65b0\u3055\u308c\u307e\u3057\u305fOracle Cloud Infrastructure(OCI)\u306e\u6280\u8853\u60c5\u5831\u3092\u304a\u77e5\u3089\u305b\u3057\u307e\u3059\u3002",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/oracle4engineer/post/oci-technical-info-202404",
+            "category": "\u65b0\u7740\u6280\u8853\u60c5\u5831",
+            "publish_date": "May 9, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "\u30aa\u30e9\u30af\u30eb\u30a8\u30f3\u30b8\u30cb\u30a2\u901a\u4fe1 - \u6280\u8853\u8cc7\u6599\u3001\u30de\u30cb\u30e5\u30a2\u30eb\u3001\u30bb\u30df\u30ca\u30fc"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT5075E54CD68640C48346B74B3B88DCE7/Medium?cb=_cache_61e4&format=jpg&channelToken=ac762360c5154a66bebe1ebca4a3b6dc"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Improving search relevancy powered by hybridization of semantic ...",
+      "htmlTitle": "Improving search relevancy powered by hybridization of semantic ...",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/improving-hybridization-search-semantic-lexical",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Dec 19, 2023 ... Deploy LangChain applications as OCI model deployments. Lu Peng | 5 min read. Next Post. Generative AI Chatbot using LLaMA-2, Qdrant, RAG, LangChain & Streamlit.",
+      "htmlSnippet": "Dec 19, 2023 <b>...</b> Deploy <b>LangChain</b> applications as OCI model deployments. Lu Peng | 5 min read. Next Post. Generative AI Chatbot using LLaMA-2, Qdrant, RAG, <b>LangChain</b> &amp; Streamlit.",
+      "formattedUrl": "https://blogs.oracle.com/.../improving-hybridization-search-semantic-lexical",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../improving-hybridization-search-semantic-lexical",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT9AA8FD173FE44D549ECA96694DD139BB/Medium?cb=_cache_c721&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Improving Search Relevancy Powered by Hybridization of Semantic Search and Lexical Search",
+            "author": "Anshuk Pal Chaudhuri",
+            "og:title": "Improving Search Relevancy Powered by Hybridization of Semantic Search and Lexical Search",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Improving Search Relevancy Powered by Hybridization of Semantic Search and Lexical Search",
+            "og:description": "Enhancing search relevance through the fusion of semantic and lexical search techniques.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT9AA8FD173FE44D549ECA96694DD139BB/Medium?cb=_cache_c721&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Enhancing search relevance through the fusion of semantic and lexical search techniques.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/improving-hybridization-search-semantic-lexical",
+            "category": "Use Cases,Learn Data Science,AI in Business,Best Practices",
+            "publish_date": "December 19, 2023",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT9AA8FD173FE44D549ECA96694DD139BB/Medium?cb=_cache_c721&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    }
+  ]
+}

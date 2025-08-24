@@ -1,0 +1,618 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 21,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 31,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 41,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.170351,
+    "formattedSearchTime": "0.17",
+    "totalResults": "210",
+    "formattedTotalResults": "210"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Build User Authentication into your GenAI App Accessing Database ...",
+      "htmlTitle": "Build User Authentication into your GenAI App Accessing Database ...",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/build-user-authentication-into-your-genai-app-accessing-database",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jul 19, 2024 ... We've open-sourced this demo application which showcases the design and implementation of the user authentication feature built with LangChain.",
+      "htmlSnippet": "Jul 19, 2024 <b>...</b> We&#39;ve open-sourced this demo application which showcases the design and implementation of the user authentication feature built with <b>LangChain</b>.",
+      "formattedUrl": "https://cloud.google.com/.../build-user-authentication-into-your-genai-app-...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../build-user-authentication-into-your-genai-app-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrExAE3YfdJ6B1Uwg5wKAuIKaXBHUMsmfF_gHOobCcHvWeGuifNAVupgY&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Build User Authentication into your GenAI App Accessing Database",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/build-user-authentication-into-your-genai-app-accessing-database",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Learn how to implement user authentication in your GenAI app-accessing database. This step-by-step guide will help you safeguard your AI applications.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Wenxin Du",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-07-19 23:07:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Build User Authentication into your GenAI App Accessing Database | Google Cloud Blog",
+            "og:title": "Build User Authentication into your GenAI App Accessing Database | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-07-19 23:07:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Learn how to implement user authentication in your GenAI app-accessing database. This step-by-step guide will help you safeguard your AI applications.",
+            "track-metadata-page_post_author_role": "Software Engineer, Google",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/build-user-authentication-into-your-genai-app-accessing-database"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "RAGs powered by Google Search technology, Part 2 | Google Cloud ...",
+      "htmlTitle": "RAGs powered by Google Search technology, Part 2 | Google Cloud ...",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/rags-powered-by-google-search-technology-part-2",
+      "displayLink": "cloud.google.com",
+      "snippet": "Feb 14, 2024 ... For more information about how to build your own RAG systems with Vertex AI search, we recommend explore the following resources: LangChain-based samples and\u00a0...",
+      "htmlSnippet": "Feb 14, 2024 <b>...</b> For more information about how to build your own RAG systems with Vertex AI search, we recommend explore the following resources: <b>LangChain</b>-based samples and&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../rags-powered-by-google-search-technology-pa...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../rags-powered-by-google-search-technology-pa...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrExAE3YfdJ6B1Uwg5wKAuIKaXBHUMsmfF_gHOobCcHvWeGuifNAVupgY&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "RAGs powered by Google Search technology, Part 2",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/rags-powered-by-google-search-technology-part-2",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Learn about the technologies you need to build a successful retrieval augmented generation (RAG) system to help ground large language models (LLM).",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Kaz Sato",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-02-14 01:02:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "RAGs powered by Google Search technology, Part 2 | Google Cloud Blog",
+            "og:title": "RAGs powered by Google Search technology, Part 2 | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-02-14 01:02:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Learn about the technologies you need to build a successful retrieval augmented generation (RAG) system to help ground large language models (LLM).",
+            "track-metadata-page_post_author_role": "Developer Advocate, Cloud AI",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/rags-powered-by-google-search-technology-part-2"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Memorystore for Redis \u306b\u8ffd\u52a0\u3055\u308c\u305f\u751f\u6210 AI \u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u5411\u3051\u306e ...",
+      "htmlTitle": "Memorystore for Redis \u306b\u8ffd\u52a0\u3055\u308c\u305f\u751f\u6210 AI \u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u5411\u3051\u306e ...",
+      "link": "https://cloud.google.com/blog/ja/products/databases/memorystore-for-redis-vector-search-and-langchain-integration",
+      "displayLink": "cloud.google.com",
+      "snippet": "Mar 19, 2024 ... Google Cloud \u306e\u30c7\u30fc\u30bf\u30af\u30e9\u30a6\u30c9 \u30dd\u30fc\u30c8\u30d5\u30a9\u30ea\u30aa\u306e\u3044\u304f\u3064\u304b\u306e\u30d7\u30ed\u30c0\u30af\u30c8\uff08BigQuery\u3001AlloyDB\u3001Cloud SQL\u3001Spanner\uff09\u306f\u3001LangChain \u30a4\u30f3\u30c6\u30b0\u30ec\u30fc\u30b7\u30e7\u30f3\u306b\u3088\u3063\u3066\u30d9\u30af\u30c8\u30eb\u30b9\u30c8\u30a2\u00a0...",
+      "htmlSnippet": "Mar 19, 2024 <b>...</b> Google Cloud \u306e\u30c7\u30fc\u30bf\u30af\u30e9\u30a6\u30c9 \u30dd\u30fc\u30c8\u30d5\u30a9\u30ea\u30aa\u306e\u3044\u304f\u3064\u304b\u306e\u30d7\u30ed\u30c0\u30af\u30c8\uff08BigQuery\u3001AlloyDB\u3001Cloud SQL\u3001Spanner\uff09\u306f\u3001<b>LangChain</b> \u30a4\u30f3\u30c6\u30b0\u30ec\u30fc\u30b7\u30e7\u30f3\u306b\u3088\u3063\u3066\u30d9\u30af\u30c8\u30eb\u30b9\u30c8\u30a2&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../memorystore-for-redis-vector-search-and-langc...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../memorystore-for-redis-vector-search-and-<b>langc</b>...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud \u516c\u5f0f\u30d6\u30ed\u30b0",
+            "track-metadata-page_post_title": "Memorystore for Redis \u306b\u8ffd\u52a0\u3055\u308c\u305f\u751f\u6210 AI \u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u5411\u3051\u306e\u30d9\u30af\u30c8\u30eb\u691c\u7d22\u3068 LangChain \u30a4\u30f3\u30c6\u30b0\u30ec\u30fc\u30b7\u30e7\u30f3",
+            "twitter:url": "https://cloud.google.com/blog/ja/products/databases/memorystore-for-redis-vector-search-and-langchain-integration",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Memorystore for Redis \u306b\u8ffd\u52a0\u3055\u308c\u305f\u751f\u6210 AI \u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u5411\u3051\u306e\u65b0\u3057\u3044\u69cb\u6210\u8981\u7d20\u3067\u3042\u308b\u30d9\u30af\u30c8\u30eb\u691c\u7d22\u3001\u30d9\u30af\u30c8\u30eb\u30b9\u30c8\u30a2\u3001LangChain \u30a4\u30f3\u30c6\u30b0\u30ec\u30fc\u30b7\u30e7\u30f3\u306b\u3064\u3044\u3066\u3054\u7d39\u4ecb\u3057\u307e\u3059\u3002",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Google Cloud Japan Team",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-03-19 10:03:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Memorystore for Redis \u306b\u8ffd\u52a0\u3055\u308c\u305f\u751f\u6210 AI \u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u5411\u3051\u306e\u30d9\u30af\u30c8\u30eb\u691c\u7d22\u3068 LangChain \u30a4\u30f3\u30c6\u30b0\u30ec\u30fc\u30b7\u30e7\u30f3 | Google Cloud \u516c\u5f0f\u30d6\u30ed\u30b0",
+            "og:title": "Memorystore for Redis \u306b\u8ffd\u52a0\u3055\u308c\u305f\u751f\u6210 AI \u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u5411\u3051\u306e\u30d9\u30af\u30c8\u30eb\u691c\u7d22\u3068 LangChain \u30a4\u30f3\u30c6\u30b0\u30ec\u30fc\u30b7\u30e7\u30f3 | Google Cloud \u516c\u5f0f\u30d6\u30ed\u30b0",
+            "track-metadata-page_last_published": "2024-03-19 08:03:00",
+            "track-metadata-page_post_labels": "\u30c7\u30fc\u30bf\u30d9\u30fc\u30b9",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Memorystore for Redis \u306b\u8ffd\u52a0\u3055\u308c\u305f\u751f\u6210 AI \u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u5411\u3051\u306e\u65b0\u3057\u3044\u69cb\u6210\u8981\u7d20\u3067\u3042\u308b\u30d9\u30af\u30c8\u30eb\u691c\u7d22\u3001\u30d9\u30af\u30c8\u30eb\u30b9\u30c8\u30a2\u3001LangChain \u30a4\u30f3\u30c6\u30b0\u30ec\u30fc\u30b7\u30e7\u30f3\u306b\u3064\u3044\u3066\u3054\u7d39\u4ecb\u3057\u307e\u3059\u3002",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/ja/products/databases/memorystore-for-redis-vector-search-and-langchain-integration"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Gen AI and app development tools and partnerships | Google Cloud ...",
+      "htmlTitle": "Gen AI and app development tools and partnerships | Google Cloud ...",
+      "link": "https://cloud.google.com/blog/products/application-development/gen-ai-and-app-development-tools-and-partnerships",
+      "displayLink": "cloud.google.com",
+      "snippet": "Apr 9, 2024 ... This includes deep integrations with popular open-source frameworks like LangChain, with our robust database offerings like AlloyDB, Cloud SQL, and Spanner.",
+      "htmlSnippet": "Apr 9, 2024 <b>...</b> This includes deep integrations with popular open-source frameworks like <b>LangChain</b>, with our robust database offerings like AlloyDB, Cloud SQL, and Spanner.",
+      "formattedUrl": "https://cloud.google.com/.../gen-ai-and-app-development-tools-and-partner...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../gen-ai-and-app-development-tools-and-partner...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrmRbyeUoz0f8Quwr0DvwyAO3PNAnic7XDiEt4a9bpT9sQWwOIpmIvtiE&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Next24_Blog_blank_2-03.max-2500x2500.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Gen AI and app development tools and partnerships",
+            "twitter:url": "https://cloud.google.com/blog/products/application-development/gen-ai-and-app-development-tools-and-partnerships",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Gemini code assist new features, code customization, translation, natural language interactions, private repo integration and security partnership.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Next24_Blog_blank_2-03.max-2500x2500.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Gabe Monroy",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-04-09 19:04:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Gen AI and app development tools and partnerships | Google Cloud Blog",
+            "og:title": "Gen AI and app development tools and partnerships | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-04-09 19:04:00",
+            "track-metadata-page_post_labels": "Application Development",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Gemini code assist new features, code customization, translation, natural language interactions, private repo integration and security partnership.",
+            "track-metadata-page_post_author_role": "VP & GM Cloud Runtimes",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/application-development/gen-ai-and-app-development-tools-and-partnerships"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Next24_Blog_blank_2-03.max-2500x2500.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "How Spanner vector search supports generative AI apps | Google ...",
+      "htmlTitle": "How Spanner vector search supports generative AI apps | Google ...",
+      "link": "https://cloud.google.com/blog/products/databases/how-spanner-vector-search-supports-generative-ai-apps",
+      "displayLink": "cloud.google.com",
+      "snippet": "Mar 9, 2024 ... Spanner's AI ecosystem integrations including LangChain and the open source spanner-analytics package that facilitates common data-analytic operations in\u00a0...",
+      "htmlSnippet": "Mar 9, 2024 <b>...</b> Spanner&#39;s AI ecosystem integrations including <b>LangChain</b> and the open source spanner-analytics package that facilitates common data-analytic operations in&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../how-spanner-vector-search-supports-generative...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../how-spanner-vector-search-supports-generative...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "How Spanner vector search supports generative AI apps",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/how-spanner-vector-search-supports-generative-ai-apps",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Spanner searches vector embeddings with exact nearest neighbor (KNN) search, bringing Spanner\u2019s virtually unlimited scale to vector search for gen AI.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Rose Liu",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-03-09 01:03:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "How Spanner vector search supports generative AI apps | Google Cloud Blog",
+            "og:title": "How Spanner vector search supports generative AI apps | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-03-09 01:03:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Spanner searches vector embeddings with exact nearest neighbor (KNN) search, bringing Spanner\u2019s virtually unlimited scale to vector search for gen AI.",
+            "track-metadata-page_post_author_role": "Senior Staff Software Engineer",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/how-spanner-vector-search-supports-generative-ai-apps"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Understanding the SCaNN index in AlloyDB | Google Cloud Blog",
+      "htmlTitle": "Understanding the SCaNN index in AlloyDB | Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/databases/understanding-the-scann-index-in-alloydb",
+      "displayLink": "cloud.google.com",
+      "snippet": "Apr 10, 2024 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read. https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Apr 10, 2024 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read. https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/blog/.../understanding-the-scann-index-in-alloydb",
+      "htmlFormattedUrl": "https://cloud.google.com/blog/.../understanding-the-scann-index-in-alloydb",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsts8L6mIg5-ig0GKiWhER86EUcLwprl8pmi2QnelHuybsvbo1r-Lu87U&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Next24_Blog_blank_2-01.max-2500x2500.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Understanding the SCaNN index in AlloyDB",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/understanding-the-scann-index-in-alloydb",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Based on established Google technology, the new ScaNN index in AlloyDB delivers higher performance than the HNSW index in standard PostgreSQL.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Next24_Blog_blank_2-01.max-2500x2500.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Sandy Ghai",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-04-10 23:04:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Understanding the SCaNN index in AlloyDB | Google Cloud Blog",
+            "og:title": "Understanding the SCaNN index in AlloyDB | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-04-10 23:04:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Based on established Google technology, the new ScaNN index in AlloyDB delivers higher performance than the HNSW index in standard PostgreSQL.",
+            "track-metadata-page_post_author_role": "Group Product Manager",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/understanding-the-scann-index-in-alloydb"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Next24_Blog_blank_2-01.max-2500x2500.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "RAG \u306e\u672c\u756a\u74b0\u5883\u3078\u306e\u79fb\u884c\u3092 Ray\u3001LangChain\u3001HuggingFace \u3067 ...",
+      "htmlTitle": "RAG \u306e\u672c\u756a\u74b0\u5883\u3078\u306e\u79fb\u884c\u3092 Ray\u3001<b>LangChain</b>\u3001HuggingFace \u3067 ...",
+      "link": "https://cloud.google.com/blog/ja/products/ai-machine-learning/rag-quickstart-with-ray-langchain-and-huggingface",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jun 7, 2024 ... \u3053\u306e\u6295\u7a3f\u3067\u306f\u3001\u5b8c\u5168\u306a RAG \u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u3092 Ray\u3001LangChain\u3001Hugging Face \u3092\u4f7f\u7528\u3057\u3066\u3001Google Kubernetes Engine\uff08GKE\uff09\u3001\u304a\u3088\u3073 Cloud SQL for PostgreSQL \u3068 pgvector\u00a0...",
+      "htmlSnippet": "Jun 7, 2024 <b>...</b> \u3053\u306e\u6295\u7a3f\u3067\u306f\u3001\u5b8c\u5168\u306a RAG \u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u3092 Ray\u3001<b>LangChain</b>\u3001Hugging Face \u3092\u4f7f\u7528\u3057\u3066\u3001Google Kubernetes Engine\uff08GKE\uff09\u3001\u304a\u3088\u3073 Cloud SQL for PostgreSQL \u3068 pgvector&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../rag-quickstart-with-ray-langchain-and-hugging...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../rag-quickstart-with-ray-<b>langchain</b>-and-hugging...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrExAE3YfdJ6B1Uwg5wKAuIKaXBHUMsmfF_gHOobCcHvWeGuifNAVupgY&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud \u516c\u5f0f\u30d6\u30ed\u30b0",
+            "track-metadata-page_post_title": "RAG \u306e\u672c\u756a\u74b0\u5883\u3078\u306e\u79fb\u884c\u3092 Ray\u3001LangChain\u3001HuggingFace \u3067\u52a0\u901f",
+            "twitter:url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/rag-quickstart-with-ray-langchain-and-huggingface",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "\u30aa\u30fc\u30d7\u30f3\u30bd\u30fc\u30b9\u306e\u30d5\u30ec\u30fc\u30e0\u30ef\u30fc\u30af\u304a\u3088\u3073\u30aa\u30fc\u30d7\u30f3\u30e2\u30c7\u30eb\u3092\u6d3b\u7528\u3057\u306a\u304c\u3089\u3001GKE \u4e0a\u3067 AI \u30a4\u30f3\u30d5\u30e9\u30b9\u30c8\u30e9\u30af\u30c1\u30e3\u3092\u7ba1\u7406\u3057\u307e\u3057\u3087\u3046\u3002",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Julie Amundson",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-06-07 11:06:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "RAG \u306e\u672c\u756a\u74b0\u5883\u3078\u306e\u79fb\u884c\u3092 Ray\u3001LangChain\u3001HuggingFace \u3067\u52a0\u901f | Google Cloud \u516c\u5f0f\u30d6\u30ed\u30b0",
+            "og:title": "RAG \u306e\u672c\u756a\u74b0\u5883\u3078\u306e\u79fb\u884c\u3092 Ray\u3001LangChain\u3001HuggingFace \u3067\u52a0\u901f | Google Cloud \u516c\u5f0f\u30d6\u30ed\u30b0",
+            "track-metadata-page_last_published": "2024-06-07 07:06:00",
+            "track-metadata-page_post_labels": "AI & \u6a5f\u68b0\u5b66\u7fd2",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "\u30aa\u30fc\u30d7\u30f3\u30bd\u30fc\u30b9\u306e\u30d5\u30ec\u30fc\u30e0\u30ef\u30fc\u30af\u304a\u3088\u3073\u30aa\u30fc\u30d7\u30f3\u30e2\u30c7\u30eb\u3092\u6d3b\u7528\u3057\u306a\u304c\u3089\u3001GKE \u4e0a\u3067 AI \u30a4\u30f3\u30d5\u30e9\u30b9\u30c8\u30e9\u30af\u30c1\u30e3\u3092\u7ba1\u7406\u3057\u307e\u3057\u3087\u3046\u3002",
+            "track-metadata-page_post_author_role": "Senior Staff Software Engineer",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/rag-quickstart-with-ray-langchain-and-huggingface"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Announcing Anthropic's Claude 3 models on Google Cloud Vertex AI",
+      "htmlTitle": "Announcing Anthropic&#39;s Claude 3 models on Google Cloud Vertex AI",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-anthropics-claude-3-models-in-google-cloud-vertex-ai",
+      "displayLink": "cloud.google.com",
+      "snippet": "Mar 4, 2024 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read \u00b7 https://storage.googleapis.com/gweb-cloudblog-publish/. AI\u00a0...",
+      "htmlSnippet": "Mar 4, 2024 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read &middot; https://storage.googleapis.com/gweb-cloudblog-publish/. AI&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../announcing-anthropics-claude-3-models-in-go...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../announcing-anthropics-claude-3-models-in-go...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFtYcSrHAEm07GCZGebwdoVt636my4zpGtx2vN3VtUor9XENHuRC05Qvhy&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/021624c_GC_GIF_VertexAI_ModelGarden_LogoLo.max-2500x2500.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Announcing Anthropic\u2019s Claude 3 models on Google Cloud Vertex AI",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-anthropics-claude-3-models-in-google-cloud-vertex-ai",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Availability of Anthropic's Claude 3 model family in Google Cloud Vertex AI",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/021624c_GC_GIF_VertexAI_ModelGarden_LogoLo.max-2500x2500.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Warren Barkley",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-03-04 22:03:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Announcing Anthropic\u2019s Claude 3 models on Google Cloud Vertex AI | Google Cloud Blog",
+            "og:title": "Announcing Anthropic\u2019s Claude 3 models on Google Cloud Vertex AI | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-03-04 14:03:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Availability of Anthropic's Claude 3 model family in Google Cloud Vertex AI",
+            "track-metadata-page_post_author_role": "Sr. Director, Product Management, Vertex",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-anthropics-claude-3-models-in-google-cloud-vertex-ai"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/021624c_GC_GIF_VertexAI_ModelGarden_LogoLo.max-2500x2500.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Context-aware code generation: RAG and Vertex AI Codey APIs ...",
+      "htmlTitle": "Context-aware code generation: RAG and Vertex AI Codey APIs ...",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/context-aware-code-generation-rag-and-vertex-ai-codey-apis",
+      "displayLink": "cloud.google.com",
+      "snippet": "Feb 14, 2024 ... In the above example, the LLM does not have pre-existing knowledge of the Langchain library. While the response may look convincing and coherent, the model\u00a0...",
+      "htmlSnippet": "Feb 14, 2024 <b>...</b> In the above example, the LLM does not have pre-existing knowledge of the <b>Langchain</b> library. While the response may look convincing and coherent, the model&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../context-aware-code-generation-rag-and-vertex-...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../context-aware-code-generation-rag-and-vertex-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrExAE3YfdJ6B1Uwg5wKAuIKaXBHUMsmfF_gHOobCcHvWeGuifNAVupgY&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Context-aware code generation: RAG and Vertex AI Codey APIs",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/context-aware-code-generation-rag-and-vertex-ai-codey-apis",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Explore how to improve the output of quality of our AI models for code completion and code generation using retrieval augmented generation (RAG).",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Parashar Shah",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-02-14 01:02:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Context-aware code generation: RAG and Vertex AI Codey APIs | Google Cloud Blog",
+            "og:title": "Context-aware code generation: RAG and Vertex AI Codey APIs | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-02-14 01:02:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Explore how to improve the output of quality of our AI models for code completion and code generation using retrieval augmented generation (RAG).",
+            "track-metadata-page_post_author_role": "Product Manager, Cloud AI",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/context-aware-code-generation-rag-and-vertex-ai-codey-apis"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Anthropic's Claude 3 Opus and tool use go GA on Vertex AI | Google ...",
+      "htmlTitle": "Anthropic&#39;s Claude 3 Opus and tool use go GA on Vertex AI | Google ...",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/anthropics-claude-3-opus-and-tool-use-are-generally-available-on-vertex-ai",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jun 1, 2024 ... This includes Auto SxS for model evaluation, LangChain integration for custom application building, and Colab Enterprise for iterative development. Optimize\u00a0...",
+      "htmlSnippet": "Jun 1, 2024 <b>...</b> This includes Auto SxS for model evaluation, <b>LangChain</b> integration for custom application building, and Colab Enterprise for iterative development. Optimize&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../anthropics-claude-3-opus-and-tool-use-are-gen...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../anthropics-claude-3-opus-and-tool-use-are-gen...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu6vTgS7D39T2RXjPkqt2848Yb9G4sEtSpgl-4xf9nQ3CFYS9qmg66gbQ&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_A1zLY0S.max-2000x2000.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Anthropic\u2019s Claude 3 Opus and tool use go GA on Vertex AI",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/anthropics-claude-3-opus-and-tool-use-are-generally-available-on-vertex-ai",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Anthropic\u2019s Claude 3 Opus, tool use, and provisioned throughput are available on Google Cloud.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_A1zLY0S.max-2000x2000.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Nenshad Bardoliwalla",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-05-31 23:05:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Anthropic\u2019s Claude 3 Opus and tool use go GA on Vertex AI | Google Cloud Blog",
+            "og:title": "Anthropic\u2019s Claude 3 Opus and tool use go GA on Vertex AI | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-06-01 00:06:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Anthropic\u2019s Claude 3 Opus, tool use, and provisioned throughput are available on Google Cloud.",
+            "track-metadata-page_post_author_role": "Director, Product Management, Vertex AI",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/anthropics-claude-3-opus-and-tool-use-are-generally-available-on-vertex-ai"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_A1zLY0S.max-2000x2000.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

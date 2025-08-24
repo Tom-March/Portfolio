@@ -1,0 +1,519 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "126",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 61,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "126",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 71,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "126",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 81,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.174156,
+    "formattedSearchTime": "0.17",
+    "totalResults": "126",
+    "formattedTotalResults": "126"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "\u81ea\u5206\u3060\u3051\u306eAI\u30c1\u30e3\u30c3\u30c8\u30d0\u30c7\u30a3\u3092\u30c7\u30d7\u30ed\u30a4 - HuggingFace\u30ac\u30a4\u30c9\u3092\u4f7f\u7528 ...",
+      "htmlTitle": "\u81ea\u5206\u3060\u3051\u306eAI\u30c1\u30e3\u30c3\u30c8\u30d0\u30c7\u30a3\u3092\u30c7\u30d7\u30ed\u30a4 - HuggingFace\u30ac\u30a4\u30c9\u3092\u4f7f\u7528 ...",
+      "link": "https://www.alibabacloud.com/blog/600877",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Feb 26, 2024 ... \u539f\u6587\u306f\u3053\u3061\u3089\u3067\u3059\u3002 AI Artificial Intelligence Generative AI GenAI LLMs Large language models LangChain Qwen Qwen Chat Model \u5927\u898f\u6a21\u8a00\u8a9e\u30e2\u30c7\u30eb Qwen\u30c1\u30e3\u30c3\u30c8\u30e2\u30c7\u30eb.",
+      "htmlSnippet": "Feb 26, 2024 <b>...</b> \u539f\u6587\u306f\u3053\u3061\u3089\u3067\u3059\u3002 AI Artificial Intelligence Generative AI GenAI LLMs Large language models <b>LangChain</b> Qwen Qwen Chat Model \u5927\u898f\u6a21\u8a00\u8a9e\u30e2\u30c7\u30eb Qwen\u30c1\u30e3\u30c3\u30c8\u30e2\u30c7\u30eb.",
+      "formattedUrl": "https://www.alibabacloud.com/blog/600877",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/600877",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNiOOtRwBTz59XUgreplOTDCVuqI_HxvHCyroINuP2Dz8sLTNoDL4sKaXg&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/bc010a310b1e664e828ebc5dbb60eae8162562d9.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "\u81ea\u5206\u3060\u3051\u306eAI\u30c1\u30e3\u30c3\u30c8\u30d0\u30c7\u30a3\u3092\u30c7\u30d7\u30ed\u30a4 - HuggingFace\u30ac\u30a4\u30c9\u3092\u4f7f\u7528\u3057\u305fQwen\u30c1\u30e3\u30c3\u30c8\u30e2\u30c7\u30eb\u30c7\u30d7\u30ed\u30a4\u30e1\u30f3\u30c8",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "\u81ea\u5206\u3060\u3051\u306eAI\u30c1\u30e3\u30c3\u30c8\u30d0\u30c7\u30a3\u3092\u30c7\u30d7\u30ed\u30a4 - HuggingFace\u30ac\u30a4\u30c9\u3092\u4f7f\u7528\u3057\u305fQwen\u30c1\u30e3\u30c3\u30c8\u30e2\u30c7\u30eb\u30c7\u30d7\u30ed\u30a4\u30e1\u30f3\u30c8",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "\u3053\u306e\u8a18\u4e8b\u3067\u306f\u3001\u751f\u6210AI\u3068LLM\uff08\u5927\u898f\u6a21\u8a00\u8a9e\u30e2\u30c7\u30eb\uff09\u306e\u5909\u9769\u7684\u306a\u65c5\u306b\u3064\u3044\u3066\u6398\u308a\u4e0b\u3052\u307e\u3059\u3002",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/bc010a310b1e664e828ebc5dbb60eae8162562d9.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "\u3053\u306e\u8a18\u4e8b\u3067\u306f\u3001\u751f\u6210AI\u3068LLM\uff08\u5927\u898f\u6a21\u8a00\u8a9e\u30e2\u30c7\u30eb\uff09\u306e\u5909\u9769\u7684\u306a\u65c5\u306b\u3064\u3044\u3066\u6398\u308a\u4e0b\u3052\u307e\u3059\u3002",
+            "csrf-token": "5GJ9JSTN4I",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/%E8%87%AA%E5%88%86%E3%81%A0%E3%81%91%E3%81%AEai%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%83%90%E3%83%87%E3%82%A3%E3%82%92%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4---huggingface%E3%82%AC%E3%82%A4%E3%83%89%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9Fqwen%E3%83%81%E3%83%A3%E3%83%83%E3%83%88%E3%83%A2%E3%83%87%E3%83%AB%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%83%A1%E3%83%B3%E3%83%88_600877"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/bc010a310b1e664e828ebc5dbb60eae8162562d9.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "DeveloperHandal: Bangun Masa Depan Lewat Kode - Alibaba ...",
+      "htmlTitle": "DeveloperHandal: Bangun Masa Depan Lewat Kode - Alibaba ...",
+      "link": "https://www.alibabacloud.com/blog/developerhandal-bangun-masa-depan-lewat-kode_600664",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Dec 14, 2023 ... Memicu Revolusi AI - Sebuah Perjalanan dengan RAG dan LangChain. Regional Content Hub - May 6, 2024. Pengalaman Mengikuti Program DevHandal dan Tersertifikasi\u00a0...",
+      "htmlSnippet": "Dec 14, 2023 <b>...</b> Memicu Revolusi AI - Sebuah Perjalanan dengan RAG dan <b>LangChain</b>. Regional Content Hub - May 6, 2024. Pengalaman Mengikuti Program DevHandal dan Tersertifikasi&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../developerhandal-bangun-masa-depan-lew...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../developerhandal-bangun-masa-depan-lew...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR24w3AB2U_SXQkQzltP7QgBD2tpkq8Ce8s0AauIoRXWsYT7SZMQBFHaU&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/451ee7627965894140c9cc29242e99b1483d55a9.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "DeveloperHandal: Bangun Masa Depan Lewat Kode",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "DeveloperHandal: Bangun Masa Depan Lewat Kode",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "Alibaba Cloud and CodePolitan launched DevHandal campaigns in September 2023. This article from Ignasius Yuda Adhitia was selected as the Top 10 Blog in the campaign.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/451ee7627965894140c9cc29242e99b1483d55a9.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "Alibaba Cloud and CodePolitan launched DevHandal campaigns in September 2023. This article from Ignasius Yuda Adhitia was selected as the Top 10 Blog in the campaign.",
+            "csrf-token": "TJPYEZE8VJ",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/developerhandal-bangun-masa-depan-lewat-kode_600664"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/451ee7627965894140c9cc29242e99b1483d55a9.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "GenAI \ubaa8\ub378 \ucd5c\uc801\ud654: \ubbf8\uc138 \uc870\uc815 \ubc0f \uc815\ub7c9\ud654 \uac00\uc774\ub4dc - Alibaba Cloud ...",
+      "htmlTitle": "GenAI \ubaa8\ub378 \ucd5c\uc801\ud654: \ubbf8\uc138 \uc870\uc815 \ubc0f \uc815\ub7c9\ud654 \uac00\uc774\ub4dc - Alibaba Cloud ...",
+      "link": "https://www.alibabacloud.com/blog/genai-%EB%AA%A8%EB%8D%B8-%EC%B5%9C%EC%A0%81%ED%99%94-%EB%AF%B8%EC%84%B8-%EC%A1%B0%EC%A0%95-%EB%B0%8F-%EC%A0%95%EB%9F%89%ED%99%94-%EA%B0%80%EC%9D%B4%EB%93%9C_601212",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "May 28, 2024 ... Regional Content Hub. 99 posts | 4 followers. Follow. You may also like. AI \ud601\uba85\uc758 \uc810\ud654 - RAG \ubc0f LangChain\uacfc\uc758 \uc5ec\uc815. Regional Content Hub - April 15, 2024.",
+      "htmlSnippet": "May 28, 2024 <b>...</b> Regional Content Hub. 99 posts | 4 followers. Follow. You may also like. AI \ud601\uba85\uc758 \uc810\ud654 - RAG \ubc0f <b>LangChain</b>\uacfc\uc758 \uc5ec\uc815. Regional Content Hub - April 15, 2024.",
+      "formattedUrl": "https://www.alibabacloud.com/.../genai-\ubaa8\ub378-\ucd5c\uc801\ud654-\ubbf8\uc138-\uc870\uc815-\ubc0f-\uc815\ub7c9\ud654-...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../genai-\ubaa8\ub378-\ucd5c\uc801\ud654-\ubbf8\uc138-\uc870\uc815-\ubc0f-\uc815\ub7c9\ud654-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyIWh9asx46fuSesWtwKEIERd-nxP1_E4zxS3nTT7fYanA-1D58vJopY_V&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/0866152984ebcbc972991f822f6348bf7ee21c6b.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "GenAI \ubaa8\ub378 \ucd5c\uc801\ud654: \ubbf8\uc138 \uc870\uc815 \ubc0f \uc815\ub7c9\ud654 \uac00\uc774\ub4dc",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "GenAI \ubaa8\ub378 \ucd5c\uc801\ud654: \ubbf8\uc138 \uc870\uc815 \ubc0f \uc815\ub7c9\ud654 \uac00\uc774\ub4dc",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "\uc774 \ubb38\uc11c\uc5d0\uc11c\ub294 \uc0ac\uc804 \ud559\uc2b5\ub41c \uc5b8\uc5b4 \ubaa8\ub378\uc744 \ubbf8\uc138 \uc870\uc815\ud558\uace0 \uc815\ub7c9\ud654\ud558\ub294 \ubc29\ubc95\uc5d0 \ub300\ud574 \uc124\uba85\ud569\ub2c8\ub2e4.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/0866152984ebcbc972991f822f6348bf7ee21c6b.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "\uc774 \ubb38\uc11c\uc5d0\uc11c\ub294 \uc0ac\uc804 \ud559\uc2b5\ub41c \uc5b8\uc5b4 \ubaa8\ub378\uc744 \ubbf8\uc138 \uc870\uc815\ud558\uace0 \uc815\ub7c9\ud654\ud558\ub294 \ubc29\ubc95\uc5d0 \ub300\ud574 \uc124\uba85\ud569\ub2c8\ub2e4.",
+            "csrf-token": "RLT3A3T1WX",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/genai-%EB%AA%A8%EB%8D%B8-%EC%B5%9C%EC%A0%81%ED%99%94-%EB%AF%B8%EC%84%B8-%EC%A1%B0%EC%A0%95-%EB%B0%8F-%EC%A0%95%EB%9F%89%ED%99%94-%EA%B0%80%EC%9D%B4%EB%93%9C_601212"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/0866152984ebcbc972991f822f6348bf7ee21c6b.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Penggunaan LLM Model dengan Platform for AI (DSW dan EAS ...",
+      "htmlTitle": "Penggunaan LLM Model dengan Platform for AI (DSW dan EAS ...",
+      "link": "https://www.alibabacloud.com/blog/penggunaan-llm-model-dengan-platform-for-ai-dsw-dan-eas-untuk-integrasi-development-aplikasi-yang-lebih-mudah_600288",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Aug 14, 2023 ... Memicu Revolusi AI - Sebuah Perjalanan dengan RAG dan LangChain. Regional Content Hub - May 6, 2024. AI Generatif di Alibaba Cloud - Bagian 2: PaaS. Regional\u00a0...",
+      "htmlSnippet": "Aug 14, 2023 <b>...</b> Memicu Revolusi AI - Sebuah Perjalanan dengan RAG dan <b>LangChain</b>. Regional Content Hub - May 6, 2024. AI Generatif di Alibaba Cloud - Bagian 2: PaaS. Regional&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../penggunaan-llm-model-dengan-platform-...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../penggunaan-llm-model-dengan-platform-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5N7uhAhs5pod0K2mBQuEjKNiNA0ss52fmaYGEVoSwKd8lEzKsw_Absk0&s",
+            "width": "275",
+            "height": "183"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/0ebe8e6264134a29a32f1c084ab940176f151860.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Penggunaan LLM Model dengan Platform for AI (DSW dan EAS) untuk Integrasi Development Aplikasi yang lebih mudah",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Penggunaan LLM Model dengan Platform for AI (DSW dan EAS) untuk Integrasi Development Aplikasi yang lebih mudah",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "Pemanfaatan Model LLM dalam Platform AI Alibaba Cloud (DSW dan EAS) membantu mempermudah pengembangan aplikasi cerdas.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/0ebe8e6264134a29a32f1c084ab940176f151860.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "Pemanfaatan Model LLM dalam Platform AI Alibaba Cloud (DSW dan EAS) membantu mempermudah pengembangan aplikasi cerdas.",
+            "csrf-token": "QQ8LGKGWYF",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/penggunaan-llm-model-dengan-platform-for-ai-dsw-dan-eas-untuk-integrasi-development-aplikasi-yang-lebih-mudah_600288"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/0ebe8e6264134a29a32f1c084ab940176f151860.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Transformers \u3068 Gradio \u3092\u4f7f\u7528\u3057\u305f\u3001Alibaba Cloud ECS \u3078\u306e\u4e8b\u524d ...",
+      "htmlTitle": "Transformers \u3068 Gradio \u3092\u4f7f\u7528\u3057\u305f\u3001Alibaba Cloud ECS \u3078\u306e\u4e8b\u524d ...",
+      "link": "https://www.alibabacloud.com/blog/transformers-%E3%81%A8-gradio-%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E3%80%81alibaba-cloud-ecs-%E3%81%B8%E3%81%AE%E4%BA%8B%E5%89%8D%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E6%B8%88%E3%81%BF%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4_601329",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Jun 27, 2024 ... RAG\u3068LangChain\u3092\u4f34\u3046\u65c5. Regional Content Hub - February 26, 2024. Compute Nest\u3067LLM\u3092\u4f7f\u7528\u3057\u3066PAI-EAS\u3068AnalyticDB for PostgreSQL\u3067RAG\u30b5\u30fc\u30d3\u30b9\u3092\u69cb\u7bc9\u3059\u308b.",
+      "htmlSnippet": "Jun 27, 2024 <b>...</b> RAG\u3068<b>LangChain</b>\u3092\u4f34\u3046\u65c5. Regional Content Hub - February 26, 2024. Compute Nest\u3067LLM\u3092\u4f7f\u7528\u3057\u3066PAI-EAS\u3068AnalyticDB for PostgreSQL\u3067RAG\u30b5\u30fc\u30d3\u30b9\u3092\u69cb\u7bc9\u3059\u308b.",
+      "formattedUrl": "https://www.alibabacloud.com/.../transformers-\u3068-gradio-\u3092\u4f7f\u7528\u3057\u305f\u3001aliba...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../transformers-\u3068-gradio-\u3092\u4f7f\u7528\u3057\u305f\u3001aliba...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuUFheUW5PzDoF_Kt1Q8cupU1hcYmsQHzVddC_AWIpoUrl3_hqWXoiFpk&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/94b99d6e93a7124b75ecdd05ec63cdc7b0e92f06.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Transformers \u3068 Gradio \u3092\u4f7f\u7528\u3057\u305f\u3001Alibaba Cloud ECS \u3078\u306e\u4e8b\u524d\u30c8\u30ec\u30fc\u30cb\u30f3\u30b0\u6e08\u307f\u30e2\u30c7\u30eb\u306e\u30c7\u30d7\u30ed\u30a4",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Transformers \u3068 Gradio \u3092\u4f7f\u7528\u3057\u305f\u3001Alibaba Cloud ECS \u3078\u306e\u4e8b\u524d\u30c8\u30ec\u30fc\u30cb\u30f3\u30b0\u6e08\u307f\u30e2\u30c7\u30eb\u306e\u30c7\u30d7\u30ed\u30a4",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "\u3053\u306e\u30d6\u30ed\u30b0\u3067\u306f\u3001\u8907\u6570\u306e\u4e8b\u524d\u30c8\u30ec\u30fc\u30cb\u30f3\u30b0\u6e08\u307f\u30e2\u30c7\u30eb\u3092\u5358\u4e00\u306e Alibaba Cloud ECS \u30a4\u30f3\u30b9\u30bf\u30f3\u30b9\u306b\u30c7\u30d7\u30ed\u30a4\u3059\u308b\u65b9\u6cd5\u3092\u793a\u3057\u307e\u3059\u3002",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/94b99d6e93a7124b75ecdd05ec63cdc7b0e92f06.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "\u3053\u306e\u30d6\u30ed\u30b0\u3067\u306f\u3001\u8907\u6570\u306e\u4e8b\u524d\u30c8\u30ec\u30fc\u30cb\u30f3\u30b0\u6e08\u307f\u30e2\u30c7\u30eb\u3092\u5358\u4e00\u306e Alibaba Cloud ECS \u30a4\u30f3\u30b9\u30bf\u30f3\u30b9\u306b\u30c7\u30d7\u30ed\u30a4\u3059\u308b\u65b9\u6cd5\u3092\u793a\u3057\u307e\u3059\u3002",
+            "csrf-token": "2ZTIZXW5QM",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/transformers-%E3%81%A8-gradio-%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E3%80%81alibaba-cloud-ecs-%E3%81%B8%E3%81%AE%E4%BA%8B%E5%89%8D%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E6%B8%88%E3%81%BF%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4_601329"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/94b99d6e93a7124b75ecdd05ec63cdc7b0e92f06.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "\u0e01\u0e32\u0e23\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e1a\u0e23\u0e34\u0e01\u0e32\u0e23\u0e2b\u0e25\u0e32\u0e01\u0e2b\u0e25\u0e32\u0e22\u0e23\u0e39\u0e1b\u0e41\u0e1a\u0e1a\u0e14\u0e49\u0e27\u0e22 Qwen \u0e41\u0e25\u0e30 Model Studio - Alibaba ...",
+      "htmlTitle": "\u0e01\u0e32\u0e23\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e1a\u0e23\u0e34\u0e01\u0e32\u0e23\u0e2b\u0e25\u0e32\u0e01\u0e2b\u0e25\u0e32\u0e22\u0e23\u0e39\u0e1b\u0e41\u0e1a\u0e1a\u0e14\u0e49\u0e27\u0e22 Qwen \u0e41\u0e25\u0e30 Model Studio - Alibaba ...",
+      "link": "https://www.alibabacloud.com/blog/601118",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "May 6, 2024 ... 0 0 0. Share on. Read previous post: Memicu Revolusi AI - Sebuah Perjalanan dengan RAG dan LangChain\u00a0...",
+      "htmlSnippet": "May 6, 2024 <b>...</b> 0 0 0. Share on. Read previous post: Memicu Revolusi AI - Sebuah Perjalanan dengan RAG dan <b>LangChain</b>&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/blog/601118",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/601118",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2gH_v7uUlHDvCCJ0ZPtvCOy4CaWXc0pmZvAhW0AXBVxqm9xZhd7h_jGqK&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/769ce4c04ede72da148fa4db35ec8fa5f41c4cfe.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "\u0e01\u0e32\u0e23\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e1a\u0e23\u0e34\u0e01\u0e32\u0e23\u0e2b\u0e25\u0e32\u0e01\u0e2b\u0e25\u0e32\u0e22\u0e23\u0e39\u0e1b\u0e41\u0e1a\u0e1a\u0e14\u0e49\u0e27\u0e22 Qwen \u0e41\u0e25\u0e30 Model Studio",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "\u0e01\u0e32\u0e23\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e1a\u0e23\u0e34\u0e01\u0e32\u0e23\u0e2b\u0e25\u0e32\u0e01\u0e2b\u0e25\u0e32\u0e22\u0e23\u0e39\u0e1b\u0e41\u0e1a\u0e1a\u0e14\u0e49\u0e27\u0e22 Qwen \u0e41\u0e25\u0e30 Model Studio",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "\u0e1a\u0e17\u0e04\u0e27\u0e32\u0e21\u0e19\u0e35\u0e49\u0e08\u0e30\u0e2d\u0e18\u0e34\u0e1a\u0e32\u0e22\u0e27\u0e34\u0e18\u0e35\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19 AI \u0e1c\u0e2a\u0e32\u0e19\u0e15\u0e48\u0e2d\u0e40\u0e19\u0e37\u0e48\u0e2d\u0e07\u0e2b\u0e25\u0e32\u0e22\u0e23\u0e39\u0e1b\u0e41\u0e1a\u0e1a\u0e42\u0e14\u0e22\u0e43\u0e0a\u0e49 Model Studio, Qwen-Audio, Qwen-VL, Qwen-Agent \u0e41\u0e25\u0e30 OpenSearch \u0e02\u0e2d\u0e07 Alibaba Cloud (LLM - \u0e2d\u0e34\u0e07...",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/769ce4c04ede72da148fa4db35ec8fa5f41c4cfe.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "\u0e1a\u0e17\u0e04\u0e27\u0e32\u0e21\u0e19\u0e35\u0e49\u0e08\u0e30\u0e2d\u0e18\u0e34\u0e1a\u0e32\u0e22\u0e27\u0e34\u0e18\u0e35\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19 AI \u0e1c\u0e2a\u0e32\u0e19\u0e15\u0e48\u0e2d\u0e40\u0e19\u0e37\u0e48\u0e2d\u0e07\u0e2b\u0e25\u0e32\u0e22\u0e23\u0e39\u0e1b\u0e41\u0e1a\u0e1a\u0e42\u0e14\u0e22\u0e43\u0e0a\u0e49 Model Studio, Qwen-Audio, Qwen-VL, Qwen-Agent \u0e41\u0e25\u0e30 OpenSearch \u0e02\u0e2d\u0e07 Alibaba Cloud (LLM - \u0e2d\u0e34\u0e07...",
+            "csrf-token": "BAX3IKH9XJ",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B9%E0%B8%9B%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-qwen-%E0%B9%81%E0%B8%A5%E0%B8%B0-model-studio_601118"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/769ce4c04ede72da148fa4db35ec8fa5f41c4cfe.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "\u3010\u5927\u4eba\u6570\u5411\u3051\u3011\u30d1\u30eb\u30ef\u30fc\u30eb\u30c9 \u5c02\u7528\u30b5\u30fc\u30d0\u30fc\u3092\u6570\u30af\u30ea\u30c3\u30af\u3067\u7acb\u3066\u308b ...",
+      "htmlTitle": "\u3010\u5927\u4eba\u6570\u5411\u3051\u3011\u30d1\u30eb\u30ef\u30fc\u30eb\u30c9 \u5c02\u7528\u30b5\u30fc\u30d0\u30fc\u3092\u6570\u30af\u30ea\u30c3\u30af\u3067\u7acb\u3066\u308b ...",
+      "link": "https://www.alibabacloud.com/blog/%E3%80%90%E5%A4%A7%E4%BA%BA%E6%95%B0%E5%90%91%E3%81%91%E3%80%91%E3%83%91%E3%83%AB%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89-%E5%B0%82%E7%94%A8%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%92%E6%95%B0%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%81%A7%E7%AB%8B%E3%81%A6%E3%82%8B%E6%96%B9%E6%B3%95_600981",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Mar 27, 2024 ... Alibaba Cloud PAI\u306e\u9ad8\u5ea6\u306aLLM\u3068LangChain\u306e\u6a5f\u80fd\u306b\u3088\u308b\u751f\u6210AI\u306e\u5f37\u5316. Regional Content Hub - January 19, 2024. DeepSeek \u3068 Spring AI \u3092\u4f7f\u7528\u3057\u3066\u30ed\u30fc\u30ab\u30eb\u3067AI\u00a0...",
+      "htmlSnippet": "Mar 27, 2024 <b>...</b> Alibaba Cloud PAI\u306e\u9ad8\u5ea6\u306aLLM\u3068<b>LangChain</b>\u306e\u6a5f\u80fd\u306b\u3088\u308b\u751f\u6210AI\u306e\u5f37\u5316. Regional Content Hub - January 19, 2024. DeepSeek \u3068 Spring AI \u3092\u4f7f\u7528\u3057\u3066\u30ed\u30fc\u30ab\u30eb\u3067AI&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../\u3010\u5927\u4eba\u6570\u5411\u3051\u3011\u30d1\u30eb\u30ef\u30fc\u30eb\u30c9-\u5c02\u7528\u30b5\u30fc...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../\u3010\u5927\u4eba\u6570\u5411\u3051\u3011\u30d1\u30eb\u30ef\u30fc\u30eb\u30c9-\u5c02\u7528\u30b5\u30fc...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTclBJaAaeNelp_wKOXgn6N93sjKlgauyZ71EdqfcOReaG2HlrXQV9hO_4&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/88306f134db6e069f4ab4f0758d2cacad108e3ba.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "\u3010\u5927\u4eba\u6570\u5411\u3051\u3011\u30d1\u30eb\u30ef\u30fc\u30eb\u30c9 \u5c02\u7528\u30b5\u30fc\u30d0\u30fc\u3092\u6570\u30af\u30ea\u30c3\u30af\u3067\u7acb\u3066\u308b\u65b9\u6cd5",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "\u3010\u5927\u4eba\u6570\u5411\u3051\u3011\u30d1\u30eb\u30ef\u30fc\u30eb\u30c9 \u5c02\u7528\u30b5\u30fc\u30d0\u30fc\u3092\u6570\u30af\u30ea\u30c3\u30af\u3067\u7acb\u3066\u308b\u65b9\u6cd5",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "\u5927\u4eba\u6570\u3067\u30d1\u30eb\u30ef\u30fc\u30eb\u30c9\u3092\u30d7\u30ec\u30a4\u3059\u308b\u305f\u3081\u306e\u30b2\u30fc\u30e0\u30b5\u30fc\u30d0\u30fc(Compute Nest)\u69cb\u7bc9\u65b9\u6cd5\u3092\u7d39\u4ecb\u3002",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/88306f134db6e069f4ab4f0758d2cacad108e3ba.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "\u5927\u4eba\u6570\u3067\u30d1\u30eb\u30ef\u30fc\u30eb\u30c9\u3092\u30d7\u30ec\u30a4\u3059\u308b\u305f\u3081\u306e\u30b2\u30fc\u30e0\u30b5\u30fc\u30d0\u30fc(Compute Nest)\u69cb\u7bc9\u65b9\u6cd5\u3092\u7d39\u4ecb\u3002",
+            "csrf-token": "B0YWL3Q5XO",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/%E3%80%90%E5%A4%A7%E4%BA%BA%E6%95%B0%E5%90%91%E3%81%91%E3%80%91%E3%83%91%E3%83%AB%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89-%E5%B0%82%E7%94%A8%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%92%E6%95%B0%E3%82%AF%E3%83%AA%E3%83%83%E3%82%AF%E3%81%A7%E7%AB%8B%E3%81%A6%E3%82%8B%E6%96%B9%E6%B3%95_600981"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/88306f134db6e069f4ab4f0758d2cacad108e3ba.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "\u751f\u6210 AI \u30e2\u30c7\u30eb\u306e\u6700\u9069\u5316\uff1a\u30d5\u30a1\u30a4\u30f3\u30c1\u30e5\u30fc\u30cb\u30f3\u30b0\u3068\u91cf\u5b50\u5316 - Alibaba ...",
+      "htmlTitle": "\u751f\u6210 AI \u30e2\u30c7\u30eb\u306e\u6700\u9069\u5316\uff1a\u30d5\u30a1\u30a4\u30f3\u30c1\u30e5\u30fc\u30cb\u30f3\u30b0\u3068\u91cf\u5b50\u5316 - Alibaba ...",
+      "link": "https://www.alibabacloud.com/blog/601211",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "May 28, 2024 ... RAG\u3068LangChain\u3092\u4f34\u3046\u65c5. Regional Content Hub - February 26, 2024. Comments. Post. Regional Content Hub. 99 posts | 4 followers. Follow. Related Products. AI\u00a0...",
+      "htmlSnippet": "May 28, 2024 <b>...</b> RAG\u3068<b>LangChain</b>\u3092\u4f34\u3046\u65c5. Regional Content Hub - February 26, 2024. Comments. Post. Regional Content Hub. 99 posts | 4 followers. Follow. Related Products. AI&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/blog/601211",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/601211",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn5Cf4DX9lk1KSi75Jto_vF6KzfJcMftj8lcpfvGaRnFBZAAsIJeWxKNo&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/3c236399a3dc30442a00efb1bab2d07354fe17af.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "\u751f\u6210 AI \u30e2\u30c7\u30eb\u306e\u6700\u9069\u5316\uff1a\u30d5\u30a1\u30a4\u30f3\u30c1\u30e5\u30fc\u30cb\u30f3\u30b0\u3068\u91cf\u5b50\u5316",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "\u751f\u6210 AI \u30e2\u30c7\u30eb\u306e\u6700\u9069\u5316\uff1a\u30d5\u30a1\u30a4\u30f3\u30c1\u30e5\u30fc\u30cb\u30f3\u30b0\u3068\u91cf\u5b50\u5316",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "\u3053\u306e\u8a18\u4e8b\u3067\u306f\u3001\u4e8b\u524d\u5b66\u7fd2\u6e08\u307f\u8a00\u8a9e\u30e2\u30c7\u30eb\u3092\u30d5\u30a1\u30a4\u30f3\u30c1\u30e5\u30fc\u30cb\u30f3\u30b0\u304a\u3088\u3073\u91cf\u5b50\u5316\u3059\u308b\u65b9\u6cd5\u306b\u3064\u3044\u3066\u8aac\u660e\u3057\u307e\u3059\u3002",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/3c236399a3dc30442a00efb1bab2d07354fe17af.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "\u3053\u306e\u8a18\u4e8b\u3067\u306f\u3001\u4e8b\u524d\u5b66\u7fd2\u6e08\u307f\u8a00\u8a9e\u30e2\u30c7\u30eb\u3092\u30d5\u30a1\u30a4\u30f3\u30c1\u30e5\u30fc\u30cb\u30f3\u30b0\u304a\u3088\u3073\u91cf\u5b50\u5316\u3059\u308b\u65b9\u6cd5\u306b\u3064\u3044\u3066\u8aac\u660e\u3057\u307e\u3059\u3002",
+            "csrf-token": "RGI4DIUQD8",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/%E7%94%9F%E6%88%90-ai-%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E6%9C%80%E9%81%A9%E5%8C%96%EF%BC%9A%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%81%E3%83%A5%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%81%A8%E9%87%8F%E5%AD%90%E5%8C%96_601211"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/3c236399a3dc30442a00efb1bab2d07354fe17af.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Qwen \u3068 Model Studio \u306b\u3088\u308b\u30de\u30eb\u30c1\u30e2\u30fc\u30c0\u30eb\u30b5\u30fc\u30d3\u30b9\u306e\u69cb\u7bc9\u751f\u6210 ...",
+      "htmlTitle": "Qwen \u3068 Model Studio \u306b\u3088\u308b\u30de\u30eb\u30c1\u30e2\u30fc\u30c0\u30eb\u30b5\u30fc\u30d3\u30b9\u306e\u69cb\u7bc9\u751f\u6210 ...",
+      "link": "https://www.alibabacloud.com/blog/601155",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "May 13, 2024 ... Alibaba Cloud PAI\u306e\u9ad8\u5ea6\u306aLLM\u3068LangChain\u306e\u6a5f\u80fd\u306b\u3088\u308b\u751f\u6210AI\u306e\u5f37\u5316. Regional Content Hub - January 19, 2024. Llama3\u3092\u8d85\u3048\u305f\uff1f4\u5146\u5186\u8d85\u4e88\u7b97\u306e\u30a2\u30ea\u30d0\u30d0\u306e\u7814\u7a76\u6240\u304c\u958b\u767a\u00a0...",
+      "htmlSnippet": "May 13, 2024 <b>...</b> Alibaba Cloud PAI\u306e\u9ad8\u5ea6\u306aLLM\u3068<b>LangChain</b>\u306e\u6a5f\u80fd\u306b\u3088\u308b\u751f\u6210AI\u306e\u5f37\u5316. Regional Content Hub - January 19, 2024. Llama3\u3092\u8d85\u3048\u305f\uff1f4\u5146\u5186\u8d85\u4e88\u7b97\u306e\u30a2\u30ea\u30d0\u30d0\u306e\u7814\u7a76\u6240\u304c\u958b\u767a&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/blog/601155",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/601155",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIe7f4oeaRJpTfNUB-wKDPkLQicz4ZgH6RcITckss1N5NKU-iYpPGxz45W&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/8ee90e6806e6904e891951738216c5981e6eb05f.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Qwen \u3068 Model Studio \u306b\u3088\u308b\u30de\u30eb\u30c1\u30e2\u30fc\u30c0\u30eb\u30b5\u30fc\u30d3\u30b9\u306e\u69cb\u7bc9\u751f\u6210",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Qwen \u3068 Model Studio \u306b\u3088\u308b\u30de\u30eb\u30c1\u30e2\u30fc\u30c0\u30eb\u30b5\u30fc\u30d3\u30b9\u306e\u69cb\u7bc9\u751f\u6210",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "\u3053\u306e\u8a18\u4e8b\u3067\u306f\u3001Alibaba Cloud \u306e Model Studio\u3001Qwen-Audio\u3001Qwen-VL\u3001Qwen-Agent\u3001\u304a\u3088\u3073 OpenSearch (LLM-Based Conversational Search Edition) \u3092\u4f7f\u7528\u3057\u3066\u30de\u30eb\u30c1\u30e2\u30fc\u30c0\u30eb AI \u3092\u5b9f\u88c5\u3059\u308b\u65b9\u6cd5\u306b\u3064\u3044\u3066\u8aac\u660e\u3057\u307e\u3059\u3002",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/8ee90e6806e6904e891951738216c5981e6eb05f.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "\u3053\u306e\u8a18\u4e8b\u3067\u306f\u3001Alibaba Cloud \u306e Model Studio\u3001Qwen-Audio\u3001Qwen-VL\u3001Qwen-Agent\u3001\u304a\u3088\u3073 OpenSearch (LLM-Based Conversational Search Edition) \u3092\u4f7f\u7528\u3057\u3066\u30de\u30eb\u30c1\u30e2\u30fc\u30c0\u30eb AI \u3092\u5b9f\u88c5\u3059\u308b\u65b9\u6cd5\u306b\u3064\u3044\u3066\u8aac\u660e\u3057\u307e\u3059\u3002",
+            "csrf-token": "EIPEUB7EIQ",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/qwen-%E3%81%A8-model-studio-%E3%81%AB%E3%82%88%E3%82%8B%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A2%E3%83%BC%E3%83%80%E3%83%AB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E6%A7%8B%E7%AF%89%E7%94%9F%E6%88%90_601155"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/8ee90e6806e6904e891951738216c5981e6eb05f.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49 Stable Diffusion Web UI \u0e42\u0e14\u0e22\u0e43\u0e0a\u0e49\u0e2d\u0e34\u0e19\u0e2a\u0e41\u0e15\u0e19\u0e0b\u0e4c ECS \u0e17\u0e35\u0e48\u0e41\u0e15\u0e01\u0e15\u0e48\u0e32\u0e07\u0e01\u0e31\u0e19 ...",
+      "htmlTitle": "\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49 Stable Diffusion Web UI \u0e42\u0e14\u0e22\u0e43\u0e0a\u0e49\u0e2d\u0e34\u0e19\u0e2a\u0e41\u0e15\u0e19\u0e0b\u0e4c ECS \u0e17\u0e35\u0e48\u0e41\u0e15\u0e01\u0e15\u0e48\u0e32\u0e07\u0e01\u0e31\u0e19 ...",
+      "link": "https://www.alibabacloud.com/blog/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%83%E0%B8%8A%E0%B9%89-stable-diffusion-web-ui-%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%AA%E0%B9%81%E0%B8%95%E0%B8%99%E0%B8%8B%E0%B9%8C-ecs-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%81%E0%B8%95%E0%B8%81%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%99_601306",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Jun 20, 2024 ... Regional Content Hub - July 1, 2024. \u0e08\u0e38\u0e14\u0e1b\u0e23\u0e30\u0e01\u0e32\u0e22\u0e1b\u0e0f\u0e34\u0e27\u0e31\u0e15\u0e34 AI - \u0e01\u0e32\u0e23\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e23\u0e48\u0e27\u0e21\u0e01\u0e31\u0e1a RAG \u0e41\u0e25\u0e30 LangChain. Regional Content Hub - April 22, 2024. \u0e01\u0e32\u0e23\u00a0...",
+      "htmlSnippet": "Jun 20, 2024 <b>...</b> Regional Content Hub - July 1, 2024. \u0e08\u0e38\u0e14\u0e1b\u0e23\u0e30\u0e01\u0e32\u0e22\u0e1b\u0e0f\u0e34\u0e27\u0e31\u0e15\u0e34 AI - \u0e01\u0e32\u0e23\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e23\u0e48\u0e27\u0e21\u0e01\u0e31\u0e1a RAG \u0e41\u0e25\u0e30 <b>LangChain</b>. Regional Content Hub - April 22, 2024. \u0e01\u0e32\u0e23&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49-stable-diffusion-web-ui-\u0e42\u0e14\u0e22\u0e43\u0e0a\u0e49\u0e2d...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49-stable-diffusion-web-ui-\u0e42\u0e14\u0e22\u0e43\u0e0a\u0e49\u0e2d...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSoglHiCkCQ51C5yQdC08H0gQFEcxZdKxEFrrUqnugFSW9d-sVmRs4iYk&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/d4867e3134d8042cbb591eed78cc07842784ea14.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49 Stable Diffusion Web UI \u0e42\u0e14\u0e22\u0e43\u0e0a\u0e49\u0e2d\u0e34\u0e19\u0e2a\u0e41\u0e15\u0e19\u0e0b\u0e4c ECS \u0e17\u0e35\u0e48\u0e41\u0e15\u0e01\u0e15\u0e48\u0e32\u0e07\u0e01\u0e31\u0e19",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49 Stable Diffusion Web UI \u0e42\u0e14\u0e22\u0e43\u0e0a\u0e49\u0e2d\u0e34\u0e19\u0e2a\u0e41\u0e15\u0e19\u0e0b\u0e4c ECS \u0e17\u0e35\u0e48\u0e41\u0e15\u0e01\u0e15\u0e48\u0e32\u0e07\u0e01\u0e31\u0e19",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "\u0e1a\u0e17\u0e04\u0e27\u0e32\u0e21\u0e19\u0e35\u0e49\u0e08\u0e30\u0e2d\u0e18\u0e34\u0e1a\u0e32\u0e22\u0e17\u0e35\u0e25\u0e30\u0e02\u0e31\u0e49\u0e19\u0e15\u0e2d\u0e19\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e43\u0e0a\u0e49 Stable Diffusion \u0e43\u0e19\u0e2d\u0e34\u0e19\u0e2a\u0e41\u0e15\u0e19\u0e0b\u0e4c ECS \u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49 GPU",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/d4867e3134d8042cbb591eed78cc07842784ea14.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "\u0e1a\u0e17\u0e04\u0e27\u0e32\u0e21\u0e19\u0e35\u0e49\u0e08\u0e30\u0e2d\u0e18\u0e34\u0e1a\u0e32\u0e22\u0e17\u0e35\u0e25\u0e30\u0e02\u0e31\u0e49\u0e19\u0e15\u0e2d\u0e19\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e43\u0e0a\u0e49 Stable Diffusion \u0e43\u0e19\u0e2d\u0e34\u0e19\u0e2a\u0e41\u0e15\u0e19\u0e0b\u0e4c ECS \u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49 GPU",
+            "csrf-token": "SP3BVLMBQH",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%83%E0%B8%8A%E0%B9%89-stable-diffusion-web-ui-%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%AA%E0%B9%81%E0%B8%95%E0%B8%99%E0%B8%8B%E0%B9%8C-ecs-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%81%E0%B8%95%E0%B8%81%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B1%E0%B8%99_601306"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/d4867e3134d8042cbb591eed78cc07842784ea14.jpeg"
+          }
+        ]
+      }
+    }
+  ]
+}

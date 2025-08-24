@@ -1,0 +1,8 @@
+answer_from_pdf:
+  description: >
+    Lis le PDF et réponds précisément à la question suivante : "{question}"
+  expected_output: >
+    Une réponse claire, concise et bien structurée à la question.
+  agent: pdf_specialist
+  output_file: report.md
+

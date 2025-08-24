@@ -1,0 +1,171 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "2",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 2,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.294748,
+    "formattedSearchTime": "0.29",
+    "totalResults": "2",
+    "formattedTotalResults": "2"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Microsoft Joins Thorn and All Tech Is Human to enact strong child ...",
+      "htmlTitle": "Microsoft Joins Thorn and All Tech Is Human to enact strong child ...",
+      "link": "https://blogs.microsoft.com/on-the-issues/2024/04/23/microsoft-thorn-all-tech-is-human-child-safety-generative-ai/",
+      "displayLink": "blogs.microsoft.com",
+      "snippet": "Apr 23, 2024 ... The expanding prevalence of AIG-CSAM is growing that haystack even further. Content provenance solutions that can be used to reliably discern whether content is\u00a0...",
+      "htmlSnippet": "Apr 23, 2024 <b>...</b> The expanding prevalence of AIG-CSAM is growing that <b>haystack</b> even further. Content provenance solutions that can be used to reliably discern whether content is&nbsp;...",
+      "formattedUrl": "https://blogs.microsoft.com/.../microsoft-thorn-all-tech-is-human-child-safet...",
+      "htmlFormattedUrl": "https://blogs.microsoft.com/.../microsoft-thorn-all-tech-is-human-child-safet...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQalHp2AGXS7bN580lU31Jb3g24o2Zu6x25gQH9iirFzSPl71x-mg-olRk&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          },
+          {
+            "sameas": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fblogs.microsoft.com%2Fon-the-issues%2F2024%2F04%2F23%2Fmicrosoft-thorn-all-tech-is-human-child-safety-generative-ai%2F"
+          },
+          {
+            "sameas": "Check us out on RSS"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://pub-f8c0307ce82b4885975558b04e13a858.r2.dev/sites/5/2024/04/Thorn-Commitment-1024x576.jpg",
+            "article:published_time": "2024-04-23T12:59:52+00:00",
+            "og:image:width": "1024",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft On the Issues",
+            "twitter:label1": "Written by",
+            "ms.lang": "en",
+            "twitter:label2": "Est. reading time",
+            "og:image:type": "image/jpeg",
+            "msapplication-tileimage": "https://pub-f8c0307ce82b4885975558b04e13a858.r2.dev/sites/5/2017/08/favicon-599dd744b8cac.jpg",
+            "og:description": "Building on our longstanding commitment to online safety, Microsoft has joined Thorn, All Tech is Human, and other leading companies in their effort to prevent the misuse of generative AI technologies to perpetrate, proliferate, and further sexual harms against children.",
+            "twitter:creator": "@MSFTissues",
+            "ms.env": "prod",
+            "twitter:image": "https://pub-f8c0307ce82b4885975558b04e13a858.r2.dev/sites/5/2024/04/Thorn-Commitment-1024x576.jpg",
+            "twitter:data1": "Courtney Gregoire",
+            "twitter:data2": "8 minutes",
+            "ms.sitever": "1.0",
+            "ms.loc": "us",
+            "twitter:site": "@MSFTissues",
+            "article:modified_time": "2025-02-18T07:04:09+00:00",
+            "og:type": "article",
+            "author": "Courtney Gregoire",
+            "og:title": "Microsoft Joins Thorn and All Tech Is Human to enact strong child safety commitments for generative AI - Microsoft On the Issues",
+            "og:image:height": "576",
+            "viewport": "width=device-width, initial-scale=1",
+            "og:locale": "en_US",
+            "og:url": "https://blogs.microsoft.com/on-the-issues/2024/04/23/microsoft-thorn-all-tech-is-human-child-safety-generative-ai/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://pub-f8c0307ce82b4885975558b04e13a858.r2.dev/sites/5/2024/04/Thorn-Commitment-1024x576.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "A new world of security: Microsoft's Secure Future Initiative ...",
+      "htmlTitle": "A new world of security: Microsoft&#39;s Secure Future Initiative ...",
+      "link": "https://blogs.microsoft.com/on-the-issues/2023/11/02/secure-future-initiative-sfi-cybersecurity-cyberattacks/",
+      "displayLink": "blogs.microsoft.com",
+      "snippet": "Nov 2, 2023 ... But AI is a game changer. While threat actors seek to hide their threats like a needle in a vast haystack of data, AI increasingly makes it possible to find the\u00a0...",
+      "htmlSnippet": "Nov 2, 2023 <b>...</b> But AI is a game changer. While threat actors seek to hide their threats like a needle in a vast <b>haystack</b> of data, AI increasingly makes it possible to find the&nbsp;...",
+      "formattedUrl": "https://blogs.microsoft.com/.../secure-future-initiative-sfi-cybersecurity-cyb...",
+      "htmlFormattedUrl": "https://blogs.microsoft.com/.../secure-future-initiative-sfi-cybersecurity-cyb...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUsWqcESsqQC4sRNCchVqBWatR8E7WnCEuOV3ZK3XnSwu1nAjnO4QB8kiK&s",
+            "width": "275",
+            "height": "183"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          },
+          {
+            "sameas": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fblogs.microsoft.com%2Fon-the-issues%2F2023%2F11%2F02%2Fsecure-future-initiative-sfi-cybersecurity-cyberattacks%2F"
+          },
+          {
+            "sameas": "Check us out on RSS"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://pub-f8c0307ce82b4885975558b04e13a858.r2.dev/sites/5/2023/11/cybercrimecenter_map-1024x683.jpg",
+            "article:published_time": "2023-11-02T14:59:55+00:00",
+            "og:image:width": "1024",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft On the Issues",
+            "twitter:label1": "Written by",
+            "ms.lang": "en",
+            "twitter:label2": "Est. reading time",
+            "og:image:type": "image/jpeg",
+            "msapplication-tileimage": "https://pub-f8c0307ce82b4885975558b04e13a858.r2.dev/sites/5/2017/08/favicon-599dd744b8cac.jpg",
+            "og:description": "In recent months, we\u2019ve concluded within Microsoft that the increasing speed, scale, and sophistication of cyberattacks call for a new response. Therefore, we\u2019re launching today across the company a new initiative to pursue our next generation of cybersecurity protection \u2013 what we\u2019re calling our Secure Future Initiative (SFI).",
+            "twitter:creator": "@MSFTissues",
+            "ms.env": "prod",
+            "twitter:image": "https://pub-f8c0307ce82b4885975558b04e13a858.r2.dev/sites/5/2023/11/cybercrimecenter_map-1024x683.jpg",
+            "twitter:data1": "Brad Smith",
+            "twitter:data2": "12 minutes",
+            "ms.sitever": "1.0",
+            "ms.loc": "us",
+            "twitter:site": "@MSFTissues",
+            "article:modified_time": "2025-02-18T07:03:47+00:00",
+            "og:type": "article",
+            "author": "Brad Smith",
+            "og:title": "A new world of security: Microsoft\u2019s Secure Future Initiative - Microsoft On the Issues",
+            "og:image:height": "683",
+            "viewport": "width=device-width, initial-scale=1",
+            "og:locale": "en_US",
+            "og:url": "https://blogs.microsoft.com/on-the-issues/2023/11/02/secure-future-initiative-sfi-cybersecurity-cyberattacks/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://pub-f8c0307ce82b4885975558b04e13a858.r2.dev/sites/5/2023/11/cybercrimecenter_map-1024x683.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

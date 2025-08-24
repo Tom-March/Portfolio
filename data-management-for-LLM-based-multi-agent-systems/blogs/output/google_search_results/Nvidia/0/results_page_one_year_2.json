@@ -1,0 +1,461 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "46",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "46",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "46",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 21,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.247555,
+    "formattedSearchTime": "0.25",
+    "totalResults": "46",
+    "formattedTotalResults": "46"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Build an Agentic RAG Pipeline with Llama 3.1 and NVIDIA NeMo ...",
+      "htmlTitle": "Build an Agentic RAG Pipeline with Llama 3.1 and NVIDIA NeMo ...",
+      "link": "https://developer.nvidia.com/blog/build-an-agentic-rag-pipeline-with-llama-3-1-and-nvidia-nemo-retriever-nims/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Jul 23, 2024 ... The NeMo Retriever NIMs can be easily plugged into existing RAG pipelines and interfaces with open-source LLM frameworks like LangChain or LlamaIndex.",
+      "htmlSnippet": "Jul 23, 2024 <b>...</b> The NeMo Retriever NIMs can be easily plugged into existing RAG pipelines and interfaces with open-source LLM frameworks like <b>LangChain</b> or LlamaIndex.",
+      "formattedUrl": "https://developer.nvidia.com/.../build-an-agentic-rag-pipeline-with-llama-3-...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../build-an-agentic-rag-pipeline-with-llama-3-...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/Agentic-RAG-NeMo.png",
+            "og:type": "article",
+            "og:image:width": "1116",
+            "og:image:alt": "An illustrations representing agnetic RAG.",
+            "article:published_time": "2024-07-23T15:15+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Build an Agentic RAG Pipeline with Llama 3.1 and NVIDIA NeMo Retriever NIMs | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Build an Agentic RAG Pipeline with Llama 3.1 and NVIDIA NeMo Retriever NIMs | NVIDIA Technical Blog",
+            "og:image:height": "628",
+            "estimated-read-time": "7 MIN",
+            "og:description": "Employing retrieval-augmented generation (RAG) is an effective strategy for ensuring large language model (LLM) responses are up-to-date and not hallucinated. While various retrieval strategies can\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/Agentic-RAG-NeMo.png",
+            "twitter:image:alt": "An illustrations representing agnetic RAG.",
+            "article:modified_time": "2024-10-28T21:47+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "Employing retrieval-augmented generation (RAG) is an effective strategy for ensuring large language model (LLM) responses are up-to-date and not hallucinated. While various retrieval strategies can\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/build-an-agentic-rag-pipeline-with-llama-3-1-and-nvidia-nemo-retriever-nims/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Transforming Financial Analysis with NVIDIA NIM | NVIDIA ...",
+      "htmlTitle": "Transforming Financial Analysis with NVIDIA NIM | NVIDIA ...",
+      "link": "https://developer.nvidia.com/blog/transforming-financial-analysis-with-nvidia-nim/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Jun 28, 2024 ... ... the following Python dependencies: langchain - nvidia - ai - endpoints = = 0.1 . 2. faiss - cpu = = 1.7 . 4. langchain = = 0.2 . 5. unstructured[ all - docs] =\u00a0...",
+      "htmlSnippet": "Jun 28, 2024 <b>...</b> ... the following Python dependencies: <b>langchain</b> - nvidia - ai - endpoints = = 0.1 . 2. faiss - cpu = = 1.7 . 4. <b>langchain</b> = = 0.2 . 5. unstructured[ all - docs] =&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../transforming-financial-analysis-with-nvidia...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../transforming-financial-analysis-with-nvidia...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/06/abstract-chart.jpg",
+            "og:type": "article",
+            "og:image:width": "1920",
+            "article:published_time": "2024-06-28T22:07+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Transforming Financial Analysis with NVIDIA NIM | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Transforming Financial Analysis with NVIDIA NIM | NVIDIA Technical Blog",
+            "og:image:height": "1080",
+            "estimated-read-time": "13 MIN",
+            "og:description": "In financial services, portfolio managers and research analysts diligently sift through vast amounts of data to gain a competitive edge in investments. Making informed decisions requires access to the\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/06/abstract-chart.jpg",
+            "article:modified_time": "2024-08-28T16:46+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "In financial services, portfolio managers and research analysts diligently sift through vast amounts of data to gain a competitive edge in investments. Making informed decisions requires access to the\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/transforming-financial-analysis-with-nvidia-nim/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Video: Build a RAG-Powered Chatbot in Five Minutes | NVIDIA ...",
+      "htmlTitle": "Video: Build a RAG-Powered Chatbot in Five Minutes | NVIDIA ...",
+      "link": "https://developer.nvidia.com/blog/video-build-a-rag-powered-chatbot-in-five-minutes/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Feb 27, 2024 ... Using the LangChain connector helps simplify development. The first steps after generating an API key for NGC are to build the chat user interface and add a\u00a0...",
+      "htmlSnippet": "Feb 27, 2024 <b>...</b> Using the <b>LangChain</b> connector helps simplify development. The first steps after generating an API key for NGC are to build the chat user interface and add a&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../video-build-a-rag-powered-chatbot-in-five-...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../video-build-a-rag-powered-chatbot-in-five-...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/02/rag-chatbot-video-thumbnail-v2-1.png",
+            "og:type": "article",
+            "og:image:width": "1199",
+            "article:published_time": "2024-02-27T21:30+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Video: Build a RAG-Powered Chatbot in Five Minutes | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Video: Build a RAG-Powered Chatbot in Five Minutes | NVIDIA Technical Blog",
+            "og:image:height": "674",
+            "estimated-read-time": "2 MIN",
+            "og:description": "Retrieval-augmented generation (RAG) is exploding in popularity as a technique for boosting large language model (LLM) application performance. From highly accurate question-answering AI chatbots to\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/02/rag-chatbot-video-thumbnail-v2-1.png",
+            "article:modified_time": "2024-05-02T16:46+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "Retrieval-augmented generation (RAG) is exploding in popularity as a technique for boosting large language model (LLM) application performance. From highly accurate question-answering AI chatbots to\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/video-build-a-rag-powered-chatbot-in-five-minutes/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "How to Take a RAG Application from Pilot to Production in Four ...",
+      "htmlTitle": "How to Take a RAG Application from Pilot to Production in Four ...",
+      "link": "https://developer.nvidia.com/blog/how-to-take-a-rag-application-from-pilot-to-production-in-four-steps/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Mar 18, 2024 ... NVIDIA RAG pipeline examples show developers how to combine with popular open-source LLM programming frameworks\u2014including LangChain, LlamaIndex, and Haystack\u2014\u00a0...",
+      "htmlSnippet": "Mar 18, 2024 <b>...</b> NVIDIA RAG pipeline examples show developers how to combine with popular open-source LLM programming frameworks\u2014including <b>LangChain</b>, LlamaIndex, and <b>Haystack</b>\u2014&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../how-to-take-a-rag-application-from-pilot-to...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../how-to-take-a-rag-application-from-pilot-to...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/03/graphic-with-cloud-computer-text-woman.jpg",
+            "og:type": "article",
+            "og:image:width": "1920",
+            "article:published_time": "2024-03-18T22:00+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "How to Take a RAG Application from Pilot to Production in Four Steps | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "How to Take a RAG Application from Pilot to Production in Four Steps | NVIDIA Technical Blog",
+            "og:image:height": "1080",
+            "estimated-read-time": "8 MIN",
+            "og:description": "Generative AI has the potential to transform every industry. Human workers are already using large language models (LLMs) to explain, reason about, and solve difficult cognitive tasks.",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/03/graphic-with-cloud-computer-text-woman.jpg",
+            "article:modified_time": "2024-10-28T21:58+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "Generative AI has the potential to transform every industry. Human workers are already using large language models (LLMs) to explain, reason about, and solve difficult cognitive tasks.",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/how-to-take-a-rag-application-from-pilot-to-production-in-four-steps/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Deploy Large Language Models at the Edge with NVIDIA IGX Orin ...",
+      "htmlTitle": "Deploy Large Language Models at the Edge with NVIDIA IGX Orin ...",
+      "link": "https://developer.nvidia.com/blog/deploy-large-language-models-at-the-edge-with-nvidia-igx-orin-developer-kit/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Nov 15, 2023 ... LangChain, a library with 58,000 GitHub stars that provides everything from ... Haystack, which enables scalable semantic search. Magentic, offering\u00a0...",
+      "htmlSnippet": "Nov 15, 2023 <b>...</b> <b>LangChain</b>, a library with 58,000 GitHub stars that provides everything from ... <b>Haystack</b>, which enables scalable semantic search. Magentic, offering&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../deploy-large-language-models-at-the-edge-...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../deploy-large-language-models-at-the-edge-...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2023/11/large-language-models-edge.jpg",
+            "og:type": "article",
+            "og:image:width": "1280",
+            "article:published_time": "2023-11-15T17:30+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Deploy Large Language Models at the Edge with NVIDIA IGX Orin Developer Kit | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Deploy Large Language Models at the Edge with NVIDIA IGX Orin Developer Kit | NVIDIA Technical Blog",
+            "og:image:height": "720",
+            "estimated-read-time": "9 MIN",
+            "og:description": "As large language models (LLMs) become more powerful and techniques for reducing their computational requirements mature, two compelling questions emerge. First, what is the most advanced LLM that can\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2023/11/large-language-models-edge.jpg",
+            "article:modified_time": "2024-05-02T16:47+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "As large language models (LLMs) become more powerful and techniques for reducing their computational requirements mature, two compelling questions emerge. First, what is the most advanced LLM that can\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/deploy-large-language-models-at-the-edge-with-nvidia-igx-orin-developer-kit/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Announcing NVIDIA SteerLM: A Simple and Practical Technique to ...",
+      "htmlTitle": "Announcing NVIDIA SteerLM: A Simple and Practical Technique to ...",
+      "link": "https://developer.nvidia.com/blog/announcing-steerlm-a-simple-and-practical-technique-to-customize-llms-during-inference/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Oct 11, 2023 ... Step 1: Install requirements. Start by installing the necessary Python libraries: pip install fire langchain==0.0.133. Get access to NeMo. Step 2: Download\u00a0...",
+      "htmlSnippet": "Oct 11, 2023 <b>...</b> Step 1: Install requirements. Start by installing the necessary Python libraries: pip install fire <b>langchain</b>==0.0.133. Get access to NeMo. Step 2: Download&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../announcing-steerlm-a-simple-and-practical-...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../announcing-steerlm-a-simple-and-practical-...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2023/10/steerlm-graphic.jpg",
+            "og:type": "article",
+            "og:image:width": "1920",
+            "article:published_time": "2023-10-11T14:30+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Announcing NVIDIA SteerLM: A Simple and Practical Technique to Customize LLMs During Inference | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Announcing NVIDIA SteerLM: A Simple and Practical Technique to Customize LLMs During Inference | NVIDIA Technical Blog",
+            "og:image:height": "1080",
+            "estimated-read-time": "10 MIN",
+            "og:description": "With the advent of large language models (LLMs) such as GPT-3, Megatron-Turing, Chinchilla, PaLM-2, Falcon, and Llama 2, remarkable progress in natural language generation has been made in recent\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2023/10/steerlm-graphic.jpg",
+            "article:modified_time": "2024-05-02T16:47+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "With the advent of large language models (LLMs) such as GPT-3, Megatron-Turing, Chinchilla, PaLM-2, Falcon, and Llama 2, remarkable progress in natural language generation has been made in recent\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/announcing-steerlm-a-simple-and-practical-technique-to-customize-llms-during-inference/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Build an LLM-Powered API Agent for Task Execution | NVIDIA ...",
+      "htmlTitle": "Build an LLM-Powered API Agent for Task Execution | NVIDIA ...",
+      "link": "https://developer.nvidia.com/blog/build-an-llm-powered-api-agent-for-task-execution/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Feb 21, 2024 ... ... LangChain. Create a Custom Slackbot LLM Agent with NVIDIA NIM and LangChain. Spotlight: xpander AI Equips NVIDIA NIM Applications with Agentic Tools. Spotlight\u00a0...",
+      "htmlSnippet": "Feb 21, 2024 <b>...</b> ... <b>LangChain</b>. Create a Custom Slackbot LLM Agent with NVIDIA NIM and <b>LangChain</b>. Spotlight: xpander AI Equips NVIDIA NIM Applications with Agentic Tools. Spotlight&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../build-an-llm-powered-api-agent-for-task-ex...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../build-an-llm-powered-api-agent-for-task-ex...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/02/magnifying-glass-with-icons.jpg",
+            "og:type": "article",
+            "og:image:width": "1999",
+            "article:published_time": "2024-02-21T21:30+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Build an LLM-Powered API Agent for Task Execution | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Build an LLM-Powered API Agent for Task Execution | NVIDIA Technical Blog",
+            "og:image:height": "1125",
+            "estimated-read-time": "10 MIN",
+            "og:description": "Developers have long been building interfaces like web apps to enable users to leverage the core products being built. To learn how to work with data in your large language model (LLM) application\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/02/magnifying-glass-with-icons.jpg",
+            "article:modified_time": "2024-05-02T16:46+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "Developers have long been building interfaces like web apps to enable users to leverage the core products being built. To learn how to work with data in your large language model (LLM) application\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/build-an-llm-powered-api-agent-for-task-execution/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Build Enterprise Retrieval-Augmented Generation Apps with NVIDIA ...",
+      "htmlTitle": "Build Enterprise Retrieval-Augmented Generation Apps with NVIDIA ...",
+      "link": "https://developer.nvidia.com/blog/build-enterprise-retrieval-augmented-generation-apps-with-nvidia-retrieval-qa-embedding-model/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Nov 28, 2023 ... Decorative image of a RAG pipeline. Tips for Building a RAG Pipeline with NVIDIA AI LangChain AI Endpoints. Tips for Building a RAG Pipeline with NVIDIA AI\u00a0...",
+      "htmlSnippet": "Nov 28, 2023 <b>...</b> Decorative image of a RAG pipeline. Tips for Building a RAG Pipeline with NVIDIA AI <b>LangChain</b> AI Endpoints. Tips for Building a RAG Pipeline with NVIDIA AI&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../build-enterprise-retrieval-augmented-gener...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../build-enterprise-retrieval-augmented-gener...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2023/11/GenAI-Promo-AWS-DevNews-PRESS-1920x1080-1.png",
+            "og:type": "article",
+            "og:image:width": "1920",
+            "article:published_time": "2023-11-28T18:10+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Build Enterprise Retrieval-Augmented Generation Apps with NVIDIA Retrieval QA Embedding Model | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Build Enterprise Retrieval-Augmented Generation Apps with NVIDIA Retrieval QA Embedding Model | NVIDIA Technical Blog",
+            "og:image:height": "1080",
+            "estimated-read-time": "12 MIN",
+            "og:description": "Large language models (LLMs) are transforming the AI landscape with their profound grasp of human and programming languages. Essential for next-generation enterprise productivity applications\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2023/11/GenAI-Promo-AWS-DevNews-PRESS-1920x1080-1.png",
+            "article:modified_time": "2024-10-28T22:00+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "Large language models (LLMs) are transforming the AI landscape with their profound grasp of human and programming languages. Essential for next-generation enterprise productivity applications\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/build-enterprise-retrieval-augmented-generation-apps-with-nvidia-retrieval-qa-embedding-model/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Access to NVIDIA NIM Now Available Free to Developer Program ...",
+      "htmlTitle": "Access to NVIDIA NIM Now Available Free to Developer Program ...",
+      "link": "https://developer.nvidia.com/blog/access-to-nvidia-nim-now-available-free-to-developer-program-members/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Jul 29, 2024 ... Get started with downloadable NIM microservices \u00b7 /NVIDIA/GenerativeAIExamples \u00b7 /langchain-ai/langchain-nvidia for an LLM RAG agent with NVIDIA NIM \u00b7 /run-llama\u00a0...",
+      "htmlSnippet": "Jul 29, 2024 <b>...</b> Get started with downloadable NIM microservices &middot; /NVIDIA/GenerativeAIExamples &middot; /<b>langchain</b>-ai/<b>langchain</b>-nvidia for an LLM RAG agent with NVIDIA NIM &middot; /run-llama&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../access-to-nvidia-nim-now-available-free-to-...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../access-to-nvidia-nim-now-available-free-to-...",
+      "pagemap": {
+        "hcard": [
+          {
+            "url_text": "bnoble",
+            "fn": "bnoble",
+            "nickname": "bnoble",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/access-to-nvidia-nim-now-available-free-to-developer-program-members/301581"
+          },
+          {
+            "url_text": "karthiksg",
+            "fn": "karthiksg",
+            "nickname": "karthiksg",
+            "photo": "https://sea2.discourse-cdn.com/nvidia/user_avatar/forums.developer.nvidia.com/karthiksg/64/350061_2.png",
+            "url": "https://forums.developer.nvidia.com/t/access-to-nvidia-nim-now-available-free-to-developer-program-members/301581"
+          },
+          {
+            "url_text": "marlosleles",
+            "fn": "marlosleles",
+            "nickname": "marlosleles",
+            "photo": "https://sea2.discourse-cdn.com/nvidia/user_avatar/forums.developer.nvidia.com/marlosleles/64/352272_2.png",
+            "url": "https://forums.developer.nvidia.com/t/access-to-nvidia-nim-now-available-free-to-developer-program-members/301581"
+          },
+          {
+            "url_text": "shivrajvolvoikar",
+            "fn": "shivrajvolvoikar",
+            "nickname": "shivrajvolvoikar",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/access-to-nvidia-nim-now-available-free-to-developer-program-members/301581"
+          },
+          {
+            "url_text": "belleuve",
+            "fn": "belleuve",
+            "nickname": "belleuve",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/access-to-nvidia-nim-now-available-free-to-developer-program-members/301581"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nim-visual-featured.png",
+            "og:type": "article",
+            "og:image:width": "1920",
+            "og:image:alt": "An image showing NVIDIA NIM.",
+            "article:published_time": "2024-07-29T20:30+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Access to NVIDIA NIM Now Available Free to Developer Program Members | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Access to NVIDIA NIM Now Available Free to Developer Program Members | NVIDIA Technical Blog",
+            "og:image:height": "1080",
+            "estimated-read-time": "4 MIN",
+            "og:description": "The ability to use simple APIs to integrate pretrained AI foundation models into products and experiences has significantly increased developer usage of LLM endpoints and application development\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/nim-visual-featured.png",
+            "twitter:image:alt": "An image showing NVIDIA NIM.",
+            "article:modified_time": "2024-08-08T17:15+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "The ability to use simple APIs to integrate pretrained AI foundation models into products and experiences has significantly increased developer usage of LLM endpoints and application development\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/access-to-nvidia-nim-now-available-free-to-developer-program-members/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Accelerating Inference on End-to-End Workflows with H2O.ai and ...",
+      "htmlTitle": "Accelerating Inference on End-to-End Workflows with H2O.ai and ...",
+      "link": "https://developer.nvidia.com/blog/accelerating-inference-on-end-to-end-workflows-with-h2o-ai-and-nvidia/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Jan 4, 2024 ... You can use H20.ai guardrails and NVIDIA NeMo Guardrails with tools such as langchain to develop more powerful custom GPT models with the maximum flexible\u00a0...",
+      "htmlSnippet": "Jan 4, 2024 <b>...</b> You can use H20.ai guardrails and NVIDIA NeMo Guardrails with tools such as <b>langchain</b> to develop more powerful custom GPT models with the maximum flexible&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../accelerating-inference-on-end-to-end-work...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../accelerating-inference-on-end-to-end-work...",
+      "pagemap": {
+        "hcard": [
+          {
+            "url_text": "asoor",
+            "fn": "asoor",
+            "nickname": "asoor",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/accelerating-inference-on-end-to-end-workflows-with-h2o-ai-and-nvidia/277855"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/h20ai-featured.jpg",
+            "og:type": "article",
+            "og:image:width": "1886",
+            "og:image:alt": "Decorative image.",
+            "article:published_time": "2024-01-04T14:00+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Accelerating Inference on End-to-End Workflows with H2O.ai and NVIDIA | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Accelerating Inference on End-to-End Workflows with H2O.ai and NVIDIA | NVIDIA Technical Blog",
+            "og:image:height": "1061",
+            "estimated-read-time": "14 MIN",
+            "og:description": "Data scientists are combining generative AI and predictive analytics to build the next generation of AI applications. In financial services, AI modeling and inference can be used for solutions such as\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/h20ai-featured.jpg",
+            "twitter:image:alt": "Decorative image.",
+            "article:modified_time": "2024-11-20T23:02+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "Data scientists are combining generative AI and predictive analytics to build the next generation of AI applications. In financial services, AI modeling and inference can be used for solutions such as\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/accelerating-inference-on-end-to-end-workflows-with-h2o-ai-and-nvidia/"
+          }
+        ]
+      }
+    }
+  ]
+}

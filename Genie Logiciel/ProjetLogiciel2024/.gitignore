@@ -1,0 +1,25 @@
+*.docx
+
+# latex
+*.log
+*.fls
+*.fdb_latexmk
+*.aux
+*.synctex.gz
+*.bbl
+*.blg
+*.toc
+*.nav
+*.out
+*.snm
+
+#for django files
+# Django #
+*.log
+*.pot
+*.pyc
+__pycache__
+db.sqlite3
+media
+
+

@@ -1,0 +1,495 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "46",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "46",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.195664,
+    "formattedSearchTime": "0.20",
+    "totalResults": "46",
+    "formattedTotalResults": "46"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Building RAG Applications with NVIDIA NIM and Haystack on K8s ...",
+      "htmlTitle": "Building RAG Applications with NVIDIA NIM and <b>Haystack</b> on K8s ...",
+      "link": "https://developer.nvidia.com/blog/create-rag-applications-using-nvidia-nim-and-haystack-on-kubernetes/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Jun 2, 2024 ... How to self-host and orchestrate NVIDIA NIMs for Haystack RAG pipelines in Kubernetes.",
+      "htmlSnippet": "Jun 2, 2024 <b>...</b> How to self-host and orchestrate NVIDIA NIMs for <b>Haystack</b> RAG pipelines in Kubernetes.",
+      "formattedUrl": "https://developer.nvidia.com/.../create-rag-applications-using-nvidia-nim-an...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../create-rag-applications-using-nvidia-nim-an...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5pPcg3jSZcdsk6oDuXJAACHU0O9M5W-H3FP6w9l4gvowzHM9JK0dVrbz6&s",
+            "width": "355",
+            "height": "142"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://haystack.deepset.ai/blog/haystack-nvidia-nim-rag-guide/nvidia-image-2.png",
+            "og:type": "article",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Building RAG Applications with NVIDIA NIM and Haystack on K8s | Haystack",
+            "og:site_name": "Haystack",
+            "og:title": "Building RAG Applications with NVIDIA NIM and Haystack on K8s | Haystack",
+            "og:description": "How to self-host and orchestrate NVIDIA NIMs for Haystack RAG pipelines in Kubernetes.",
+            "twitter:creator": "@haystack_ai",
+            "twitter:image": "https://haystack.deepset.ai/blog/haystack-nvidia-nim-rag-guide/nvidia-image-2.png",
+            "twitter:site": "@haystack_ai",
+            "viewport": "width=device-width,initial-scale=1",
+            "twitter:description": "How to self-host and orchestrate NVIDIA NIMs for Haystack RAG pipelines in Kubernetes.",
+            "og:url": "/blog/haystack-nvidia-nim-rag-guide/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://haystack.deepset.ai/blog/haystack-nvidia-nim-rag-guide/nvidia-image-2.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Building AI Agents with NVIDIA NIM Microservices and LangChain ...",
+      "htmlTitle": "Building AI Agents with NVIDIA NIM Microservices and <b>LangChain</b> ...",
+      "link": "https://developer.nvidia.com/blog/building-ai-agents-with-nvidia-nim-microservices-and-langchain/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Aug 7, 2024 ... NVIDIA NIM, part of NVIDIA AI Enterprise, now supports tool-calling for models like Llama 3.1. It also integrates with LangChain to provide you with a\u2026",
+      "htmlSnippet": "Aug 7, 2024 <b>...</b> NVIDIA NIM, part of NVIDIA AI Enterprise, now supports tool-calling for models like Llama 3.1. It also integrates with <b>LangChain</b> to provide you with a\u2026",
+      "formattedUrl": "https://developer.nvidia.com/.../building-ai-agents-with-nvidia-nim-microse...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../building-ai-agents-with-nvidia-nim-microse...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/langchain-retail-ai-featured.png",
+            "og:type": "article",
+            "og:image:width": "1920",
+            "og:image:alt": "Image of a person standing in front of an AI kiosk in a retail location.",
+            "article:published_time": "2024-08-07T16:00+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Building AI Agents with NVIDIA NIM Microservices and LangChain | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Building AI Agents with NVIDIA NIM Microservices and LangChain | NVIDIA Technical Blog",
+            "og:image:height": "1080",
+            "estimated-read-time": "3 MIN",
+            "og:description": "NVIDIA NIM, part of NVIDIA AI Enterprise, now supports tool-calling for models like Llama 3.1. It also integrates with LangChain to provide you with a production-ready solution for building agentic\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/langchain-retail-ai-featured.png",
+            "twitter:image:alt": "Image of a person standing in front of an AI kiosk in a retail location.",
+            "article:modified_time": "2024-10-28T21:55+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "NVIDIA NIM, part of NVIDIA AI Enterprise, now supports tool-calling for models like Llama 3.1. It also integrates with LangChain to provide you with a production-ready solution for building agentic\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/building-ai-agents-with-nvidia-nim-microservices-and-langchain/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Tips for Building a RAG Pipeline with NVIDIA AI LangChain AI ...",
+      "htmlTitle": "Tips for Building a RAG Pipeline with NVIDIA AI <b>LangChain</b> AI ...",
+      "link": "https://developer.nvidia.com/blog/tips-for-building-a-rag-pipeline-with-nvidia-ai-langchain-ai-endpoints/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "May 8, 2024 ... In this post, I demonstrate how to build a RAG pipeline using NVIDIA AI Endpoints for LangChain. First, you create a vector store by downloading web pages.",
+      "htmlSnippet": "May 8, 2024 <b>...</b> In this post, I demonstrate how to build a RAG pipeline using NVIDIA AI Endpoints for <b>LangChain</b>. First, you create a vector store by downloading web pages.",
+      "formattedUrl": "https://developer.nvidia.com/.../tips-for-building-a-rag-pipeline-with-nvidia...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../tips-for-building-a-rag-pipeline-with-nvidia...",
+      "pagemap": {
+        "hcard": [
+          {
+            "url_text": "duenas.marta",
+            "fn": "duenas.marta",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/tips-for-building-a-rag-pipeline-with-nvidia-ai-langchain-ai-endpoints/292227"
+          },
+          {
+            "url_text": "ambleiweiss",
+            "fn": "ambleiweiss",
+            "nickname": "ambleiweiss",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/tips-for-building-a-rag-pipeline-with-nvidia-ai-langchain-ai-endpoints/292227"
+          },
+          {
+            "url_text": "ashish-kumar",
+            "fn": "ashish-kumar",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/tips-for-building-a-rag-pipeline-with-nvidia-ai-langchain-ai-endpoints/292227"
+          },
+          {
+            "url_text": "ambleiweiss",
+            "fn": "ambleiweiss",
+            "nickname": "ambleiweiss",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/tips-for-building-a-rag-pipeline-with-nvidia-ai-langchain-ai-endpoints/292227"
+          },
+          {
+            "url_text": "ashish-kumar",
+            "fn": "ashish-kumar",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/tips-for-building-a-rag-pipeline-with-nvidia-ai-langchain-ai-endpoints/292227"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/05/rag-pipeline-ai-endpoints-featured.png",
+            "og:type": "article",
+            "og:image:width": "1116",
+            "og:image:alt": "Decorative image of a RAG pipeline.",
+            "article:published_time": "2024-05-08T16:00+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Tips for Building a RAG Pipeline with NVIDIA AI LangChain AI Endpoints | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Tips for Building a RAG Pipeline with NVIDIA AI LangChain AI Endpoints | NVIDIA Technical Blog",
+            "og:image:height": "628",
+            "estimated-read-time": "13 MIN",
+            "og:description": "Retrieval-augmented generation (RAG) is a technique that combines information retrieval with a set of carefully designed system prompts to provide more accurate, up-to-date\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/05/rag-pipeline-ai-endpoints-featured.png",
+            "twitter:image:alt": "Decorative image of a RAG pipeline.",
+            "article:modified_time": "2025-03-11T16:19+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "Retrieval-augmented generation (RAG) is a technique that combines information retrieval with a set of carefully designed system prompts to provide more accurate, up-to-date\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/tips-for-building-a-rag-pipeline-with-nvidia-ai-langchain-ai-endpoints/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Building Safer LLM Apps with LangChain Templates and NVIDIA ...",
+      "htmlTitle": "Building Safer LLM Apps with <b>LangChain</b> Templates and NVIDIA ...",
+      "link": "https://developer.nvidia.com/blog/building-safer-llm-apps-with-langchain-templates-and-nvidia-nemo-guardrails/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "May 31, 2024 ... In this blog post, we download an existing LangChain template with a RAG use case and then walk through the integration of NeMo Guardrails.",
+      "htmlSnippet": "May 31, 2024 <b>...</b> In this blog post, we download an existing <b>LangChain</b> template with a RAG use case and then walk through the integration of NeMo Guardrails.",
+      "formattedUrl": "https://developer.nvidia.com/.../building-safer-llm-apps-with-langchain-tem...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../building-safer-llm-apps-with-<b>langchain</b>-tem...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/05/llm-nemo-guardrails.jpg",
+            "og:type": "article",
+            "og:image:width": "1920",
+            "og:image:alt": "An illustration representing NeMo Guardrails.",
+            "article:published_time": "2024-05-31T21:37+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Building Safer LLM Apps with LangChain Templates and NVIDIA NeMo Guardrails | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Building Safer LLM Apps with LangChain Templates and NVIDIA NeMo Guardrails | NVIDIA Technical Blog",
+            "og:image:height": "1080",
+            "estimated-read-time": "7 MIN",
+            "og:description": "An easily deployable reference architecture can help developers get to production faster with custom LLM use cases. LangChain Templates are a new way of creating, sharing, maintaining, downloading\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/05/llm-nemo-guardrails.jpg",
+            "twitter:image:alt": "An illustration representing NeMo Guardrails.",
+            "article:modified_time": "2025-02-04T19:52+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "An easily deployable reference architecture can help developers get to production faster with custom LLM use cases. LangChain Templates are a new way of creating, sharing, maintaining, downloading\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/building-safer-llm-apps-with-langchain-templates-and-nvidia-nemo-guardrails/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Tag: LangChain | NVIDIA Technical Blog",
+      "htmlTitle": "Tag: <b>LangChain</b> | NVIDIA Technical Blog",
+      "link": "https://developer.nvidia.com/blog/tag/langchain/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Feb 27, 2024 ... Chatbot avatar in front of a stylized chat screen on a purple background. Nov 19, 2024. Create a Custom Slackbot LLM Agent with NVIDIA NIM and LangChain. In\u00a0...",
+      "htmlSnippet": "Feb 27, 2024 <b>...</b> Chatbot avatar in front of a stylized chat screen on a purple background. Nov 19, 2024. Create a Custom Slackbot LLM Agent with NVIDIA NIM and <b>LangChain</b>. In&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/blog/tag/langchain/",
+      "htmlFormattedUrl": "https://developer.nvidia.com/blog/tag/<b>langchain</b>/",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/09/techblog-og.jpg",
+            "og:type": "website",
+            "og:image:width": "1200",
+            "og:image:alt": "NVIDIA Technical Blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Tag: LangChain | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Tag: LangChain | NVIDIA Technical Blog",
+            "og:image:height": "630",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/09/techblog-og.jpg",
+            "twitter:image:alt": "NVIDIA Technical Blog",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/tag/langchain/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Enhancing RAG Pipelines with Re-Ranking | NVIDIA Technical Blog",
+      "htmlTitle": "Enhancing RAG Pipelines with Re-Ranking | NVIDIA Technical Blog",
+      "link": "https://developer.nvidia.com/blog/enhancing-rag-pipelines-with-re-ranking/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Jul 30, 2024 ... Save the generated key as NVIDIA_API_KEY . From there, you should have access to the endpoints. Now, install LangChain, NVIDIA AI Endpoints, and FAISS:\u00a0...",
+      "htmlSnippet": "Jul 30, 2024 <b>...</b> Save the generated key as NVIDIA_API_KEY . From there, you should have access to the endpoints. Now, install <b>LangChain</b>, NVIDIA AI Endpoints, and FAISS:&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/blog/enhancing-rag-pipelines-with-re-ranking/",
+      "htmlFormattedUrl": "https://developer.nvidia.com/blog/enhancing-rag-pipelines-with-re-ranking/",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/rag-rerank-featured.png",
+            "og:type": "article",
+            "og:image:width": "1913",
+            "og:image:alt": "A connected grid of AI applications, optimizing RAG pipelines.",
+            "article:published_time": "2024-07-30T16:00+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Enhancing RAG Pipelines with Re-Ranking | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Enhancing RAG Pipelines with Re-Ranking | NVIDIA Technical Blog",
+            "og:image:height": "1076",
+            "estimated-read-time": "8 MIN",
+            "og:description": "In the rapidly evolving landscape of AI-driven applications, re-ranking has emerged as a pivotal technique to enhance the precision and relevance of enterprise search results.",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/rag-rerank-featured.png",
+            "twitter:image:alt": "A connected grid of AI applications, optimizing RAG pipelines.",
+            "article:modified_time": "2024-10-28T21:56+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "In the rapidly evolving landscape of AI-driven applications, re-ranking has emerged as a pivotal technique to enhance the precision and relevance of enterprise search results.",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/enhancing-rag-pipelines-with-re-ranking/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Building Your First LLM Agent Application | NVIDIA Technical Blog",
+      "htmlTitle": "Building Your First LLM Agent Application | NVIDIA Technical Blog",
+      "link": "https://developer.nvidia.com/blog/building-your-first-llm-agent-application/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Nov 30, 2023 ... Most of you have probably read articles about LangChain or LLaMa-Index agents. ... Some examples of popular frameworks include LangChain, LlamaIndex, and Haystack\u00a0...",
+      "htmlSnippet": "Nov 30, 2023 <b>...</b> Most of you have probably read articles about <b>LangChain</b> or <b>LLaMa-Index</b> agents. ... Some examples of popular frameworks include <b>LangChain</b>, LlamaIndex, and <b>Haystack</b>&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/blog/building-your-first-llm-agent-application/",
+      "htmlFormattedUrl": "https://developer.nvidia.com/blog/building-your-first-llm-agent-application/",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2023/11/llm-agents-part-2.png",
+            "og:type": "article",
+            "og:image:width": "1920",
+            "og:image:alt": "Stylized image of a computer monitor on a purple background and the words Part 2.",
+            "article:published_time": "2023-11-30T19:12+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Building Your First LLM Agent Application | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Building Your First LLM Agent Application | NVIDIA Technical Blog",
+            "og:image:height": "1080",
+            "estimated-read-time": "10 MIN",
+            "og:description": "When building a large language model (LLM) agent application, there are four key components you need: an agent core, a memory module, agent tools, and a planning module. Whether you are designing a\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2023/11/llm-agents-part-2.png",
+            "twitter:image:alt": "Stylized image of a computer monitor on a purple background and the words Part 2.",
+            "article:modified_time": "2025-01-09T03:33+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "When building a large language model (LLM) agent application, there are four key components you need: an agent core, a memory module, agent tools, and a planning module. Whether you are designing a\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/building-your-first-llm-agent-application/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "A Simple Guide to Deploying Generative AI with NVIDIA NIM ...",
+      "htmlTitle": "A Simple Guide to Deploying Generative AI with NVIDIA NIM ...",
+      "link": "https://developer.nvidia.com/blog/a-simple-guide-to-deploying-generative-ai-with-nvidia-nim/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Jun 2, 2024 ... Work with the most popular generative AI application frameworks like LangChain, LlamaIndex, and Haystack. This post walks through a few deployment options of\u00a0...",
+      "htmlSnippet": "Jun 2, 2024 <b>...</b> Work with the most popular generative AI application frameworks like <b>LangChain</b>, LlamaIndex, and <b>Haystack</b>. This post walks through a few deployment options of&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../a-simple-guide-to-deploying-generative-ai-...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../a-simple-guide-to-deploying-generative-ai-...",
+      "pagemap": {
+        "hcard": [
+          {
+            "url_text": "dzilberm",
+            "fn": "dzilberm",
+            "nickname": "dzilberm",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/a-simple-guide-to-deploying-generative-ai-with-nvidia-nim/294901"
+          },
+          {
+            "url_text": "harrison84125",
+            "fn": "harrison84125",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/a-simple-guide-to-deploying-generative-ai-with-nvidia-nim/294901"
+          },
+          {
+            "url_text": "pipi18891",
+            "fn": "pipi18891",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/a-simple-guide-to-deploying-generative-ai-with-nvidia-nim/294901"
+          },
+          {
+            "url_text": "intothewildblows",
+            "fn": "intothewildblows",
+            "nickname": "intothewildblows",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/a-simple-guide-to-deploying-generative-ai-with-nvidia-nim/294901"
+          },
+          {
+            "url_text": "hwolff",
+            "fn": "hwolff",
+            "nickname": "hwolff",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/a-simple-guide-to-deploying-generative-ai-with-nvidia-nim/294901"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/05/nim-gif.gif",
+            "og:type": "article",
+            "og:image:width": "600",
+            "article:published_time": "2024-06-02T11:30+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "A Simple Guide to Deploying Generative AI with NVIDIA NIM | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "A Simple Guide to Deploying Generative AI with NVIDIA NIM | NVIDIA Technical Blog",
+            "og:image:height": "338",
+            "estimated-read-time": "6 MIN",
+            "og:description": "Whether you\u2019re working on-premises or in the cloud, NVIDIA NIM microservices provide enterprise developers with easy-to-deploy optimized AI models from the community, partners, and NVIDIA.",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/05/nim-gif.gif",
+            "article:modified_time": "2024-08-08T14:22+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "Whether you\u2019re working on-premises or in the cloud, NVIDIA NIM microservices provide enterprise developers with easy-to-deploy optimized AI models from the community, partners, and NVIDIA.",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/a-simple-guide-to-deploying-generative-ai-with-nvidia-nim/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Generative AI Agents Developer Contest: Top Tips for Getting ...",
+      "htmlTitle": "Generative AI Agents Developer Contest: Top Tips for Getting ...",
+      "link": "https://developer.nvidia.com/blog/generative-ai-agents-developer-contest-top-tips-for-getting-started/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "May 29, 2024 ... Join our contest that runs through June 17 and showcase your innovation using cutting-edge generative AI-powered applications using NVIDIA and LangChain\u2026",
+      "htmlSnippet": "May 29, 2024 <b>...</b> Join our contest that runs through June 17 and showcase your innovation using cutting-edge generative AI-powered applications using NVIDIA and <b>LangChain</b>\u2026",
+      "formattedUrl": "https://developer.nvidia.com/.../generative-ai-agents-developer-contest-top-...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../generative-ai-agents-developer-contest-top-...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/05/Generative-AI-Agents-Contest.jpg",
+            "og:type": "article",
+            "og:image:width": "1920",
+            "article:published_time": "2024-05-29T16:01+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Generative AI Agents Developer Contest: Top Tips for Getting Started | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Generative AI Agents Developer Contest: Top Tips for Getting Started | NVIDIA Technical Blog",
+            "og:image:height": "1080",
+            "estimated-read-time": "3 MIN",
+            "og:description": "Join our contest that runs through June 17 and showcase your innovation using cutting-edge generative AI-powered applications using NVIDIA and LangChain technologies. To get you started\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/05/Generative-AI-Agents-Contest.jpg",
+            "article:modified_time": "2024-10-18T20:21+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "Join our contest that runs through June 17 and showcase your innovation using cutting-edge generative AI-powered applications using NVIDIA and LangChain technologies. To get you started\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/generative-ai-agents-developer-contest-top-tips-for-getting-started/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "RAG 101: Retrieval-Augmented Generation Questions Answered ...",
+      "htmlTitle": "RAG 101: Retrieval-Augmented Generation Questions Answered ...",
+      "link": "https://developer.nvidia.com/blog/rag-101-retrieval-augmented-generation-questions-answered/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Dec 18, 2023 ... There are a variety of frameworks for connecting LLMs to your data sources, such as LangChain and LlamaIndex. ... Tips for Building a RAG Pipeline with NVIDIA AI\u00a0...",
+      "htmlSnippet": "Dec 18, 2023 <b>...</b> There are a variety of frameworks for connecting LLMs to your data sources, such as <b>LangChain</b> and LlamaIndex. ... Tips for Building a RAG Pipeline with NVIDIA AI&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../rag-101-retrieval-augmented-generation-qu...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../rag-101-retrieval-augmented-generation-qu...",
+      "pagemap": {
+        "hcard": [
+          {
+            "url_text": "hwolff",
+            "fn": "hwolff",
+            "nickname": "hwolff",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/rag-101-retrieval-augmented-generation-questions-answered/276501"
+          },
+          {
+            "url_text": "lorenz6",
+            "fn": "lorenz6",
+            "photo": "https://sea2.discourse-cdn.com/nvidia/user_avatar/forums.developer.nvidia.com/lorenz6/64/306714_2.png",
+            "url": "https://forums.developer.nvidia.com/t/rag-101-retrieval-augmented-generation-questions-answered/276501"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/retrieval-augmented-generation-questions-answered.gif",
+            "og:type": "article",
+            "og:image:width": "1152",
+            "og:image:alt": "Image of a person sitting at a desk with a computer. Three monitor images float above the desk.",
+            "article:published_time": "2023-12-18T19:44+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "RAG 101: Retrieval-Augmented Generation Questions Answered | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "RAG 101: Retrieval-Augmented Generation Questions Answered | NVIDIA Technical Blog",
+            "og:image:height": "648",
+            "estimated-read-time": "10 MIN",
+            "og:description": "Data scientists, AI engineers, MLOps engineers, and IT infrastructure professionals must consider a variety of factors when designing and deploying a RAG pipeline: from core components like LLM to\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2023/12/retrieval-augmented-generation-questions-answered.gif",
+            "twitter:image:alt": "Image of a person sitting at a desk with a computer. Three monitor images float above the desk.",
+            "article:modified_time": "2024-11-20T23:02+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "Data scientists, AI engineers, MLOps engineers, and IT infrastructure professionals must consider a variety of factors when designing and deploying a RAG pipeline: from core components like LLM to\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/rag-101-retrieval-augmented-generation-questions-answered/"
+          }
+        ]
+      }
+    }
+  ]
+}

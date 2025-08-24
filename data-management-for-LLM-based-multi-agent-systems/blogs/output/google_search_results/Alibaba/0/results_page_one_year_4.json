@@ -1,0 +1,519 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "126",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 21,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "126",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 31,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "126",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 41,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.155047,
+    "formattedSearchTime": "0.16",
+    "totalResults": "126",
+    "formattedTotalResults": "126"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "\u0420\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u043e \u043f\u043e \u0440\u0430\u0437\u0432\u0435\u0440\u0442\u044b\u0432\u0430\u043d\u0438\u044e \u043c\u043e\u0434\u0435\u043b\u0438 \u0447\u0430\u0442\u0430 Qwen \u0441 \u043f\u043e\u043c\u043e\u0449\u044c\u044e ...",
+      "htmlTitle": "\u0420\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u043e \u043f\u043e \u0440\u0430\u0437\u0432\u0435\u0440\u0442\u044b\u0432\u0430\u043d\u0438\u044e \u043c\u043e\u0434\u0435\u043b\u0438 \u0447\u0430\u0442\u0430 Qwen \u0441 \u043f\u043e\u043c\u043e\u0449\u044c\u044e ...",
+      "link": "https://www.alibabacloud.com/blog/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D1%80%D0%B0%D0%B7%D0%B2%D0%B5%D1%80%D1%82%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%D1%87%D0%B0%D1%82%D0%B0-qwen-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-huggingface_601015",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Apr 8, 2024 ... Regional Content Hub. 99 posts | 4 followers. Follow. You may also like. \u0417\u0430\u0436\u0438\u0433\u0430\u043d\u0438\u0435 \u0440\u0435\u0432\u043e\u043b\u044e\u0446\u0438\u0438 \u0418\u0418 \u2014 \u043f\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432\u0438\u0435 \u0441 RAG \u0438 LangChain. Regional Content Hub - April 22\u00a0...",
+      "htmlSnippet": "Apr 8, 2024 <b>...</b> Regional Content Hub. 99 posts | 4 followers. Follow. You may also like. \u0417\u0430\u0436\u0438\u0433\u0430\u043d\u0438\u0435 \u0440\u0435\u0432\u043e\u043b\u044e\u0446\u0438\u0438 \u0418\u0418 \u2014 \u043f\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432\u0438\u0435 \u0441 RAG \u0438 <b>LangChain</b>. Regional Content Hub - April 22&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../\u0420\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u043e-\u043f\u043e-\u0440\u0430\u0437\u0432\u0435\u0440\u0442\u044b\u0432\u0430\u043d\u0438\u044e-\u043c\u043e\u0434\u0435\u043b\u0438...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../\u0420\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u043e-\u043f\u043e-\u0440\u0430\u0437\u0432\u0435\u0440\u0442\u044b\u0432\u0430\u043d\u0438\u044e-\u043c\u043e\u0434\u0435\u043b\u0438...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCrz0VURt92KCG6Js862bPPNjqUzfebtgQR44S7ncayymxE79QZy1NoJI&s",
+            "width": "303",
+            "height": "166"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/43286e28125eb235a78e7b7b44601679b8d5dc61.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "\u0420\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u043e \u043f\u043e \u0440\u0430\u0437\u0432\u0435\u0440\u0442\u044b\u0432\u0430\u043d\u0438\u044e \u043c\u043e\u0434\u0435\u043b\u0438 \u0447\u0430\u0442\u0430 Qwen \u0441 \u043f\u043e\u043c\u043e\u0449\u044c\u044e HuggingFace",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "\u0420\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u043e \u043f\u043e \u0440\u0430\u0437\u0432\u0435\u0440\u0442\u044b\u0432\u0430\u043d\u0438\u044e \u043c\u043e\u0434\u0435\u043b\u0438 \u0447\u0430\u0442\u0430 Qwen \u0441 \u043f\u043e\u043c\u043e\u0449\u044c\u044e HuggingFace",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "\u0432 \u0434\u0430\u043d\u043d\u043e\u0439 \u0441\u0442\u0430\u0442\u044c\u0435 \u0440\u0430\u0441\u0441\u043c\u0430\u0442\u0440\u0438\u0432\u0430\u0435\u0442\u0441\u044f \u043f\u0440\u043e\u0446\u0435\u0441\u0441 \u043f\u0440\u0435\u043e\u0431\u0440\u0430\u0437\u043e\u0432\u0430\u043d\u0438\u044f \u0433\u0435\u043d\u0435\u0440\u0430\u0442\u0438\u0432\u043d\u043e\u0433\u043e \u0418\u0418 \u0438 LLM (\u0431\u043e\u043b\u044c\u0448\u0438\u0445 \u044f\u0437\u044b\u043a\u043e\u0432\u044b\u0445 \u043c\u043e\u0434\u0435\u043b\u0435\u0439).",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/43286e28125eb235a78e7b7b44601679b8d5dc61.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "\u0432 \u0434\u0430\u043d\u043d\u043e\u0439 \u0441\u0442\u0430\u0442\u044c\u0435 \u0440\u0430\u0441\u0441\u043c\u0430\u0442\u0440\u0438\u0432\u0430\u0435\u0442\u0441\u044f \u043f\u0440\u043e\u0446\u0435\u0441\u0441 \u043f\u0440\u0435\u043e\u0431\u0440\u0430\u0437\u043e\u0432\u0430\u043d\u0438\u044f \u0433\u0435\u043d\u0435\u0440\u0430\u0442\u0438\u0432\u043d\u043e\u0433\u043e \u0418\u0418 \u0438 LLM (\u0431\u043e\u043b\u044c\u0448\u0438\u0445 \u044f\u0437\u044b\u043a\u043e\u0432\u044b\u0445 \u043c\u043e\u0434\u0435\u043b\u0435\u0439).",
+            "csrf-token": "DIIRV1PKJC",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BF%D0%BE-%D1%80%D0%B0%D0%B7%D0%B2%D0%B5%D1%80%D1%82%D1%8B%D0%B2%D0%B0%D0%BD%D0%B8%D1%8E-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%D1%87%D0%B0%D1%82%D0%B0-qwen-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-huggingface_601015"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/43286e28125eb235a78e7b7b44601679b8d5dc61.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Sending WhatsApp Business Bulk Messages with Alibaba Cloud ...",
+      "htmlTitle": "Sending WhatsApp Business Bulk Messages with Alibaba Cloud ...",
+      "link": "https://www.alibabacloud.com/blog/sending-whatsapp-business-bulk-messages-with-alibaba-cloud-chat-app_601408",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Jul 18, 2024 ... However, finding the perfect bulk WhatsApp marketing software can feel like searching for a needle in a haystack, can't it? With so many options available\u00a0...",
+      "htmlSnippet": "Jul 18, 2024 <b>...</b> However, finding the perfect bulk WhatsApp marketing software can feel like searching for a needle in a <b>haystack</b>, can&#39;t it? With so many options available&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../sending-whatsapp-business-bulk-messages...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../sending-whatsapp-business-bulk-messages...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgo6rALKfMtiidrc1mQZjJb7t0siTQ_78GAhHeiBeilfZeynePbv29VfNC&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/2080a1bfd4e6c5b2bc0dd6f706b0c7a7f7781dea.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Sending WhatsApp Business Bulk Messages with Alibaba Cloud Chat App",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Sending WhatsApp Business Bulk Messages with Alibaba Cloud Chat App",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "Navigate the world of bulk WhatsApp marketing with Alibaba Cloud Chat App Message Service. Empower your business to send personalized messages, gain data-driven insights, and streamline operations.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/2080a1bfd4e6c5b2bc0dd6f706b0c7a7f7781dea.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "Navigate the world of bulk WhatsApp marketing with Alibaba Cloud Chat App Message Service. Empower your business to send personalized messages, gain data-driven insights, and streamline operations.",
+            "csrf-token": "G66PMLOT6N",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/sending-whatsapp-business-bulk-messages-with-alibaba-cloud-chat-app_601408"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/2080a1bfd4e6c5b2bc0dd6f706b0c7a7f7781dea.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Solution 1B: How to Use ECS + PAI + AnalyticDB for PostgreSQL to ...",
+      "htmlTitle": "Solution 1B: How to Use ECS + PAI + AnalyticDB for PostgreSQL to ...",
+      "link": "https://www.alibabacloud.com/blog/600287",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Aug 14, 2023 ... json --query \"what is PAI?\" ECS AI Tutorials PAI AnalyticDB for PostgreSQL Large Language Model LLama2 LangChain ... Igniting the AI Revolution - A Journey with\u00a0...",
+      "htmlSnippet": "Aug 14, 2023 <b>...</b> json --query &quot;what is PAI?&quot; ECS AI Tutorials PAI AnalyticDB for PostgreSQL Large Language Model LLama2 <b>LangChain</b> ... Igniting the AI Revolution - A Journey with&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/blog/600287",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/600287",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFHMUF0QjBYO9tTdalj5D21wtElPamWyqvPOpNw5iZR0UuGMRfAG2HAIM&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/67c1fc549508c42f07d5b342a3d251fac6e6af2c.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Solution 1B: How to Use ECS + PAI + AnalyticDB for PostgreSQL to Build a Llama2 Solution",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Solution 1B: How to Use ECS + PAI + AnalyticDB for PostgreSQL to Build a Llama2 Solution",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "Explore the integration of AnalyticDB for PostgreSQL with large language models on Alibaba Cloud's PAI, empowering businesses with efficiency.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/67c1fc549508c42f07d5b342a3d251fac6e6af2c.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "Explore the integration of AnalyticDB for PostgreSQL with large language models on Alibaba Cloud's PAI, empowering businesses with efficiency.",
+            "csrf-token": "VPDZQG7QMW",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/solution-1b-how-to-use-ecs-%2B-pai-%2B-analyticdb-for-postgresql-to-build-a-llama2-solution_600287"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/67c1fc549508c42f07d5b342a3d251fac6e6af2c.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "How to Configure MySQL and Hologres Catalog in Realtime ...",
+      "htmlTitle": "How to Configure MySQL and Hologres Catalog in Realtime ...",
+      "link": "https://www.alibabacloud.com/blog/how-to-configure-mysql-and-hologres-catalog-in-realtime-compute-for-apache-flink_600756",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Jan 12, 2024 ... Igniting the AI Revolution - A Journey with Qwen, RAG, and LangChain \u00b7 Deploy Your Own AI Chat Buddy - The Qwen Chat Model Deployment with Hugging Face Guide\u00a0...",
+      "htmlSnippet": "Jan 12, 2024 <b>...</b> Igniting the AI Revolution - A Journey with Qwen, RAG, and <b>LangChain</b> &middot; Deploy Your Own AI Chat Buddy - The Qwen Chat Model Deployment with Hugging Face Guide&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../how-to-configure-mysql-and-hologres-cat...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../how-to-configure-mysql-and-hologres-cat...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREJaooiZOaaJI4JhgreLfUcavY--yViFy43q6JcyHZCMTykiZN-5EI9YxP&s",
+            "width": "284",
+            "height": "178"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/ddac7c0052cf3f6b84da00610fe88695b4001954.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "How to Configure MySQL and Hologres Catalog in Realtime Compute for Apache Flink",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "How to Configure MySQL and Hologres Catalog in Realtime Compute for Apache Flink",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "This article describes step-by-step instructions on how to configure MySQL and Hologres catalog in Realtime Compute for Apache Flink.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/ddac7c0052cf3f6b84da00610fe88695b4001954.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "This article describes step-by-step instructions on how to configure MySQL and Hologres catalog in Realtime Compute for Apache Flink.",
+            "csrf-token": "XEJRKGJ61W",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/how-to-configure-mysql-and-hologres-catalog-in-realtime-compute-for-apache-flink_600756"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/ddac7c0052cf3f6b84da00610fe88695b4001954.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "AnalyticDB: A Vector Database Recommended by OpenAI - More ...",
+      "htmlTitle": "AnalyticDB: A Vector Database Recommended by OpenAI - More ...",
+      "link": "https://www.alibabacloud.com/blog/600692",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Dec 21, 2023 ... It is the only vector engine recommended by OpenAI and LangChain among domestic cloud vendors. In this article, we will explore the insightful speech\u00a0...",
+      "htmlSnippet": "Dec 21, 2023 <b>...</b> It is the only vector engine recommended by OpenAI and <b>LangChain</b> among domestic cloud vendors. In this article, we will explore the insightful speech&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/blog/600692",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/600692",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHxyvCB3j0FD6_0Gm7N6SqxTb5JboaE0T05Kid_kzdtsaU0U-OR9aWRkgR&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/a4ce53643954b2dbd7c3bc3932e6ab7fb93c50ca.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "AnalyticDB: A Vector Database Recommended by OpenAI - More Than Just a Vector Index",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "AnalyticDB: A Vector Database Recommended by OpenAI - More Than Just a Vector Index",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "In this article, we will explore the core technology of Alibaba Cloud AnalyticDB and the technological evolution roadmap of the new generation of vector databases.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/a4ce53643954b2dbd7c3bc3932e6ab7fb93c50ca.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "In this article, we will explore the core technology of Alibaba Cloud AnalyticDB and the technological evolution roadmap of the new generation of vector databases.",
+            "csrf-token": "AE5TUS7NXN",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/analyticdb-a-vector-database-recommended-by-openai---more-than-just-a-vector-index_600692"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/a4ce53643954b2dbd7c3bc3932e6ab7fb93c50ca.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Rapid Deployment of AI Painting with WebUI on PAI-EAS using ...",
+      "htmlTitle": "Rapid Deployment of AI Painting with WebUI on PAI-EAS using ...",
+      "link": "https://www.alibabacloud.com/blog/rapid-deployment-of-ai-painting-with-webui-on-pai-eas-using-alibaba-cloud_600441",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Oct 2, 2023 ... Empowering Generative AI with Alibaba Cloud PAI's Advanced LLM and LangChain Features ... Igniting the AI Revolution - A Journey with Qwen, RAG, and LangChain\u00a0...",
+      "htmlSnippet": "Oct 2, 2023 <b>...</b> Empowering Generative AI with Alibaba Cloud PAI&#39;s Advanced LLM and <b>LangChain</b> Features ... Igniting the AI Revolution - A Journey with Qwen, RAG, and <b>LangChain</b>&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../rapid-deployment-of-ai-painting-with-we...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../rapid-deployment-of-ai-painting-with-we...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO3epAJmkJ9Vpk1bXc5NKPY9A5bgu9ozYAltgZsT4HFYQiib9QjbgdO5E&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/394cab04376ed67f38ec839082c38d5c326deae9.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Rapid Deployment of AI Painting with WebUI on PAI-EAS using Alibaba Cloud",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Rapid Deployment of AI Painting with WebUI on PAI-EAS using Alibaba Cloud",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "In this tutorial, we will explore the rapid deployment of AI painting with stable diffusion WebUI using Alibaba Cloud's PAI-EAS.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/394cab04376ed67f38ec839082c38d5c326deae9.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "In this tutorial, we will explore the rapid deployment of AI painting with stable diffusion WebUI using Alibaba Cloud's PAI-EAS.",
+            "csrf-token": "W5ERQMY6G8",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/rapid-deployment-of-ai-painting-with-webui-on-pai-eas-using-alibaba-cloud_600441"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/394cab04376ed67f38ec839082c38d5c326deae9.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "\ub098\ub9cc\uc758 AI \ucc44\ud305 \uce5c\uad6c \ubc30\ud3ec\ud558\uae30 - HuggingFace\uac00 \ud3ec\ud568\ub41c Qwen Chat ...",
+      "htmlTitle": "\ub098\ub9cc\uc758 AI \ucc44\ud305 \uce5c\uad6c \ubc30\ud3ec\ud558\uae30 - HuggingFace\uac00 \ud3ec\ud568\ub41c Qwen Chat ...",
+      "link": "https://www.alibabacloud.com/blog/600953",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Mar 20, 2024 ... \uc774 \uae30\uc0ac\ub294 \uc6d0\ub798 \uc601\uc5b4\ub85c \uc791\uc131\ub418\uc5c8\uc2b5\ub2c8\ub2e4. \uc6d0\ubcf8 \uae30\uc0ac\ub294 \uc5ec\uae30\uc5d0\uc11c \ud655\uc778\ud558\uc2e4 \uc218 \uc788\uc2b5\ub2c8\ub2e4. AI LLM GenAI LangChain Qwen \uc778\uacf5\uc9c0\ub2a5\u00a0...",
+      "htmlSnippet": "Mar 20, 2024 <b>...</b> \uc774 \uae30\uc0ac\ub294 \uc6d0\ub798 \uc601\uc5b4\ub85c \uc791\uc131\ub418\uc5c8\uc2b5\ub2c8\ub2e4. \uc6d0\ubcf8 \uae30\uc0ac\ub294 \uc5ec\uae30\uc5d0\uc11c \ud655\uc778\ud558\uc2e4 \uc218 \uc788\uc2b5\ub2c8\ub2e4. AI LLM GenAI <b>LangChain</b> Qwen \uc778\uacf5\uc9c0\ub2a5&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/blog/600953",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/600953",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwlHq7oxRng5v4s9PyglSF0SA9ite4oJZZcWwwgvY33v1eHW36gQrbs4s&s",
+            "width": "275",
+            "height": "183"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/0be43bd3ba457297f508b19a287e96b95fcf8c62.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "\ub098\ub9cc\uc758 AI \ucc44\ud305 \uce5c\uad6c \ubc30\ud3ec\ud558\uae30 - HuggingFace\uac00 \ud3ec\ud568\ub41c Qwen Chat \ubaa8\ub378 \ubc30\ud3ec \uac00\uc774\ub4dc",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "\ub098\ub9cc\uc758 AI \ucc44\ud305 \uce5c\uad6c \ubc30\ud3ec\ud558\uae30 - HuggingFace\uac00 \ud3ec\ud568\ub41c Qwen Chat \ubaa8\ub378 \ubc30\ud3ec \uac00\uc774\ub4dc",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "\uc774 \uae00\uc5d0\uc11c\ub294 \uc0dd\uc131\ud615 AI\uc640 LLM(\uac70\ub300\uc5b8\uc5b4\ubaa8\ub378)\uc758 \ud601\uc2e0\uc801\uc778 \uc5ec\uc815\uc5d0 \ub300\ud574 \uc790\uc138\ud788 \uc0b4\ud3b4\ubd05\ub2c8\ub2e4.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/0be43bd3ba457297f508b19a287e96b95fcf8c62.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "\uc774 \uae00\uc5d0\uc11c\ub294 \uc0dd\uc131\ud615 AI\uc640 LLM(\uac70\ub300\uc5b8\uc5b4\ubaa8\ub378)\uc758 \ud601\uc2e0\uc801\uc778 \uc5ec\uc815\uc5d0 \ub300\ud574 \uc790\uc138\ud788 \uc0b4\ud3b4\ubd05\ub2c8\ub2e4.",
+            "csrf-token": "6QSH0ECL2L",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/%EB%82%98%EB%A7%8C%EC%9D%98-ai-%EC%B1%84%ED%8C%85-%EC%B9%9C%EA%B5%AC-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0---huggingface%EA%B0%80-%ED%8F%AC%ED%95%A8%EB%90%9C-qwen-chat-%EB%AA%A8%EB%8D%B8-%EB%B0%B0%ED%8F%AC-%EA%B0%80%EC%9D%B4%EB%93%9C_600953"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/0be43bd3ba457297f508b19a287e96b95fcf8c62.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Lightblue Releases Japanese-Language LLMs based on Qwen-14B ...",
+      "htmlTitle": "Lightblue Releases Japanese-Language LLMs based on Qwen-14B ...",
+      "link": "https://www.alibabacloud.com/blog/600933",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Mar 14, 2024 ... Igniting the AI Revolution - A Journey with Qwen, RAG, and LangChain. Farruh - February 26, 2024. Llama3\u3092\u8d85\u3048\u305f\uff1f4\u5146\u5186\u8d85\u4e88\u7b97\u306e\u30a2\u30ea\u30d0\u30d0\u306e\u7814\u7a76\u6240\u304c\u958b\u767a\u3057\u305f\u00a0...",
+      "htmlSnippet": "Mar 14, 2024 <b>...</b> Igniting the AI Revolution - A Journey with Qwen, RAG, and <b>LangChain</b>. Farruh - February 26, 2024. Llama3\u3092\u8d85\u3048\u305f\uff1f4\u5146\u5186\u8d85\u4e88\u7b97\u306e\u30a2\u30ea\u30d0\u30d0\u306e\u7814\u7a76\u6240\u304c\u958b\u767a\u3057\u305f&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/blog/600933",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/600933",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwqnZ4_gE59jxek29vaD_Y7VZwj4qMLlVi65h-FnYlunQjD7NJgUdUYVJM&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/ee237e054ead59c1dca2bb3b340a13b653826f5e.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Lightblue Releases Japanese-Language LLMs based on Qwen-14B for Commercial Use",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Lightblue Releases Japanese-Language LLMs based on Qwen-14B for Commercial Use",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "Lightblue has released the most performant 14-billion parameter Japanese LLMs, suitable for on-premise commercial use.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/ee237e054ead59c1dca2bb3b340a13b653826f5e.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "Lightblue has released the most performant 14-billion parameter Japanese LLMs, suitable for on-premise commercial use.",
+            "csrf-token": "5CRZV1DD05",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/lightblue-releases-japanese-language-llms-based-on-qwen-14b-for-commercial-use_600933"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/ee237e054ead59c1dca2bb3b340a13b653826f5e.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Terapkan Teman Obrolan AI Anda Sendiri - Penerapan Model ...",
+      "htmlTitle": "Terapkan Teman Obrolan AI Anda Sendiri - Penerapan Model ...",
+      "link": "https://www.alibabacloud.com/blog/terapkan-teman-obrolan-ai-anda-sendiri---penerapan-model-obrolan-qwen-dengan-panduan-huggingface_600990",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Apr 1, 2024 ... Memicu Revolusi AI - Sebuah Perjalanan dengan RAG dan LangChain. Regional Content Hub - May 6, 2024. Cara Mengonfigurasi Intelligent Chatbot Alibaba Cloud.",
+      "htmlSnippet": "Apr 1, 2024 <b>...</b> Memicu Revolusi AI - Sebuah Perjalanan dengan RAG dan <b>LangChain</b>. Regional Content Hub - May 6, 2024. Cara Mengonfigurasi Intelligent Chatbot Alibaba Cloud.",
+      "formattedUrl": "https://www.alibabacloud.com/.../terapkan-teman-obrolan-ai-anda-sendiri--...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../terapkan-teman-obrolan-ai-anda-sendiri--...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe6R0QifAGFmLGahaV-JY1jrqaATYI2XZWyuCnbKjLeJTnH7pJ66xylD0&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/67026957957d855a58738e341599fc812302da4d.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Terapkan Teman Obrolan AI Anda Sendiri - Penerapan Model Obrolan Qwen dengan Panduan HuggingFace",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Terapkan Teman Obrolan AI Anda Sendiri - Penerapan Model Obrolan Qwen dengan Panduan HuggingFace",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "Artikel ini mendalami perjalanan transformatif AI Generatif dan LLM (Model Bahasa Besar).",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/67026957957d855a58738e341599fc812302da4d.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "Artikel ini mendalami perjalanan transformatif AI Generatif dan LLM (Model Bahasa Besar).",
+            "csrf-token": "RFQKCQ4RQF",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/terapkan-teman-obrolan-ai-anda-sendiri---penerapan-model-obrolan-qwen-dengan-panduan-huggingface_600990"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/67026957957d855a58738e341599fc812302da4d.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "How to Use Confluent with FlinkSQL - Alibaba Cloud Community",
+      "htmlTitle": "How to Use Confluent with FlinkSQL - Alibaba Cloud Community",
+      "link": "https://www.alibabacloud.com/blog/how-to-use-confluent-with-flinksql_600755",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Jan 12, 2024 ... Empowering Generative AI with Alibaba Cloud PAI's Advanced LLM and LangChain Features ... Igniting the AI Revolution - A Journey with Qwen, RAG, and LangChain\u00a0...",
+      "htmlSnippet": "Jan 12, 2024 <b>...</b> Empowering Generative AI with Alibaba Cloud PAI&#39;s Advanced LLM and <b>LangChain</b> Features ... Igniting the AI Revolution - A Journey with Qwen, RAG, and <b>LangChain</b>&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../how-to-use-confluent-with-flinksql_6007...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../how-to-use-confluent-with-flinksql_6007...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDBEZDEkHwu0wez0-2KcaCYxEK4qQJbqwUvGlSyRekqGMs98S6iXueR8s&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/cd2ad3d08a2343d09adf898ad4d279373adb5f2d.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "How to Use Confluent with FlinkSQL",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "How to Use Confluent with FlinkSQL",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "This article describes step-by-step instructions on how to use Confluent with FlinkSQL.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/cd2ad3d08a2343d09adf898ad4d279373adb5f2d.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "This article describes step-by-step instructions on how to use Confluent with FlinkSQL.",
+            "csrf-token": "7D2VQS3LXQ",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/how-to-use-confluent-with-flinksql_600755"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/cd2ad3d08a2343d09adf898ad4d279373adb5f2d.jpeg"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 41,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 51,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 61,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.326922,
+    "formattedSearchTime": "0.33",
+    "totalResults": "160",
+    "formattedTotalResults": "160"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Amazon CloudWatch Logs now offers automated pattern analytics ...",
+      "htmlTitle": "Amazon CloudWatch Logs now offers automated pattern analytics ...",
+      "link": "https://aws.amazon.com/blogs/aws/amazon-cloudwatch-logs-now-offers-automated-pattern-analytics-and-anomaly-detection/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 26, 2023 ... Searching through log data to find operational or business insights often feels like looking for a needle in a haystack. It usually requires you to manually\u00a0...",
+      "htmlSnippet": "Nov 26, 2023 <b>...</b> Searching through log data to find operational or business insights often feels like looking for a needle in a <b>haystack</b>. It usually requires you to manually&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../amazon-cloudwatch-logs-now-offers-automated...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../amazon-cloudwatch-logs-now-offers-automated...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpvs6i_3Yh4ftjbgIVUf_IJOF0oZsrhAWDdzqkZyfnLoDE-hT5agVuUh1U&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-26T11:39:46-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2023/11/14/AI-powered-log-analytics.png",
+            "articleBody": "Searching through log data to find operational or business insights often feels like looking for a needle in a haystack. It usually requires you to manually filter and review individual log...",
+            "name": "Amazon CloudWatch Logs now offers automated pattern analytics and anomaly detection",
+            "inLanguage": "en-US",
+            "headline": "Amazon CloudWatch Logs now offers automated pattern analytics and anomaly detection",
+            "articleSection": "Amazon CloudWatch",
+            "url": "https://aws.amazon.com/blogs/aws/amazon-cloudwatch-logs-now-offers-automated-pattern-analytics-and-anomaly-detection/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2023/11/14/AI-powered-log-analytics.png",
+            "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2023/11/14/AI-powered-log-analytics.png",
+            "og:type": "article",
+            "og:image:width": "800",
+            "article:section": "Amazon CloudWatch",
+            "article:published_time": "2023-11-26T11:39:46-08:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Amazon CloudWatch Logs now offers automated pattern analytics and anomaly detection | Amazon Web Services",
+            "og:site_name": "Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Amazon CloudWatch Logs now offers automated pattern analytics and anomaly detection | Amazon Web Services",
+            "og:image:height": "418",
+            "og:updated_time": "2023-11-26T11:39:46-08:00",
+            "og:description": "Searching through log data to find operational or business insights often feels like looking for a needle in a haystack. It usually requires you to manually filter and review individual log records. To help you with that, Amazon CloudWatch has added new capabilities to automatically recognize and cluster patterns among log records, extract noteworthy content [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2023/11/14/AI-powered-log-analytics.png",
+            "article:tag": "Amazon CloudWatch",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-11-26T11:39:46-08:00",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Searching through log data to find operational or business insights often feels like looking for a needle in a haystack. It usually requires you to manually filter and review individual log records. To help you with that, Amazon CloudWatch has added new capabilities to automatically recognize and cluster patterns among log records, extract noteworthy content [\u2026]",
+            "og:locale": "en_US",
+            "og:url": "https://aws.amazon.com/blogs/aws/amazon-cloudwatch-logs-now-offers-automated-pattern-analytics-and-anomaly-detection/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2023/11/14/AI-powered-log-analytics.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Key considerations when choosing a database for your generative ...",
+      "htmlTitle": "Key considerations when choosing a database for your generative ...",
+      "link": "https://aws.amazon.com/blogs/database/key-considerations-when-choosing-a-database-for-your-generative-ai-applications/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Jul 15, 2024 ... LangChain seamlessly integrates with various AWS databases, storage systems, and external APIs, in addition to being integrated with Amazon Bedrock. This\u00a0...",
+      "htmlSnippet": "Jul 15, 2024 <b>...</b> <b>LangChain</b> seamlessly integrates with various AWS databases, storage systems, and external APIs, in addition to being integrated with Amazon Bedrock. This&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../key-considerations-when-choosing-a-database-f...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../key-considerations-when-choosing-a-database-f...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVmhET1m7yCo7JhFMa5D8xtTwCQjPUaii_J2TFAxobjmD_NtS3w6asV0E&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-07-15T06:02:29-07:00",
+            "noopener": "2023 database review",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/07/15/DBBLOG-3572-featured-images-1120x630.jpg",
+            "articleBody": "On January 4, 2024, CMU professor Andy Pavlo, known for his database lectures, published his 2023 database review, primarily focusing on the rise of vector databases. These innovative data...",
+            "name": "Key considerations when choosing a database for your generative AI applications",
+            "inLanguage": "en-US",
+            "headline": "Key considerations when choosing a database for your generative AI applications",
+            "articleSection": "Amazon Aurora",
+            "url": "https://aws.amazon.com/blogs/database/key-considerations-when-choosing-a-database-for-your-generative-ai-applications/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/07/15/DBBLOG-3572-featured-images-1120x630.jpg",
+            "og:image:width": "1120",
+            "article:published_time": "2024-07-15T06:02:29-07:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In this post, we explore the key factors to consider when selecting a database for your generative AI applications. We focus on high-level considerations and service characteristics that are relevant to fully managed databases with vector search capabilities currently available on AWS. We examine how these databases differ in terms of their behavior and performance, and provide guidance on how to make an informed decision based on your specific requirements.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/07/15/DBBLOG-3572-featured-images-1120x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-08-30T08:39:35-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/07/15/DBBLOG-3572-featured-images-1120x630.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Aurora",
+            "twitter:title": "Key considerations when choosing a database for your generative AI applications | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Key considerations when choosing a database for your generative AI applications | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-08-30T08:39:35-07:00",
+            "article:tag": "Amazon Aurora",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In this post, we explore the key factors to consider when selecting a database for your generative AI applications. We focus on high-level considerations and service characteristics that are relevant to fully managed databases with vector search capabilities currently available on AWS. We examine how these databases differ in terms of their behavior and performance, and provide guidance on how to make an informed decision based on your specific requirements.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/database/key-considerations-when-choosing-a-database-for-your-generative-ai-applications/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/07/15/DBBLOG-3572-featured-images-1120x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Information extraction with LLMs using Amazon SageMaker ...",
+      "htmlTitle": "Information extraction with LLMs using Amazon SageMaker ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/information-extraction-with-llms-using-amazon-sagemaker-jumpstart/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "May 7, 2024 ... This post walks through examples of building information extraction use cases by combining LLMs with prompt engineering and frameworks such as LangChain.",
+      "htmlSnippet": "May 7, 2024 <b>...</b> This post walks through examples of building information extraction use cases by combining LLMs with prompt engineering and frameworks such as <b>LangChain</b>.",
+      "formattedUrl": "https://aws.amazon.com/.../information-extraction-with-llms-using-amazon-...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../information-extraction-with-llms-using-amazon-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNFQ--RFsAl_fNn_xn2JsEfcPp6ftBB63g4Cd5AMW53r95pT9_ga9k-f8&s",
+            "width": "299",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-05-07T09:54:29-08:00",
+            "noopener": "generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/07/information-extraction-llms.jpg",
+            "articleBody": "Large language models (LLMs) have unlocked new possibilities for extracting information from unstructured text data. Although much of the current excitement is around LLMs for generative AI...",
+            "name": "Information extraction with LLMs using Amazon SageMaker JumpStart",
+            "inLanguage": "en-US",
+            "headline": "Information extraction with LLMs using Amazon SageMaker JumpStart",
+            "articleSection": "Amazon SageMaker JumpStart",
+            "url": "https://aws.amazon.com/blogs/machine-learning/information-extraction-with-llms-using-amazon-sagemaker-jumpstart/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/07/information-extraction-llms.jpg",
+            "og:image:width": "893",
+            "article:published_time": "2024-05-07T09:54:29-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Large language models (LLMs) have unlocked new possibilities for extracting information from unstructured text data. Although much of the current excitement is around LLMs for generative AI tasks, many of the key use cases that you might want to solve have not fundamentally changed. Tasks such as routing support tickets, recognizing customers intents from a [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/07/information-extraction-llms.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-05-07T09:54:29-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/07/information-extraction-llms.jpg",
+            "og:type": "article",
+            "article:section": "Amazon SageMaker JumpStart",
+            "twitter:title": "Information extraction with LLMs using Amazon SageMaker JumpStart | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Information extraction with LLMs using Amazon SageMaker JumpStart | Amazon Web Services",
+            "og:image:height": "503",
+            "og:updated_time": "2024-05-07T09:54:29-08:00",
+            "article:tag": "Amazon SageMaker JumpStart",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Large language models (LLMs) have unlocked new possibilities for extracting information from unstructured text data. Although much of the current excitement is around LLMs for generative AI tasks, many of the key use cases that you might want to solve have not fundamentally changed. Tasks such as routing support tickets, recognizing customers intents from a [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/information-extraction-with-llms-using-amazon-sagemaker-jumpstart/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/07/information-extraction-llms.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Unleashing the power of Graphs: operating 5G networks with GNN ...",
+      "htmlTitle": "Unleashing the power of Graphs: operating 5G networks with GNN ...",
+      "link": "https://aws.amazon.com/blogs/industries/transforming-network-management-graph-gnn-and-generative-ai-on-aws/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Apr 23, 2024 ... Furthermore, given the advances of LLM on graphs and the associated Langchain agents, we are also showing how to conduct graph discovery with Generative AI.",
+      "htmlSnippet": "Apr 23, 2024 <b>...</b> Furthermore, given the advances of LLM on graphs and the associated <b>Langchain</b> agents, we are also showing how to conduct graph discovery with Generative AI.",
+      "formattedUrl": "https://aws.amazon.com/.../transforming-network-management-graph-gnn-...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../transforming-network-management-graph-gnn-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRydfuCqvcWrhSsLPgSfzMrZOrsIY2fKFA_AiyCC0fDmQ5P0fw2f23IeSH1&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-04-23T08:02:11-08:00",
+            "noopener": "Amazon Neptune",
+            "image": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2024/04/22/Unleashing-the-power-of-Graphs-1120x630.png",
+            "keywords": "Thought Leadership",
+            "articleBody": "Abstract: Networks are inherently graph-structured, as such a \u2018network graph\u2019 representation can be built and leveraged to address network operations problems. This post is an introduction...",
+            "name": "Unleashing the power of Graphs: operating 5G networks with GNN and generative AI on AWS",
+            "inLanguage": "en-US",
+            "tag": "Thought Leadership",
+            "headline": "Unleashing the power of Graphs: operating 5G networks with GNN and generative AI on AWS",
+            "url": "https://aws.amazon.com/blogs/industries/transforming-network-management-graph-gnn-and-generative-ai-on-aws/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2024/04/22/Unleashing-the-power-of-Graphs-1120x630.png",
+            "og:image:width": "1120",
+            "article:published_time": "2024-04-23T08:02:11-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Abstract: Networks are inherently graph-structured, as such a \u2018network graph\u2019 representation can be built and leveraged to address network operations problems. This post is an introduction for how to use Graph and Graph-related techniques (machine learning (ML) and generative AI) with AWS services to transform 5G network operations. We use an open-source network dataset and [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2024/04/22/Unleashing-the-power-of-Graphs-1120x630.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-04-23T12:46:07-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2024/04/22/Unleashing-the-power-of-Graphs-1120x630.png",
+            "og:type": "article",
+            "article:section": "Blog",
+            "twitter:title": "Unleashing the power of Graphs: operating 5G networks with GNN and generative AI on AWS | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Unleashing the power of Graphs: operating 5G networks with GNN and generative AI on AWS | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-04-23T12:46:07-08:00",
+            "article:tag": "Thought Leadership",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Abstract: Networks are inherently graph-structured, as such a \u2018network graph\u2019 representation can be built and leveraged to address network operations problems. This post is an introduction for how to use Graph and Graph-related techniques (machine learning (ML) and generative AI) with AWS services to transform 5G network operations. We use an open-source network dataset and [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/industries/transforming-network-management-graph-gnn-and-generative-ai-on-aws/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2024/04/22/Unleashing-the-power-of-Graphs-1120x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Build safe and responsible generative AI applications with ...",
+      "htmlTitle": "Build safe and responsible generative AI applications with ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-safe-and-responsible-generative-ai-applications-with-guardrails/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Jun 25, 2024 ... Refer to Build trust and safety for generative AI applications with Amazon Comprehend and LangChain, in which we discuss new features powered by Amazon\u00a0...",
+      "htmlSnippet": "Jun 25, 2024 <b>...</b> Refer to Build trust and safety for generative AI applications with Amazon Comprehend and <b>LangChain</b>, in which we discuss new features powered by Amazon&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../build-safe-and-responsible-generative-ai-applica...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../build-safe-and-responsible-generative-ai-applica...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC12mvsK2jddHtza80M36_QyQWVMleLUiMwIKhxecd3-Zo3_pm5u24MRI&s",
+            "width": "301",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-06-25T08:23:04-08:00",
+            "noopener": "chatbots for customer service",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/15/guardrail_chat_safeguards-1.jpg",
+            "articleBody": "Large language models (LLMs) enable remarkably human-like conversations, allowing builders to create novel applications. LLMs find use in chatbots for customer service, virtual assistants,...",
+            "name": "Build safe and responsible generative AI applications with guardrails",
+            "inLanguage": "en-US",
+            "headline": "Build safe and responsible generative AI applications with guardrails",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/build-safe-and-responsible-generative-ai-applications-with-guardrails/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/15/guardrail_chat_safeguards-1.jpg",
+            "og:image:width": "676",
+            "article:published_time": "2024-06-25T08:23:04-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Large language models (LLMs) enable remarkably human-like conversations, allowing builders to create novel applications. LLMs find use in chatbots for customer service, virtual assistants, content generation, and much more. However, the implementation of LLMs without proper caution can lead to the dissemination of misinformation, manipulation of individuals, and the generation of undesirable outputs such as [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/15/guardrail_chat_safeguards-1.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-10-15T18:08:29-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/15/guardrail_chat_safeguards-1.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Build safe and responsible generative AI applications with guardrails | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Build safe and responsible generative AI applications with guardrails | Amazon Web Services",
+            "og:image:height": "377",
+            "og:updated_time": "2024-10-15T18:08:29-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Large language models (LLMs) enable remarkably human-like conversations, allowing builders to create novel applications. LLMs find use in chatbots for customer service, virtual assistants, content generation, and much more. However, the implementation of LLMs without proper caution can lead to the dissemination of misinformation, manipulation of individuals, and the generation of undesirable outputs such as [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/build-safe-and-responsible-generative-ai-applications-with-guardrails/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/15/guardrail_chat_safeguards-1.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Top 10 unforgettable moments from AWS GenAI Day | AWS Startups ...",
+      "htmlTitle": "Top 10 unforgettable moments from AWS GenAI Day | AWS Startups ...",
+      "link": "https://aws.amazon.com/blogs/startups/top-10-unforgettable-moments-from-aws-genai-day/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Oct 13, 2023 ... Harrison Chase, the co-founder and chief executive officer (CEO) of LangChain, shared invaluable insights into harnessing the power of this revolutionary\u00a0...",
+      "htmlSnippet": "Oct 13, 2023 <b>...</b> Harrison Chase, the co-founder and chief executive officer (CEO) of <b>LangChain</b>, shared invaluable insights into harnessing the power of this revolutionary&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../top-10-unforgettable-moments-from-aws-genai-...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../top-10-unforgettable-moments-from-aws-genai-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9B6rZIJmSqMkzwifIhH8szg4yq1rJU6KSqWEmRyjT6-ood8tsBLH96vY&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-10-13T07:45:37-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/cb4e5208b4cd87268b208e49452ed6e89a68e0b8/2023/10/12/Blog-1-1-1204x630.jpg",
+            "articleBody": "After a whirlwind of innovation and inspiration, AWS GenAI Day has come to an end and the memories are unforgettable. As the virtual curtains draw on this extraordinary event, we can\u2019t help...",
+            "name": "Top 10 unforgettable moments from AWS GenAI Day",
+            "inLanguage": "en-US",
+            "headline": "Top 10 unforgettable moments from AWS GenAI Day",
+            "articleSection": "AWS for Startups",
+            "url": "https://aws.amazon.com/blogs/startups/top-10-unforgettable-moments-from-aws-genai-day/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/cb4e5208b4cd87268b208e49452ed6e89a68e0b8/2023/10/12/Blog-1-1-1204x630.jpg",
+            "image": "https://d2908q01vomqb2.cloudfront.net/cb4e5208b4cd87268b208e49452ed6e89a68e0b8/2023/10/12/Blog-1-1-1204x630.jpg",
+            "og:type": "article",
+            "og:image:width": "1204",
+            "article:section": "AWS for Startups",
+            "article:published_time": "2023-10-13T07:45:37-07:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Top 10 unforgettable moments from AWS GenAI Day | Amazon Web Services",
+            "og:site_name": "Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Top 10 unforgettable moments from AWS GenAI Day | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2023-10-13T09:54:50-07:00",
+            "og:description": "After a whirlwind of innovation and inspiration, AWS GenAI Day has come to an end and the memories are unforgettable. Join us as we take a captivating stroll down memory lane, revisiting the highlights, key takeaways, and memorable moments that defined AWS GenAI Day.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/cb4e5208b4cd87268b208e49452ed6e89a68e0b8/2023/10/12/Blog-1-1-1204x630.jpg",
+            "article:tag": "AWS for Startups",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-10-13T09:54:50-07:00",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "After a whirlwind of innovation and inspiration, AWS GenAI Day has come to an end and the memories are unforgettable. Join us as we take a captivating stroll down memory lane, revisiting the highlights, key takeaways, and memorable moments that defined AWS GenAI Day.",
+            "og:locale": "en_US",
+            "og:url": "https://aws.amazon.com/blogs/startups/top-10-unforgettable-moments-from-aws-genai-day/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/cb4e5208b4cd87268b208e49452ed6e89a68e0b8/2023/10/12/Blog-1-1-1204x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "BMW Group Develops a GenAI Assistant to Accelerate Infrastructure ...",
+      "htmlTitle": "BMW Group Develops a GenAI Assistant to Accelerate Infrastructure ...",
+      "link": "https://aws.amazon.com/blogs/industries/bmw-group-develops-a-genai-assistant-to-accelerate-infrastructure-optimization-on-aws/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Mar 15, 2024 ... from langchain.llms.bedrock import Bedrock bedrock_model_endpoint = Bedrock(region_name=<REGION_NAME>, model_id=<MODEL_ID>, model_kwargs=<MODEL_PARAMETERS>\u00a0...",
+      "htmlSnippet": "Mar 15, 2024 <b>...</b> from <b>langchain</b>.llms.bedrock import Bedrock bedrock_model_endpoint = Bedrock(region_name=&lt;REGION_NAME&gt;, model_id=&lt;MODEL_ID&gt;, model_kwargs=&lt;MODEL_PARAMETERS&gt;&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../bmw-group-develops-a-genai-assistant-to-accele...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../bmw-group-develops-a-genai-assistant-to-accele...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8u8p49KTNlhGUNGGwax4RVjALeQOTbJoI12py3nr7WsyKimIqsf6zSyA2&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-03-15T07:49:51-08:00",
+            "noopener": "large language models",
+            "image": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2024/03/10/BMW-Group-Develops-a-GenAI-Assistant-to-Accelerate-Infrastructure-Optimization-on-AWS-feature-card-1120x630.png",
+            "keywords": "AWS Well-Architected, BMW",
+            "articleBody": "BMW Group and Amazon Web Services (AWS) collaborated on a groundbreaking In-Console Cloud Assistant (ICCA) solution designed to empower hundreds of BMW DevOps teams to streamline their infrastructu...",
+            "name": "BMW Group Develops a GenAI Assistant to Accelerate Infrastructure Optimization on AWS",
+            "inLanguage": "en-US",
+            "tag": "AWS Well-Architected",
+            "headline": "BMW Group Develops a GenAI Assistant to Accelerate Infrastructure Optimization on AWS",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/industries/bmw-group-develops-a-genai-assistant-to-accelerate-infrastructure-optimization-on-aws/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2024/03/10/BMW-Group-Develops-a-GenAI-Assistant-to-Accelerate-Infrastructure-Optimization-on-AWS-feature-card-1120x630.png",
+            "og:image:width": "1120",
+            "article:published_time": "2024-03-15T07:49:51-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "BMW Group and Amazon Web Services (AWS) collaborated on a groundbreaking In-Console Cloud Assistant (ICCA) solution designed to empower hundreds of BMW DevOps teams to streamline their infrastructure optimization efforts. The ICCA solution harnesses the power of generative artificial intelligence (GenAI) on AWS to provide real-time insights and recommendations that help accelerate the identification and [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2024/03/10/BMW-Group-Develops-a-GenAI-Assistant-to-Accelerate-Infrastructure-Optimization-on-AWS-feature-card-1120x630.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-03-26T07:31:26-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2024/03/10/BMW-Group-Develops-a-GenAI-Assistant-to-Accelerate-Infrastructure-Optimization-on-AWS-feature-card-1120x630.png",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "BMW Group Develops a GenAI Assistant to Accelerate Infrastructure Optimization on AWS | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "BMW Group Develops a GenAI Assistant to Accelerate Infrastructure Optimization on AWS | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-03-26T07:31:26-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "BMW Group and Amazon Web Services (AWS) collaborated on a groundbreaking In-Console Cloud Assistant (ICCA) solution designed to empower hundreds of BMW DevOps teams to streamline their infrastructure optimization efforts. The ICCA solution harnesses the power of generative artificial intelligence (GenAI) on AWS to provide real-time insights and recommendations that help accelerate the identification and [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/industries/bmw-group-develops-a-genai-assistant-to-accelerate-infrastructure-optimization-on-aws/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/c5b76da3e608d34edb07244cd9b875ee86906328/2024/03/10/BMW-Group-Develops-a-GenAI-Assistant-to-Accelerate-Infrastructure-Optimization-on-AWS-feature-card-1120x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "How Q4 Inc. used Amazon Bedrock, RAG, and SQLDatabaseChain ...",
+      "htmlTitle": "How Q4 Inc. used Amazon Bedrock, RAG, and SQLDatabaseChain ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-q4-inc-used-amazon-bedrock-rag-and-sqldatabasechain-to-address-numerical-and-structured-dataset-challenges-building-their-qa-chatbot/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Dec 6, 2023 ... Let's walk through the implementation details and the process flow. Generate the SQL query. To simplify coding, we use existing frameworks. We use LangChain as\u00a0...",
+      "htmlSnippet": "Dec 6, 2023 <b>...</b> Let&#39;s walk through the implementation details and the process flow. Generate the SQL query. To simplify coding, we use existing frameworks. We use <b>LangChain</b> as&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../how-q4-inc-used-amazon-bedrock-rag-and-sqld...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../how-q4-inc-used-amazon-bedrock-rag-and-sqld...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC5hE4WxtY9VRlGTn2m1ON1uUDwsimvr4CttQASI4NoauWj_UUL7WUbEYo&s",
+            "width": "280",
+            "height": "180"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-12-06T07:10:12-08:00",
+            "noopener": "Q4 Inc.",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/20/ML-15840-image001.png",
+            "articleBody": "This post is co-written with Stanislav Yeshchenko from Q4 Inc. Enterprises turn to Retrieval Augmented Generation (RAG) as a mainstream approach to building Q&A chatbots. We continue to see...",
+            "name": "How Q4 Inc. used Amazon Bedrock, RAG, and SQLDatabaseChain to address numerical and structured dataset challenges building their Q&A chatbot",
+            "inLanguage": "en-US",
+            "headline": "How Q4 Inc. used Amazon Bedrock, RAG, and SQLDatabaseChain to address numerical and structured dataset challenges building their Q&A chatbot",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/how-q4-inc-used-amazon-bedrock-rag-and-sqldatabasechain-to-address-numerical-and-structured-dataset-challenges-building-their-qa-chatbot/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/20/ML-15840-image001.png",
+            "og:image:width": "965",
+            "article:published_time": "2023-12-06T07:10:12-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "This post is co-written with Stanislav Yeshchenko from Q4 Inc. Enterprises turn to Retrieval Augmented Generation (RAG) as a mainstream approach to building Q&A chatbots. We continue to see emerging challenges stemming from the nature of the assortment of datasets available. These datasets are often a mix of numerical and text data, at times structured, [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/20/ML-15840-image001.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-12-06T07:10:12-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/20/ML-15840-image001.png",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "How Q4 Inc. used Amazon Bedrock, RAG, and SQLDatabaseChain to address numerical and structured dataset challenges building their Q&A chatbot | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "How Q4 Inc. used Amazon Bedrock, RAG, and SQLDatabaseChain to address numerical and structured dataset challenges building their Q&A chatbot | Amazon Web Services",
+            "og:image:height": "619",
+            "og:updated_time": "2023-12-06T07:10:12-08:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "This post is co-written with Stanislav Yeshchenko from Q4 Inc. Enterprises turn to Retrieval Augmented Generation (RAG) as a mainstream approach to building Q&A chatbots. We continue to see emerging challenges stemming from the nature of the assortment of datasets available. These datasets are often a mix of numerical and text data, at times structured, [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/how-q4-inc-used-amazon-bedrock-rag-and-sqldatabasechain-to-address-numerical-and-structured-dataset-challenges-building-their-qa-chatbot/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/20/ML-15840-image001.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Connect Amazon Bedrock to your data with AWS AppSync and ...",
+      "htmlTitle": "Connect Amazon Bedrock to your data with AWS AppSync and ...",
+      "link": "https://aws.amazon.com/blogs/mobile/connect-aws-bedrock-large-language-models-to-enterprise-knowledge-databases-and-apis/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 3, 2023 ... Step by step, the process is as follows: The example above implements the reAct Solver using LangChain in a Lambda function, but this architecture is usable for\u00a0...",
+      "htmlSnippet": "Nov 3, 2023 <b>...</b> Step by step, the process is as follows: The example above implements the reAct Solver using <b>LangChain</b> in a Lambda function, but this architecture is usable for&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../connect-aws-bedrock-large-language-models-to-...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../connect-aws-bedrock-large-language-models-to-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuTvJ0paS7O_hZRqPicK6JYuRokFJ0xV6_vGk-vXgLSGf_dcPzxFmbNB4&s",
+            "width": "317",
+            "height": "159"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-03T13:46:46-07:00",
+            "keywords": "#serverless, AppSync, aws, graphql",
+            "articleBody": "This post describes how you can leverage AWS AppSync and GraphQL APIs to seamlessly connect your Amazon Bedrock FMs and Agents to both public APIs and to your private APIs and databases. Amazon...",
+            "name": "Connect Amazon Bedrock to your data with AWS AppSync and GraphQL",
+            "inLanguage": "en-US",
+            "tag": "#serverless",
+            "headline": "Connect Amazon Bedrock to your data with AWS AppSync and GraphQL",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/mobile/connect-aws-bedrock-large-language-models-to-enterprise-knowledge-databases-and-apis/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png",
+            "og:type": "article",
+            "og:image:width": "768",
+            "article:section": "Amazon Bedrock",
+            "article:published_time": "2023-11-03T13:46:46-07:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Connect Amazon Bedrock to your data with AWS AppSync and GraphQL | Amazon Web Services",
+            "og:site_name": "Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Connect Amazon Bedrock to your data with AWS AppSync and GraphQL | Amazon Web Services",
+            "og:image:height": "385",
+            "og:updated_time": "2023-11-03T13:46:46-07:00",
+            "og:description": "This post describes how you can leverage AWS AppSync and GraphQL APIs to seamlessly connect your Amazon Bedrock FMs and Agents to both public APIs and to your private APIs and databases. Amazon Bedrock is a generative AI service, and is the easiest way to build and scale generative AI applications with foundation models (FMs). [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png",
+            "article:tag": "Amazon Bedrock",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-11-03T13:46:46-07:00",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "This post describes how you can leverage AWS AppSync and GraphQL APIs to seamlessly connect your Amazon Bedrock FMs and Agents to both public APIs and to your private APIs and databases. Amazon Bedrock is a generative AI service, and is the easiest way to build and scale generative AI applications with foundation models (FMs). [\u2026]",
+            "og:locale": "en_US",
+            "og:url": "https://aws.amazon.com/blogs/mobile/connect-aws-bedrock-large-language-models-to-enterprise-knowledge-databases-and-apis/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Best practices to build generative AI applications on AWS | AWS ...",
+      "htmlTitle": "Best practices to build generative AI applications on AWS | AWS ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/best-practices-to-build-generative-ai-applications-on-aws/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Mar 14, 2024 ... This is because such tasks require organization-specific data and workflows that typically need custom programming. Frameworks like LangChain and certain FMs\u00a0...",
+      "htmlSnippet": "Mar 14, 2024 <b>...</b> This is because such tasks require organization-specific data and workflows that typically need custom programming. Frameworks like <b>LangChain</b> and certain FMs&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../best-practices-to-build-generative-ai-applications...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../best-practices-to-build-generative-ai-applications...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5n04JF83J3wL-jzKPXJn6CG1GFRx06KvB03gNld2W5WTpa83Sph3z_ms&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-03-14T09:15:48-08:00",
+            "noopener": "Generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/03/14/best-practices-generative-ai-on-aws.jpg",
+            "articleBody": "Generative AI applications driven by foundational models (FMs) are enabling organizations with significant business value in customer experience, productivity, process optimization, and innovations...",
+            "name": "Best practices to build generative AI applications on AWS",
+            "inLanguage": "en-US",
+            "headline": "Best practices to build generative AI applications on AWS",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-to-build-generative-ai-applications-on-aws/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/03/14/best-practices-generative-ai-on-aws.jpg",
+            "og:image:width": "920",
+            "article:published_time": "2024-03-14T09:15:48-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Generative AI applications driven by foundational models (FMs) are enabling organizations with significant business value in customer experience, productivity, process optimization, and innovations. However, adoption of these FMs involves addressing some key challenges, including quality output, data privacy, security, integration with organization data, cost, and skills to deliver. In this post, we explore different approaches [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/03/14/best-practices-generative-ai-on-aws.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-09-17T10:00:22-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/03/14/best-practices-generative-ai-on-aws.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Best practices to build generative AI applications on AWS | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Best practices to build generative AI applications on AWS | Amazon Web Services",
+            "og:image:height": "515",
+            "og:updated_time": "2024-09-17T10:00:22-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Generative AI applications driven by foundational models (FMs) are enabling organizations with significant business value in customer experience, productivity, process optimization, and innovations. However, adoption of these FMs involves addressing some key challenges, including quality output, data privacy, security, integration with organization data, cost, and skills to deliver. In this post, we explore different approaches [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/best-practices-to-build-generative-ai-applications-on-aws/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/03/14/best-practices-generative-ai-on-aws.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

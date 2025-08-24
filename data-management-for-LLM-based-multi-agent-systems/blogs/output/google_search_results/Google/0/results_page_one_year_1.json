@@ -1,0 +1,101 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developers.googleblog.com/en/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "2",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developers.googleblog.com/en/ after:2023-08-10 before:2024-08-10",
+        "count": 2,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.225155,
+    "formattedSearchTime": "0.23",
+    "totalResults": "2",
+    "formattedTotalResults": "2"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Enabling more private generative AI - Google Developers Blog",
+      "htmlTitle": "Enabling more private generative AI - Google Developers Blog",
+      "link": "https://developers.googleblog.com/en/enabling-more-private-gen-ai/",
+      "displayLink": "developers.googleblog.com",
+      "snippet": "Jul 11, 2024 ... As you can see, the level of abstraction matches what you can find in popular SDKs such as LangChain. Model inference calls to Gemma 2B and 7B are\u00a0...",
+      "htmlSnippet": "Jul 11, 2024 <b>...</b> As you can see, the level of abstraction matches what you can find in popular SDKs such as <b>LangChain</b>. Model inference calls to Gemma 2B and 7B are&nbsp;...",
+      "formattedUrl": "https://developers.googleblog.com/en/enabling-more-private-gen-ai/",
+      "htmlFormattedUrl": "https://developers.googleblog.com/en/enabling-more-private-gen-ai/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2Mecd0DOtBSs2zeKS-LhmTweJ23baKU_F0SeRZx-TVwyj242n1V8s7KYf&s",
+            "width": "318",
+            "height": "159"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/social-G4D-Project-GameFace-makes.2e16d0ba.fill-1200x600.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Google for Developers Blog - News about Web, Mobile, AI and Cloud",
+            "viewport": "width=device-width, initial-scale=1",
+            "og:title": "Enabling more private generative AI- Google Developers Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/social-G4D-Project-GameFace-makes.2e16d0ba.fill-1200x600.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Global developers use Google tools to build solutions in recruiting ...",
+      "htmlTitle": "Global developers use Google tools to build solutions in recruiting ...",
+      "link": "https://developers.googleblog.com/en/global-developers-use-google-tools-to-build-solutions-in-recruiting-mentorship-and-more/",
+      "displayLink": "developers.googleblog.com",
+      "snippet": "Dec 19, 2023 ... My idea is to use Bard along with LangChain to perform optimizations in the finance industry. What advice would you give someone starting in their developer\u00a0...",
+      "htmlSnippet": "Dec 19, 2023 <b>...</b> My idea is to use Bard along with <b>LangChain</b> to perform optimizations in the finance industry. What advice would you give someone starting in their developer&nbsp;...",
+      "formattedUrl": "https://developers.googleblog.com/.../global-developers-use-google-tools-t...",
+      "htmlFormattedUrl": "https://developers.googleblog.com/.../global-developers-use-google-tools-t...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4pcd7OJEc1K4VGx9KY1DAxayxaieRR-4nYuRkl6PtBhygJnopnK-8KIM&s",
+            "width": "318",
+            "height": "159"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/26.2e16d0ba.fill-1200x600.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Google for Developers Blog - News about Web, Mobile, AI and Cloud",
+            "viewport": "width=device-width, initial-scale=1",
+            "og:title": "Global developers use Google tools to build solutions in recruiting, mentorship and more- Google Developers Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/26.2e16d0ba.fill-1200x600.png"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,738 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "159",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "159",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.192701,
+    "formattedSearchTime": "0.19",
+    "totalResults": "159",
+    "formattedTotalResults": "159"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Build production-ready generative AI applications for enterprise ...",
+      "htmlTitle": "Build production-ready generative AI applications for enterprise ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-production-ready-generative-ai-applications-for-enterprise-search-using-haystack-pipelines-and-amazon-sagemaker-jumpstart-with-llms/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Aug 14, 2023 ... In this post, we showcase how to build an end-to-end generative AI application for enterprise search with Retrieval Augmented Generation (RAG) by using\u00a0...",
+      "htmlSnippet": "Aug 14, 2023 <b>...</b> In this post, we showcase how to build an end-to-end generative AI application for enterprise search with Retrieval Augmented Generation (RAG) by using&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../build-production-ready-generative-ai-applicatio...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../build-production-ready-generative-ai-applicatio...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUwXv3kqk3i6-8AWd6873rIoJitIpJMji6q8CCqwYFv__yI8mSDbYofK8&s",
+            "width": "319",
+            "height": "158"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-08-14T08:42:40-08:00",
+            "noopener": "Amazon SageMaker JumpStart",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/08/14/production-ready-genai-haystack.jpg",
+            "articleBody": "This blog post is co-written with Tuana \u00c7elik from deepset. Enterprise search is a critical component of organizational efficiency through document digitization and knowledge management. Enterpris...",
+            "name": "Build production-ready generative AI applications for enterprise search using Haystack pipelines and Amazon SageMaker JumpStart with LLMs",
+            "inLanguage": "en-US",
+            "headline": "Build production-ready generative AI applications for enterprise search using Haystack pipelines and Amazon SageMaker JumpStart with LLMs",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/build-production-ready-generative-ai-applications-for-enterprise-search-using-haystack-pipelines-and-amazon-sagemaker-jumpstart-with-llms/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/08/14/production-ready-genai-haystack.jpg",
+            "og:image:width": "912",
+            "article:published_time": "2023-08-14T08:42:40-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In this post, we showcase how to build an end-to-end generative AI application for enterprise search with Retrieval Augmented Generation (RAG) by using Haystack pipelines and the Falcon-40b-instruct model from Amazon SageMaker JumpStart and Amazon OpenSearch Service.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/08/14/production-ready-genai-haystack.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-08-14T08:42:40-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/08/14/production-ready-genai-haystack.jpg",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "Build production-ready generative AI applications for enterprise search using Haystack pipelines and Amazon SageMaker JumpStart with LLMs | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Build production-ready generative AI applications for enterprise search using Haystack pipelines and Amazon SageMaker JumpStart with LLMs | Amazon Web Services",
+            "og:image:height": "453",
+            "og:updated_time": "2023-08-14T08:42:40-08:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In this post, we showcase how to build an end-to-end generative AI application for enterprise search with Retrieval Augmented Generation (RAG) by using Haystack pipelines and the Falcon-40b-instruct model from Amazon SageMaker JumpStart and Amazon OpenSearch Service.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/build-production-ready-generative-ai-applications-for-enterprise-search-using-haystack-pipelines-and-amazon-sagemaker-jumpstart-with-llms/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/08/14/production-ready-genai-haystack.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Use Amazon SageMaker Studio to build a RAG question answering ...",
+      "htmlTitle": "Use Amazon SageMaker Studio to build a RAG question answering ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/use-amazon-sagemaker-studio-to-build-a-rag-question-answering-solution-with-llama-2-langchain-and-pinecone-for-fast-experimentation/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 20, 2023 ... Load the Llama-2 7b chat model from Hugging Face Hub in the notebook. Create a PromptTemplate with LangChain and use it to create prompts for your use case. For\u00a0...",
+      "htmlSnippet": "Nov 20, 2023 <b>...</b> Load the Llama-2 7b chat model from Hugging Face Hub in the notebook. Create a PromptTemplate with <b>LangChain</b> and use it to create prompts for your use case. For&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../use-amazon-sagemaker-studio-to-build-a-rag-qu...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../use-amazon-sagemaker-studio-to-build-a-rag-qu...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv8jhQjS2iu9SUjRo5JfXpq24lJn38VNU6iFqyLEAwFGOctP__t666CHA&s",
+            "width": "332",
+            "height": "152"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-20T12:58:17-08:00",
+            "noopener": "generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/08/ml15618-001.jpg",
+            "articleBody": "Retrieval Augmented Generation (RAG) allows you to provide a large language model (LLM) with access to data from external knowledge sources such as repositories, databases, and APIs without...",
+            "name": "Use Amazon SageMaker Studio to build a RAG question answering solution with Llama 2, LangChain, and Pinecone for fast experimentation",
+            "inLanguage": "en-US",
+            "headline": "Use Amazon SageMaker Studio to build a RAG question answering solution with Llama 2, LangChain, and Pinecone for fast experimentation",
+            "articleSection": "Amazon Machine Learning",
+            "url": "https://aws.amazon.com/blogs/machine-learning/use-amazon-sagemaker-studio-to-build-a-rag-question-answering-solution-with-llama-2-langchain-and-pinecone-for-fast-experimentation/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/08/ml15618-001.jpg",
+            "og:image:width": "782",
+            "article:published_time": "2023-11-20T12:58:17-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Retrieval Augmented Generation (RAG) allows you to provide a large language model (LLM) with access to data from external knowledge sources such as repositories, databases, and APIs without the need to fine-tune it. When using generative AI for question answering, RAG enables LLMs to answer questions with the most relevant, up-to-date information and optionally cite [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/08/ml15618-001.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-02-05T09:45:02-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/08/ml15618-001.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Machine Learning",
+            "twitter:title": "Use Amazon SageMaker Studio to build a RAG question answering solution with Llama 2, LangChain, and Pinecone for fast experimentation | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Use Amazon SageMaker Studio to build a RAG question answering solution with Llama 2, LangChain, and Pinecone for fast experimentation | Amazon Web Services",
+            "og:image:height": "358",
+            "og:updated_time": "2024-02-05T09:45:02-08:00",
+            "article:tag": "Amazon Machine Learning",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Retrieval Augmented Generation (RAG) allows you to provide a large language model (LLM) with access to data from external knowledge sources such as repositories, databases, and APIs without the need to fine-tune it. When using generative AI for question answering, RAG enables LLMs to answer questions with the most relevant, up-to-date information and optionally cite [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/use-amazon-sagemaker-studio-to-build-a-rag-question-answering-solution-with-llama-2-langchain-and-pinecone-for-fast-experimentation/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/08/ml15618-001.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Use LangChain and vector search on Amazon DocumentDB to build ...",
+      "htmlTitle": "Use <b>LangChain</b> and vector search on Amazon DocumentDB to build ...",
+      "link": "https://aws.amazon.com/blogs/database/use-langchain-and-vector-search-on-amazon-documentdb-to-build-a-generative-ai-chatbot/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "May 20, 2024 ... In this post, we show you how to get started with an example of creating a chatbot that can query your large language model (LLM) by using LangChain.",
+      "htmlSnippet": "May 20, 2024 <b>...</b> In this post, we show you how to get started with an example of creating a chatbot that can query your large language model (LLM) by using <b>LangChain</b>.",
+      "formattedUrl": "https://aws.amazon.com/.../use-langchain-and-vector-search-on-amazon-do...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../use-<b>langchain</b>-and-vector-search-on-amazon-do...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgxU-bfWOs59dkqweqjnwV7R1qomjn0hn-4zWN_Sl77pcEPqrze9MkdIg&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-05-20T10:09:38-07:00",
+            "noopener": "Amazon DocumentDB (with MongoDB compatibility)",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/05/20/DBBLOG-3649-featured-images-1120x630.jpg",
+            "articleBody": "Amazon DocumentDB (with MongoDB compatibility) offers benefits to customers building modern applications across multiple domains, including healthcare, gaming, and finance. As a fully managed...",
+            "name": "Use LangChain and vector search on Amazon DocumentDB to build a generative AI chatbot",
+            "inLanguage": "en-US",
+            "headline": "Use LangChain and vector search on Amazon DocumentDB to build a generative AI chatbot",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/database/use-langchain-and-vector-search-on-amazon-documentdb-to-build-a-generative-ai-chatbot/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/05/20/DBBLOG-3649-featured-images-1120x630.jpg",
+            "og:image:width": "1120",
+            "article:published_time": "2024-05-20T10:09:38-07:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Amazon DocumentDB (with MongoDB compatibility) offers benefits to customers building modern applications across multiple domains, including healthcare, gaming, and finance. As a fully managed document database, it can improve user experiences through flexibility, scalability, high performance, and advanced functionality. Enterprises that use the JSON data model supported by Amazon DocumentDB can achieve faster application development [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/05/20/DBBLOG-3649-featured-images-1120x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-05-20T10:09:38-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/05/20/DBBLOG-3649-featured-images-1120x630.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Use LangChain and vector search on Amazon DocumentDB to build a generative AI chatbot | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Use LangChain and vector search on Amazon DocumentDB to build a generative AI chatbot | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-05-20T10:09:38-07:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Amazon DocumentDB (with MongoDB compatibility) offers benefits to customers building modern applications across multiple domains, including healthcare, gaming, and finance. As a fully managed document database, it can improve user experiences through flexibility, scalability, high performance, and advanced functionality. Enterprises that use the JSON data model supported by Amazon DocumentDB can achieve faster application development [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/database/use-langchain-and-vector-search-on-amazon-documentdb-to-build-a-generative-ai-chatbot/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/05/20/DBBLOG-3649-featured-images-1120x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Intelligent document processing with Amazon Textract, Amazon ...",
+      "htmlTitle": "Intelligent document processing with Amazon Textract, Amazon ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/intelligent-document-processing-with-amazon-textract-amazon-bedrock-and-langchain/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Oct 24, 2023 ... Amazon Textract LangChain document loader. Text extraction from documents is a crucial aspect when it comes to processing documents with LLMs. You can use\u00a0...",
+      "htmlSnippet": "Oct 24, 2023 <b>...</b> Amazon Textract <b>LangChain</b> document loader. Text extraction from documents is a crucial aspect when it comes to processing documents with LLMs. You can use&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../intelligent-document-processing-with-amazon-te...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../intelligent-document-processing-with-amazon-te...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw_Wbn1XoE0Wya5xqEoLncieI_UEbow4aZFpilRFQ9-hDK04_VU6z_BrcG&s",
+            "width": "324",
+            "height": "155"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-10-24T12:52:03-08:00",
+            "noopener": "generative artificial intelligence (AI)",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/13/map-reduce-workflow-1260x604.png",
+            "keywords": "Amazon Machine Learning, Amazon Textract, Generative AI",
+            "articleBody": "In today\u2019s information age, the vast volumes of data housed in countless documents present both a challenge and an opportunity for businesses. Traditional document processing methods often...",
+            "name": "Intelligent document processing with Amazon Textract, Amazon Bedrock, and LangChain",
+            "inLanguage": "en-US",
+            "tag": "Amazon Machine Learning",
+            "headline": "Intelligent document processing with Amazon Textract, Amazon Bedrock, and LangChain",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/intelligent-document-processing-with-amazon-textract-amazon-bedrock-and-langchain/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/13/map-reduce-workflow-1260x604.png",
+            "og:image:width": "1260",
+            "article:published_time": "2023-10-24T12:52:03-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In today\u2019s information age, the vast volumes of data housed in countless documents present both a challenge and an opportunity for businesses. Traditional document processing methods often fall short in efficiency and accuracy, leaving room for innovation, cost-efficiency, and optimizations. Document processing has witnessed significant advancements with the advent of Intelligent Document Processing (IDP). With [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/13/map-reduce-workflow-1260x604.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-02-05T09:50:50-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/13/map-reduce-workflow-1260x604.png",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Intelligent document processing with Amazon Textract, Amazon Bedrock, and LangChain | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Intelligent document processing with Amazon Textract, Amazon Bedrock, and LangChain | Amazon Web Services",
+            "og:image:height": "604",
+            "og:updated_time": "2024-02-05T09:50:50-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In today\u2019s information age, the vast volumes of data housed in countless documents present both a challenge and an opportunity for businesses. Traditional document processing methods often fall short in efficiency and accuracy, leaving room for innovation, cost-efficiency, and optimizations. Document processing has witnessed significant advancements with the advent of Intelligent Document Processing (IDP). With [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/intelligent-document-processing-with-amazon-textract-amazon-bedrock-and-langchain/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/13/map-reduce-workflow-1260x604.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Building a serverless document chat with AWS Lambda and ...",
+      "htmlTitle": "Building a serverless document chat with AWS Lambda and ...",
+      "link": "https://aws.amazon.com/blogs/compute/building-a-serverless-document-chat-with-aws-lambda-and-amazon-bedrock/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Oct 4, 2023 ... The solution uses serverless services such as AWS Lambda to run LangChain and Amazon DynamoDB for conversational memory. Amazon Bedrock is used to provide\u00a0...",
+      "htmlSnippet": "Oct 4, 2023 <b>...</b> The solution uses serverless services such as AWS Lambda to run <b>LangChain</b> and Amazon DynamoDB for conversational memory. Amazon Bedrock is used to provide&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../building-a-serverless-document-chat-with-aws-la...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../building-a-serverless-document-chat-with-aws-la...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsb4hwVkLY4O4-e_zLeHTO0QA63icAMkbGJTjD477Ni6mSU--52k1JesHT&s",
+            "width": "314",
+            "height": "161"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-10-04T07:34:22-07:00",
+            "noopener": "Large language models (LLMs)",
+            "image": "https://d2908q01vomqb2.cloudfront.net/1b6453892473a467d07372d45eb05abc2031647a/2023/10/04/serverless-document-chat-01-1229x630.png",
+            "keywords": "contributed, serverless",
+            "articleBody": "This post is written by Pascal Vogel, Solutions Architect, and Martin Sakowski, Senior Solutions Architect. Large language models (LLMs) are proving to be highly effective at solving general-purpos...",
+            "name": "Building a serverless document chat with AWS Lambda and Amazon Bedrock",
+            "inLanguage": "en-US",
+            "tag": "contributed",
+            "headline": "Building a serverless document chat with AWS Lambda and Amazon Bedrock",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/compute/building-a-serverless-document-chat-with-aws-lambda-and-amazon-bedrock/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/1b6453892473a467d07372d45eb05abc2031647a/2023/10/04/serverless-document-chat-01-1229x630.png",
+            "image": "https://d2908q01vomqb2.cloudfront.net/1b6453892473a467d07372d45eb05abc2031647a/2023/10/04/serverless-document-chat-01-1229x630.png",
+            "og:type": "article",
+            "og:image:width": "1229",
+            "article:section": "Amazon Bedrock",
+            "article:published_time": "2023-10-04T07:34:22-07:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Building a serverless document chat with AWS Lambda and Amazon Bedrock | Amazon Web Services",
+            "og:site_name": "Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Building a serverless document chat with AWS Lambda and Amazon Bedrock | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2023-10-04T08:34:45-07:00",
+            "og:description": "This post is written by Pascal Vogel, Solutions Architect, and Martin Sakowski, Senior Solutions Architect. Large language models (LLMs) are proving to be highly effective at solving general-purpose tasks such as text generation, analysis and summarization, translation, and much more. Because they are trained on large datasets, they can use a broad generalist knowledge base. [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/1b6453892473a467d07372d45eb05abc2031647a/2023/10/04/serverless-document-chat-01-1229x630.png",
+            "article:tag": "Amazon Bedrock",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-10-04T08:34:45-07:00",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "This post is written by Pascal Vogel, Solutions Architect, and Martin Sakowski, Senior Solutions Architect. Large language models (LLMs) are proving to be highly effective at solving general-purpose tasks such as text generation, analysis and summarization, translation, and much more. Because they are trained on large datasets, they can use a broad generalist knowledge base. [\u2026]",
+            "og:locale": "en_US",
+            "og:url": "https://aws.amazon.com/blogs/compute/building-a-serverless-document-chat-with-aws-lambda-and-amazon-bedrock/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/1b6453892473a467d07372d45eb05abc2031647a/2023/10/04/serverless-document-chat-01-1229x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Build generative AI agents with Amazon Bedrock, Amazon ...",
+      "htmlTitle": "Build generative AI agents with Amazon Bedrock, Amazon ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-generative-ai-agents-with-amazon-bedrock-amazon-dynamodb-amazon-kendra-amazon-lex-and-langchain/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Dec 22, 2023 ... Lambda instruments the financial services agent logic as a LangChain conversational agent that can access customer-specific data stored on DynamoDB, curate\u00a0...",
+      "htmlSnippet": "Dec 22, 2023 <b>...</b> Lambda instruments the financial services agent logic as a <b>LangChain</b> conversational agent that can access customer-specific data stored on DynamoDB, curate&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../build-generative-ai-agents-with-amazon-bedroc...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../build-generative-ai-agents-with-amazon-bedroc...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtW2j7-qyukH1wXiuDYnG5RFOrtW8CGXwo2lwrl5k5dY-SDSGgqg_xQCQ&s",
+            "width": "344",
+            "height": "146"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-12-22T08:38:29-08:00",
+            "noopener": "Generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/19/ML-15256-agent-1260x536.png",
+            "articleBody": "Generative AI agents are capable of producing human-like responses and engaging in natural language conversations by orchestrating a chain of calls to foundation models (FMs) and other augmenting...",
+            "name": "Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain",
+            "inLanguage": "en-US",
+            "headline": "Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/build-generative-ai-agents-with-amazon-bedrock-amazon-dynamodb-amazon-kendra-amazon-lex-and-langchain/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/19/ML-15256-agent-1260x536.png",
+            "og:image:width": "1260",
+            "article:published_time": "2023-12-22T08:38:29-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Generative AI agents are capable of producing human-like responses and engaging in natural language conversations by orchestrating a chain of calls to foundation models (FMs) and other augmenting tools based on user input. Instead of only fulfilling predefined intents through a static decision tree, agents are autonomous within the context of their suite of available [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/19/ML-15256-agent-1260x536.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-08-29T09:48:06-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/19/ML-15256-agent-1260x536.png",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain | Amazon Web Services",
+            "og:image:height": "536",
+            "og:updated_time": "2024-08-29T09:48:06-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Generative AI agents are capable of producing human-like responses and engaging in natural language conversations by orchestrating a chain of calls to foundation models (FMs) and other augmenting tools based on user input. Instead of only fulfilling predefined intents through a static decision tree, agents are autonomous within the context of their suite of available [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/build-generative-ai-agents-with-amazon-bedrock-amazon-dynamodb-amazon-kendra-amazon-lex-and-langchain/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/19/ML-15256-agent-1260x536.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Simplify access to internal information using Retrieval Augmented ...",
+      "htmlTitle": "Simplify access to internal information using Retrieval Augmented ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/simplify-access-to-internal-information-using-retrieval-augmented-generation-and-langchain-agents/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Sep 14, 2023 ... Simplify access to internal information using Retrieval Augmented Generation and LangChain Agents. by Abhishek Maligehalli Shivalingaiah, Medha Aiyah, Ayman\u00a0...",
+      "htmlSnippet": "Sep 14, 2023 <b>...</b> Simplify access to internal information using Retrieval Augmented Generation and <b>LangChain</b> Agents. by Abhishek Maligehalli Shivalingaiah, Medha Aiyah, Ayman&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../simplify-access-to-internal-information-using-ret...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../simplify-access-to-internal-information-using-ret...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT24JGL2O7cw5MFdkDf_T8EHTcgY48XsJzWdjetCwh_fSWn8S7i89sTesM&s",
+            "width": "291",
+            "height": "173"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-09-14T08:47:56-08:00",
+            "noopener": "Unstructured data accounts for 80% of all the data",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/14/DBSBLOG-14696_Image_10-1057x630.jpg",
+            "articleBody": "This post takes you through the most common challenges that customers face when searching internal documents, and gives you concrete guidance on how AWS services can be used to create a generative...",
+            "name": "Simplify access to internal information using Retrieval Augmented Generation and LangChain Agents",
+            "inLanguage": "en-US",
+            "headline": "Simplify access to internal information using Retrieval Augmented Generation and LangChain Agents",
+            "articleSection": "Amazon Cognito",
+            "url": "https://aws.amazon.com/blogs/machine-learning/simplify-access-to-internal-information-using-retrieval-augmented-generation-and-langchain-agents/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/14/DBSBLOG-14696_Image_10-1057x630.jpg",
+            "og:image:width": "1057",
+            "article:published_time": "2023-09-14T08:47:56-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "This post takes you through the most common challenges that customers face when searching internal documents, and gives you concrete guidance on how AWS services can be used to create a generative AI conversational bot that makes internal information more useful. Unstructured data accounts for 80% of all the data found within organizations, consisting of [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/14/DBSBLOG-14696_Image_10-1057x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-09-14T09:13:14-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/14/DBSBLOG-14696_Image_10-1057x630.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Cognito",
+            "twitter:title": "Simplify access to internal information using Retrieval Augmented Generation and LangChain Agents | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Simplify access to internal information using Retrieval Augmented Generation and LangChain Agents | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2023-09-14T09:13:14-08:00",
+            "article:tag": "Amazon Cognito",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "This post takes you through the most common challenges that customers face when searching internal documents, and gives you concrete guidance on how AWS services can be used to create a generative AI conversational bot that makes internal information more useful. Unstructured data accounts for 80% of all the data found within organizations, consisting of [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/simplify-access-to-internal-information-using-retrieval-augmented-generation-and-langchain-agents/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/14/DBSBLOG-14696_Image_10-1057x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Retrieval-Augmented Generation with LangChain, Amazon ...",
+      "htmlTitle": "Retrieval-Augmented Generation with <b>LangChain</b>, Amazon ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/retrieval-augmented-generation-with-langchain-amazon-sagemaker-jumpstart-and-mongodb-atlas-semantic-search/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 17, 2023 ... Retrieval-Augmented Generation with LangChain, Amazon SageMaker JumpStart, and MongoDB Atlas Semantic Search. by Igor Alekseev and Babu Srinivasan on 17 NOV\u00a0...",
+      "htmlSnippet": "Nov 17, 2023 <b>...</b> Retrieval-Augmented Generation with <b>LangChain</b>, Amazon SageMaker JumpStart, and MongoDB Atlas Semantic Search. by Igor Alekseev and Babu Srinivasan on 17 NOV&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../retrieval-augmented-generation-with-langchain-...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../retrieval-augmented-generation-with-<b>langchain</b>-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqyqUOzndXnzRVjAa3sFBdIP-CKYzfx4MT2kIzrqu6xYf7zhFLCsrJJmg&s",
+            "width": "306",
+            "height": "165"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-17T08:25:16-08:00",
+            "noopener": "Generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15033_image002.jpg",
+            "articleBody": "Generative AI models have the potential to revolutionize enterprise operations, but businesses must carefully consider how to harness their power while overcoming challenges such as safeguarding...",
+            "name": "Retrieval-Augmented Generation with LangChain, Amazon SageMaker JumpStart, and MongoDB Atlas Semantic Search",
+            "inLanguage": "en-US",
+            "headline": "Retrieval-Augmented Generation with LangChain, Amazon SageMaker JumpStart, and MongoDB Atlas Semantic Search",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/retrieval-augmented-generation-with-langchain-amazon-sagemaker-jumpstart-and-mongodb-atlas-semantic-search/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15033_image002.jpg",
+            "og:image:width": "469",
+            "article:published_time": "2023-11-17T08:25:16-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Generative AI models have the potential to revolutionize enterprise operations, but businesses must carefully consider how to harness their power while overcoming challenges such as safeguarding data and ensuring the quality of AI-generated content. The Retrieval-Augmented Generation (RAG) framework augments prompts with external data from multiple sources, such as document repositories, databases, or APIs, to [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15033_image002.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-12-14T13:45:16-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15033_image002.jpg",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "Retrieval-Augmented Generation with LangChain, Amazon SageMaker JumpStart, and MongoDB Atlas Semantic Search | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Retrieval-Augmented Generation with LangChain, Amazon SageMaker JumpStart, and MongoDB Atlas Semantic Search | Amazon Web Services",
+            "og:image:height": "253",
+            "og:updated_time": "2023-12-14T13:45:16-08:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Generative AI models have the potential to revolutionize enterprise operations, but businesses must carefully consider how to harness their power while overcoming challenges such as safeguarding data and ensuring the quality of AI-generated content. The Retrieval-Augmented Generation (RAG) framework augments prompts with external data from multiple sources, such as document repositories, databases, or APIs, to [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/retrieval-augmented-generation-with-langchain-amazon-sagemaker-jumpstart-and-mongodb-atlas-semantic-search/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15033_image002.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Build trust and safety for generative AI applications with Amazon ...",
+      "htmlTitle": "Build trust and safety for generative AI applications with Amazon ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-trust-and-safety-for-generative-ai-applications-with-amazon-comprehend-and-langchain/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 10, 2023 ... We also delve deeper into how these new moderation capabilities are utilized with the popular generative AI development framework LangChain to introduce a\u00a0...",
+      "htmlSnippet": "Nov 10, 2023 <b>...</b> We also delve deeper into how these new moderation capabilities are utilized with the popular generative AI development framework <b>LangChain</b> to introduce a&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../build-trust-and-safety-for-generative-ai-applicati...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../build-trust-and-safety-for-generative-ai-applicati...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxmR6ZSND9Li0tyTgcN-mNrg9jJzFPtInzqZMk5VVjk2vAaQ3CLTu-cAc&s",
+            "width": "304",
+            "height": "166"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-10T12:39:56-08:00",
+            "noopener": "generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/07/ml-15084-image010-new-1153x630.png",
+            "articleBody": "We are witnessing a rapid increase in the adoption of large language models (LLM) that power generative AI applications across industries. LLMs are capable of a variety of tasks, such as generating...",
+            "name": "Build trust and safety for generative AI applications with Amazon Comprehend and LangChain",
+            "inLanguage": "en-US",
+            "noreferrer": "intelligent search",
+            "headline": "Build trust and safety for generative AI applications with Amazon Comprehend and LangChain",
+            "articleSection": "Amazon Comprehend",
+            "url": "https://aws.amazon.com/blogs/machine-learning/build-trust-and-safety-for-generative-ai-applications-with-amazon-comprehend-and-langchain/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/07/ml-15084-image010-new-1153x630.png",
+            "og:image:width": "1153",
+            "article:published_time": "2023-11-10T12:39:56-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "We are witnessing a rapid increase in the adoption of large language models (LLM) that power generative AI applications across industries. LLMs are capable of a variety of tasks, such as generating creative content, answering inquiries via chatbots, generating code, and more. Organizations looking to use LLMs to power their applications are increasingly wary about data privacy to ensure trust and safety is maintained within their generative AI applications. This includes handling customers\u2019 personally identifiable information (PII) data properly. It also includes preventing abusive and unsafe content from being propagated to LLMs and checking that data generated by LLMs follows the same principles. In this post, we discuss new features powered by Amazon Comprehend that enable seamless integration to ensure data privacy, content safety, and prompt safety in new and existing generative AI applications.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/07/ml-15084-image010-new-1153x630.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-02-05T09:48:15-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/07/ml-15084-image010-new-1153x630.png",
+            "og:type": "article",
+            "article:section": "Amazon Comprehend",
+            "twitter:title": "Build trust and safety for generative AI applications with Amazon Comprehend and LangChain | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Build trust and safety for generative AI applications with Amazon Comprehend and LangChain | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-02-05T09:48:15-08:00",
+            "article:tag": "Amazon Comprehend",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "We are witnessing a rapid increase in the adoption of large language models (LLM) that power generative AI applications across industries. LLMs are capable of a variety of tasks, such as generating creative content, answering inquiries via chatbots, generating code, and more. Organizations looking to use LLMs to power their applications are increasingly wary about data privacy to ensure trust and safety is maintained within their generative AI applications. This includes handling customers\u2019 personally identifiable information (PII) data properly. It also includes preventing abusive and unsafe content from being propagated to LLMs and checking that data generated by LLMs follows the same principles. In this post, we discuss new features powered by Amazon Comprehend that enable seamless integration to ensure data privacy, content safety, and prompt safety in new and existing generative AI applications.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/build-trust-and-safety-for-generative-ai-applications-with-amazon-comprehend-and-langchain/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/07/ml-15084-image010-new-1153x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Create an HCLS document summarization application with Falcon ...",
+      "htmlTitle": "Create an HCLS document summarization application with Falcon ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/create-an-hcls-document-summarization-application-with-falcon-using-amazon-sagemaker-jumpstart/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Oct 4, 2023 ... LangChain's support for AWS services includes support for SageMaker endpoints. LangChain provides an accessible interface to LLMs. Its features include tools\u00a0...",
+      "htmlSnippet": "Oct 4, 2023 <b>...</b> <b>LangChain&#39;s</b> support for AWS services includes support for SageMaker endpoints. <b>LangChain</b> provides an accessible interface to LLMs. Its features include tools&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../create-an-hcls-document-summarization-applicat...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../create-an-hcls-document-summarization-applicat...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_NI70gSAuiuTmc5Qd3bjxh_HfyGd64Ndff3jRFuU5_WY52U3OHYL7Oyz3&s",
+            "width": "318",
+            "height": "159"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-10-04T10:50:15-08:00",
+            "noopener": "generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/04/hcls-document-repository-falcon.jpg",
+            "articleBody": "Healthcare and life sciences (HCLS) customers are adopting generative AI as a tool to get more from their data. Use cases include document summarization to help readers focus on key points...",
+            "name": "Create an HCLS document summarization application with Falcon using Amazon SageMaker JumpStart",
+            "inLanguage": "en-US",
+            "headline": "Create an HCLS document summarization application with Falcon using Amazon SageMaker JumpStart",
+            "articleSection": "Amazon SageMaker JumpStart",
+            "url": "https://aws.amazon.com/blogs/machine-learning/create-an-hcls-document-summarization-application-with-falcon-using-amazon-sagemaker-jumpstart/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/04/hcls-document-repository-falcon.jpg",
+            "og:image:width": "895",
+            "article:published_time": "2023-10-04T10:50:15-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Healthcare and life sciences (HCLS) customers are adopting generative AI as a tool to get more from their data. Use cases include document summarization to help readers focus on key points of a document and transforming unstructured text into standardized formats to highlight important attributes. With unique data formats and strict regulatory requirements, customers are [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/04/hcls-document-repository-falcon.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-02-05T09:52:04-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/04/hcls-document-repository-falcon.jpg",
+            "og:type": "article",
+            "article:section": "Amazon SageMaker JumpStart",
+            "twitter:title": "Create an HCLS document summarization application with Falcon using Amazon SageMaker JumpStart | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Create an HCLS document summarization application with Falcon using Amazon SageMaker JumpStart | Amazon Web Services",
+            "og:image:height": "447",
+            "og:updated_time": "2024-02-05T09:52:04-08:00",
+            "article:tag": "Amazon SageMaker JumpStart",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Healthcare and life sciences (HCLS) customers are adopting generative AI as a tool to get more from their data. Use cases include document summarization to help readers focus on key points of a document and transforming unstructured text into standardized formats to highlight important attributes. With unique data formats and strict regulatory requirements, customers are [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/create-an-hcls-document-summarization-application-with-falcon-using-amazon-sagemaker-jumpstart/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/04/hcls-document-repository-falcon.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

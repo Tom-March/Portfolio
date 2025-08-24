@@ -1,0 +1,1312 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.microsoft.com/en-us/research/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "18",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.microsoft.com/en-us/research/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.microsoft.com/en-us/research/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "18",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.microsoft.com/en-us/research/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.157325,
+    "formattedSearchTime": "0.16",
+    "totalResults": "18",
+    "formattedTotalResults": "18"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "AutoGen: Enabling next-generation large language model ...",
+      "htmlTitle": "<b>AutoGen</b>: Enabling next-generation large language model ...",
+      "link": "https://www.microsoft.com/en-us/research/blog/autogen-enabling-next-generation-large-language-model-applications/",
+      "displayLink": "www.microsoft.com",
+      "snippet": "Sep 25, 2023 ... AutoGen is a framework for simplifying the orchestration, optimization, and automation of LLM workflows. It offers customizable and conversable agents.",
+      "htmlSnippet": "Sep 25, 2023 <b>...</b> <b>AutoGen</b> is a framework for simplifying the orchestration, optimization, and automation of LLM workflows. It offers customizable and conversable agents.",
+      "formattedUrl": "https://www.microsoft.com/.../autogen-enabling-next-generation-large-lang...",
+      "htmlFormattedUrl": "https://www.microsoft.com/.../<b>autogen</b>-enabling-next-generation-large-lang...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkH3TgktEgNm4A2ChY3mmp-WySCwQu7yRjzzIj8mK74BpJqpSVUFxFazQ&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "imageobject": [
+          {
+            "width": "216",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2020/07/logo_ms.png",
+            "height": "46"
+          },
+          {
+            "width": "1024",
+            "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/09/AutoGen-BlogHeroFeature-1400x788-1-1024x576.jpg",
+            "height": "576"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          },
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/09/AutoGen-TWLIFB-1200x627-1.jpg",
+            "article:published_time": "2023-09-25T16:00:00+00:00",
+            "og:image:width": "1200",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft Research",
+            "awa\u2010asst": "969759",
+            "og:image:type": "image/jpeg",
+            "og:description": "Microsoft researchers are introducing AutoGen, a framework for simplifying the orchestration, optimization, and automation of workflows for large language model (LLM) applications\u2014potentially transforming and extending what LLMs can do. Learn more.",
+            "twitter:creator": "@MSFTResearch",
+            "twitter:dnt": "on",
+            "article:publisher": "https://www.facebook.com/microsoftresearch/",
+            "twitter:image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/09/AutoGen-TWLIFB-1200x627-1.jpg",
+            "awa-product": "MSR",
+            "twitter:site": "@MSFTResearch",
+            "article:modified_time": "2025-01-08T20:30:38+00:00",
+            "awa-pgtot": "-1",
+            "og:type": "article",
+            "twitter:title": "AutoGen: Enabling next-generation large language model applications",
+            "awa-market": "en-us",
+            "author": "Alyssa Hughes",
+            "awa-pgtop": "Artificial intelligence",
+            "og:title": "AutoGen: Enabling next-generation large language model applications",
+            "awa-pagetype": "Post",
+            "og:image:height": "627",
+            "awa-stv": "9.3.0",
+            "awa-env": "Production",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Microsoft researchers are introducing AutoGen, a framework for simplifying the orchestration, optimization, and automation of workflows for large language model (LLM) applications\u2014potentially transforming and extending what LLMs can do. Learn more.",
+            "og:locale": "en_US",
+            "og:url": "https://www.microsoft.com/en-us/research/blog/autogen-enabling-next-generation-large-language-model-applications/",
+            "research-area": "Artificial intelligence",
+            "awa-pgidx": "1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/09/AutoGen-TWLIFB-1200x627-1.jpg"
+          }
+        ],
+        "blogposting": [
+          {
+            "articlebody": "\u201cCapabilities like AutoGen are poised to fundamentally transform and extend what large language models are capable of. This is one of the most exciting developments I have seen in AI recently.\u201d...",
+            "headline": "AutoGen: Enabling next-generation large language model applications",
+            "datepublished": "2023-09-25T09:00:00-07:00",
+            "url": "Cost-Effective Hyperparameter Optimization for Large Language Model Generation Inference",
+            "mainentityofpage": "AutoGen: Enabling next-generation large language model applications Published September 25, 2023 Share this page Share on Facebook Share on X Share on LinkedIn Share on Reddit Subscribe to..."
+          }
+        ],
+        "article": [
+          {
+            "name": "AutoGen v0.4: Reimagining the foundation of agentic AI for scale, extensibility, and robustness",
+            "datepublished": "2025-01-14T06:33:09-08:00",
+            "url": "AutoGen v0.4: Reimagining the foundation of agentic AI for scale, extensibility, and robustness"
+          },
+          {
+            "name": "Orca-AgentInstruct: Agentic flows can be effective synthetic-data generators",
+            "datepublished": "2024-11-14T09:00:00-08:00",
+            "url": "Orca-AgentInstruct: Agentic flows can be effective synthetic-data generators"
+          },
+          {
+            "name": "Introducing AutoGen Studio: A low-code interface for building multi-agent workflows",
+            "datepublished": "2024-06-17T09:00:00-07:00",
+            "url": "Introducing AutoGen Studio: A low-code interface for building multi-agent workflows"
+          },
+          {
+            "name": "Research Focus: Week of June 10, 2024",
+            "datepublished": "2024-06-12T09:00:00-07:00",
+            "url": "Research Focus: Week of June 10, 2024"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Introducing AutoGen Studio: A low-code interface for building multi ...",
+      "htmlTitle": "Introducing <b>AutoGen</b> Studio: A low-code interface for building multi ...",
+      "link": "https://www.microsoft.com/en-us/research/blog/introducing-autogen-studio-a-low-code-interface-for-building-multi-agent-workflows/",
+      "displayLink": "www.microsoft.com",
+      "snippet": "Jun 17, 2024 ... For more information on our approach to responsible AI in AutoGen, please refer to transparency FAQS here: https://github.com/microsoft/autogen/blob/main/\u00a0...",
+      "htmlSnippet": "Jun 17, 2024 <b>...</b> For more information on our approach to responsible AI in <b>AutoGen</b>, please refer to transparency FAQS here: https://github.com/<b>microsoft/autogen</b>/blob/main/&nbsp;...",
+      "formattedUrl": "https://www.microsoft.com/.../introducing-autogen-studio-a-low-code-inter...",
+      "htmlFormattedUrl": "https://www.microsoft.com/.../introducing-<b>autogen</b>-studio-a-low-code-inter...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIxvBrux57aCwDk_63R4PkqSg0hY7aE53_KvJsiFlfwJ89gYAgHBuXMXxh&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "imageobject": [
+          {
+            "width": "216",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2020/07/logo_ms.png",
+            "height": "46"
+          },
+          {
+            "width": "1024",
+            "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/06/AutoGen-2024-BlogHeroFeature-1400x788-1-1024x576.jpg",
+            "height": "576"
+          }
+        ],
+        "person": [
+          {
+            "jobtitle": "Principal Research Software Engineer",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Senior Researcher",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "UX Designer",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Principal Design Director",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Senior Principal Researcher",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Principal Researcher",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Principal Researcher"
+          },
+          {
+            "jobtitle": "Partner Research Manager",
+            "url": "Learn more"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          },
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/06/New_AutoGen-2024-TWLIFB-1200x627-1.jpg",
+            "article:published_time": "2024-06-17T16:00:00+00:00",
+            "og:image:width": "1200",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft Research",
+            "awa\u2010asst": "1045743",
+            "og:image:type": "image/jpeg",
+            "og:description": "AutoGen Studio, built on Microsoft\u2019s flexible open-source AutoGen framework for orchestrating AI agents, provides a user-friendly interface that enables developers to rapidly build, test, customize, & share multi-agent AI solutions, with little or no coding.",
+            "twitter:creator": "@MSFTResearch",
+            "twitter:dnt": "on",
+            "article:publisher": "https://www.facebook.com/microsoftresearch/",
+            "twitter:image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/06/New_AutoGen-2024-TWLIFB-1200x627-1.jpg",
+            "awa-product": "MSR",
+            "twitter:site": "@MSFTResearch",
+            "article:modified_time": "2024-11-11T21:51:59+00:00",
+            "awa-pgtot": "-1",
+            "og:type": "article",
+            "twitter:title": "Introducing AutoGen Studio from Microsoft Research",
+            "awa-market": "en-us",
+            "author": "Brenda Potts",
+            "awa-pgtop": "Artificial intelligence",
+            "og:title": "Introducing AutoGen Studio from Microsoft Research",
+            "awa-pagetype": "Post",
+            "og:image:height": "627",
+            "awa-stv": "9.3.0",
+            "awa-env": "Production",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "AutoGen Studio, built on Microsoft\u2019s flexible open-source AutoGen framework for orchestrating AI agents, provides a user-friendly interface that enables developers to rapidly build, test, customize, & share multi-agent AI solutions, with little or no coding.",
+            "og:locale": "en_US",
+            "og:url": "https://www.microsoft.com/en-us/research/blog/introducing-autogen-studio-a-low-code-interface-for-building-multi-agent-workflows/",
+            "research-area": "Artificial intelligence",
+            "awa-pgidx": "1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/06/New_AutoGen-2024-TWLIFB-1200x627-1.jpg"
+          }
+        ],
+        "blogposting": [
+          {
+            "articlebody": "Multi-agent approaches to AI applications, where multiple foundation model-based agents collaborate to solve problems, are emerging as a powerful paradigm for accomplishing increasingly complex...",
+            "author": "Victor Dibia",
+            "headline": "Introducing AutoGen Studio: A low-code interface for building multi-agent workflows",
+            "datepublished": "2024-06-17T09:00:00-07:00",
+            "mainentityofpage": "Introducing AutoGen Studio: A low-code interface for building multi-agent workflows Published June 17, 2024 By Victor Dibia , Principal Research Software Engineer Gagan Bansal , Senior Researcher..."
+          }
+        ],
+        "article": [
+          {
+            "name": "Magma: A foundation model for multimodal AI agents across digital and physical worlds",
+            "datepublished": "2025-02-25T11:08:21-08:00",
+            "url": "Magma: A foundation model for multimodal AI agents across digital and physical worlds"
+          },
+          {
+            "name": "AutoGen v0.4: Reimagining the foundation of agentic AI for scale, extensibility, and robustness",
+            "datepublished": "2025-01-14T06:33:09-08:00",
+            "url": "AutoGen v0.4: Reimagining the foundation of agentic AI for scale, extensibility, and robustness"
+          },
+          {
+            "name": "Orca-AgentInstruct: Agentic flows can be effective synthetic-data generators",
+            "datepublished": "2024-11-14T09:00:00-08:00",
+            "url": "Orca-AgentInstruct: Agentic flows can be effective synthetic-data generators"
+          },
+          {
+            "name": "AutoGen: Enabling next-generation large language model applications",
+            "datepublished": "2023-09-25T09:00:00-07:00",
+            "url": "AutoGen: Enabling next-generation large language model applications"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "GraphRAG: Unlocking LLM discovery on narrative private data ...",
+      "htmlTitle": "GraphRAG: Unlocking LLM discovery on narrative private data ...",
+      "link": "https://www.microsoft.com/en-us/research/blog/graphrag-unlocking-llm-discovery-on-narrative-private-data/",
+      "displayLink": "www.microsoft.com",
+      "snippet": "Feb 13, 2024 ... We look forward to sharing more as our research continues. [1] (opens in new tab) As baseline RAG in this comparison we use LangChain's Q&A\u00a0...",
+      "htmlSnippet": "Feb 13, 2024 <b>...</b> We look forward to sharing more as our research continues. [1] (opens in new tab) As baseline RAG in this comparison we use <b>LangChain&#39;s</b> Q&amp;A&nbsp;...",
+      "formattedUrl": "https://www.microsoft.com/.../graphrag-unlocking-llm-discovery-on-narrati...",
+      "htmlFormattedUrl": "https://www.microsoft.com/.../graphrag-unlocking-llm-discovery-on-narrati...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcZwaLfAJZdQicLIr_XtkftIuCx1DiemTsVJLWk3Q0c-BbPqohTCgalks&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "imageobject": [
+          {
+            "width": "216",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2020/07/logo_ms.png",
+            "height": "46"
+          },
+          {
+            "width": "1024",
+            "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/02/GraphRag-BlogHeroFeature-1400x788-1-1024x576.png",
+            "height": "576"
+          }
+        ],
+        "person": [
+          {
+            "jobtitle": "Partner Data Architect",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Principal Program Manager",
+            "url": "Learn more"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          },
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/02/NEWGraphRag-TWLIFB-1200x627-1.jpg",
+            "article:published_time": "2024-02-13T20:00:00+00:00",
+            "og:image:width": "1200",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft Research",
+            "awa\u2010asst": "1005408",
+            "og:image:type": "image/jpeg",
+            "og:description": "Microsoft is transforming retrieval-augmented generation with GraphRAG, using LLM-generated knowledge graphs to significantly improve Q&A when analyzing complex information and consistently outperforming baseline RAG. Get the details.",
+            "twitter:creator": "@MSFTResearch",
+            "twitter:dnt": "on",
+            "article:publisher": "https://www.facebook.com/microsoftresearch/",
+            "twitter:image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/02/NEWGraphRag-TWLIFB-1200x627-1.jpg",
+            "awa-product": "MSR",
+            "twitter:site": "@MSFTResearch",
+            "article:modified_time": "2024-04-02T21:41:02+00:00",
+            "awa-pgtot": "-1",
+            "og:type": "article",
+            "twitter:title": "GraphRAG: A new approach for discovery using complex information",
+            "awa-market": "en-us",
+            "author": "Brenda Potts",
+            "awa-pgtop": "Artificial intelligence",
+            "og:title": "GraphRAG: A new approach for discovery using complex information",
+            "awa-pagetype": "Post",
+            "og:image:height": "627",
+            "awa-stv": "9.3.0",
+            "awa-env": "Production",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Microsoft is transforming retrieval-augmented generation with GraphRAG, using LLM-generated knowledge graphs to significantly improve Q&A when analyzing complex information and consistently outperforming baseline RAG. Get the details.",
+            "og:locale": "en_US",
+            "og:url": "https://www.microsoft.com/en-us/research/blog/graphrag-unlocking-llm-discovery-on-narrative-private-data/",
+            "research-area": "Artificial intelligence",
+            "awa-pgidx": "1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/02/NEWGraphRag-TWLIFB-1200x627-1.jpg"
+          }
+        ],
+        "blogposting": [
+          {
+            "articlebody": "Editor\u2019s note, Apr. 2, 2024 \u2013 Figure 1 was updated to clarify the origin of each source. Perhaps the greatest challenge \u2013 and opportunity \u2013 of LLMs is extending their powerful capabilities...",
+            "author": "Jonathan Larson",
+            "headline": "GraphRAG: Unlocking LLM discovery on narrative private data",
+            "datepublished": "2024-02-13T12:00:00-08:00",
+            "url": "Can Generalist Foundation Models Outcompete Special-Purpose Tuning? Case Study in Medicine",
+            "mainentityofpage": "GraphRAG: Unlocking LLM discovery on narrative private data Published February 13, 2024 By Jonathan Larson , Partner Data Architect Steven Truitt , Principal Program Manager Share this page..."
+          }
+        ],
+        "article": [
+          {
+            "name": "Moving to GraphRAG 1.0 \u2013 Streamlining ergonomics for developers and users",
+            "datepublished": "2024-12-16T09:00:00-08:00",
+            "url": "Moving to GraphRAG 1.0 \u2013 Streamlining ergonomics for developers and users"
+          },
+          {
+            "name": "LazyGraphRAG: Setting a new standard for quality and cost",
+            "datepublished": "2024-11-25T09:00:00-08:00",
+            "url": "LazyGraphRAG: Setting a new standard for quality and cost"
+          },
+          {
+            "name": "GraphRAG: Improving global search via dynamic community selection",
+            "datepublished": "2024-11-15T08:52:47-08:00",
+            "url": "GraphRAG: Improving global search via dynamic community selection"
+          },
+          {
+            "name": "GraphRAG: New tool for complex data discovery now on GitHub",
+            "datepublished": "2024-07-02T06:37:44-07:00",
+            "url": "GraphRAG: New tool for complex data discovery now on GitHub"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "TaskWeaver: A code-first agent framework for efficient data analytics ...",
+      "htmlTitle": "TaskWeaver: A code-first agent framework for efficient data analytics ...",
+      "link": "https://www.microsoft.com/en-us/research/blog/taskweaver-a-code-first-agent-framework-for-efficient-data-analytics-and-domain-adaptation/",
+      "displayLink": "www.microsoft.com",
+      "snippet": "Jan 11, 2024 ... Orca-AgentInstruct: Agentic flows can be effective synthetic-data generators. AutoGen: White icons representing (from left to right) agents (multi),.",
+      "htmlSnippet": "Jan 11, 2024 <b>...</b> Orca-AgentInstruct: Agentic flows can be effective synthetic-data generators. <b>AutoGen</b>: White icons representing (from left to right) agents (multi),.",
+      "formattedUrl": "https://www.microsoft.com/.../taskweaver-a-code-first-agent-framework-for...",
+      "htmlFormattedUrl": "https://www.microsoft.com/.../taskweaver-a-code-first-agent-framework-for...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbc2YtxueqmKQ4c3ZaswX5ljrB6NF-iZc2tJ_4_1YQBWIBfRZzV2FIRx46&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "imageobject": [
+          {
+            "width": "216",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2020/07/logo_ms.png",
+            "height": "46"
+          },
+          {
+            "width": "1024",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2024/01/TaskWeaver-BlogHeroFeature-1400x788-1-1024x576.png",
+            "height": "576"
+          }
+        ],
+        "person": [
+          {
+            "jobtitle": "Senior Researcher",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Principal Researcher",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Senior Researcher"
+          },
+          {
+            "jobtitle": "Research SDE",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Senior Researcher",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Principal Research Manager",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Principal Research Product Manager",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Partner Research Manager",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Partner Director & GM, AI and Applied Research",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Distinguished Scientist, Deputy Managing Director, Microsoft Research Asia",
+            "url": "Learn more"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          },
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://www.microsoft.com/en-us/research/uploads/prod/2024/01/TaskWeaver-TWLIFB-1200x627-1.png",
+            "article:published_time": "2024-01-11T17:00:00+00:00",
+            "og:image:width": "1200",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft Research",
+            "awa\u2010asst": "997686",
+            "og:image:type": "image/png",
+            "og:description": "AI-backed virtual assistants face challenges in handling complex data structures. TaskWeaver helps users build assistants that understand diverse domain questions, follow examples, and efficiently execute customizable algorithms on complex data structures.",
+            "twitter:creator": "@MSFTResearch",
+            "twitter:dnt": "on",
+            "article:publisher": "https://www.facebook.com/microsoftresearch/",
+            "twitter:image": "https://www.microsoft.com/en-us/research/uploads/prod/2024/01/TaskWeaver-TWLIFB-1200x627-1.png",
+            "awa-product": "MSR",
+            "twitter:site": "@MSFTResearch",
+            "article:modified_time": "2024-01-11T14:55:46+00:00",
+            "awa-pgtot": "-1",
+            "og:type": "article",
+            "twitter:title": "TaskWeaver: Code-first agent framework for efficient data analytics",
+            "awa-market": "en-us",
+            "author": "Brenda Potts",
+            "awa-pgtop": "Artificial intelligence; Data platforms and analytics; Human language technologies",
+            "og:title": "TaskWeaver: Code-first agent framework for efficient data analytics",
+            "awa-pagetype": "Post",
+            "og:image:height": "627",
+            "awa-stv": "9.2.0",
+            "awa-env": "Production",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "AI-backed virtual assistants face challenges in handling complex data structures. TaskWeaver helps users build assistants that understand diverse domain questions, follow examples, and efficiently execute customizable algorithms on complex data structures.",
+            "og:locale": "en_US",
+            "og:url": "https://www.microsoft.com/en-us/research/blog/taskweaver-a-code-first-agent-framework-for-efficient-data-analytics-and-domain-adaptation/",
+            "research-area": "Artificial intelligence; Data platforms and analytics; Human language technologies",
+            "awa-pgidx": "1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://www.microsoft.com/en-us/research/uploads/prod/2024/01/TaskWeaver-TWLIFB-1200x627-1.png"
+          }
+        ],
+        "blogposting": [
+          {
+            "articlebody": "The advent of large language models (LLMs) has revolutionized human-machine interactions, particularly in natural language understanding and generation applications. These AI- or LLM-backed...",
+            "author": "Shilin He",
+            "headline": "TaskWeaver: A code-first agent framework for efficient data analytics and domain adaptation",
+            "datepublished": "2024-01-11T09:00:00-08:00",
+            "url": "TaskWeaver: A Code-First Agent Framework",
+            "mainentityofpage": "TaskWeaver: A code-first agent framework for efficient data analytics and domain adaptation Published January 11, 2024 By Shilin He , Senior Researcher Liqun Li , Principal Researcher Xu Zhang..."
+          }
+        ],
+        "article": [
+          {
+            "name": "AIOpsLab: Building AI agents for autonomous clouds",
+            "datepublished": "2024-12-20T15:56:03-08:00",
+            "url": "AIOpsLab: Building AI agents for autonomous clouds"
+          },
+          {
+            "name": "Orca-AgentInstruct: Agentic flows can be effective synthetic-data generators",
+            "datepublished": "2024-11-14T09:00:00-08:00",
+            "url": "Orca-AgentInstruct: Agentic flows can be effective synthetic-data generators"
+          },
+          {
+            "name": "Introducing AutoGen Studio: A low-code interface for building multi-agent workflows",
+            "datepublished": "2024-06-17T09:00:00-07:00",
+            "url": "Introducing AutoGen Studio: A low-code interface for building multi-agent workflows"
+          },
+          {
+            "name": "AutoGen: Enabling next-generation large language model applications",
+            "datepublished": "2023-09-25T09:00:00-07:00",
+            "url": "AutoGen: Enabling next-generation large language model applications"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Research Focus: Week of June 10, 2024 - Microsoft Research",
+      "htmlTitle": "Research Focus: Week of June 10, 2024 - Microsoft Research",
+      "link": "https://www.microsoft.com/en-us/research/blog/research-focus-week-of-june-10-2024/",
+      "displayLink": "www.microsoft.com",
+      "snippet": "Jun 12, 2024 ... Taught by AutoGen creators Chi Wang, principal researcher at Microsoft Research AI Frontiers, and Qingyun Wu, assistant professor at Penn State, the course\u00a0...",
+      "htmlSnippet": "Jun 12, 2024 <b>...</b> Taught by <b>AutoGen</b> creators Chi Wang, principal researcher at Microsoft Research AI Frontiers, and Qingyun Wu, assistant professor at Penn State, the course&nbsp;...",
+      "formattedUrl": "https://www.microsoft.com/en-us/.../research-focus-week-of-june-10-2024/",
+      "htmlFormattedUrl": "https://www.microsoft.com/en-us/.../research-focus-week-of-june-10-2024/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUhJVmQr6Akkc-DGmNLE1wRPH56yRqB7yTWJ_MbhL6uqcQ28a2pWunKjKS&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "imageobject": [
+          {
+            "width": "216",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2020/07/logo_ms.png",
+            "height": "46"
+          },
+          {
+            "width": "1024",
+            "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/06/RF43-BlogHeroFeature-1400x788-1-1024x576.png",
+            "height": "576"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          },
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/06/FB-TWITTER-LI-1200x627-1.jpg",
+            "article:published_time": "2024-06-12T16:00:00+00:00",
+            "og:image:width": "1200",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft Research",
+            "awa\u2010asst": "1045134",
+            "og:image:type": "image/jpeg",
+            "og:description": "In this issue: RELEVANCE automatically evaluates creative LLM responses; Recyclable vitrimer-based printed circuit boards; Lean Attention: Hardware-aware scalable attention mechanism; WaveCoder: a fine-tuned code LLM; New AutoGen training course:",
+            "twitter:creator": "@MSFTResearch",
+            "twitter:dnt": "on",
+            "article:publisher": "https://www.facebook.com/microsoftresearch/",
+            "twitter:image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/06/FB-TWITTER-LI-1200x627-1.jpg",
+            "awa-product": "MSR",
+            "twitter:site": "@MSFTResearch",
+            "article:modified_time": "2024-09-11T14:11:06+00:00",
+            "awa-pgtot": "-1",
+            "og:type": "article",
+            "twitter:title": "LLM reply review, recyclable circuit boards, AutoGen training course",
+            "awa-market": "en-us",
+            "author": "Alyssa Hughes",
+            "awa-pgtop": "Artificial intelligence; Computer vision; Data platforms and analytics; Hardware and devices; Systems and networking; Technology for emerging markets",
+            "og:title": "LLM reply review, recyclable circuit boards, AutoGen training course",
+            "awa-pagetype": "Post",
+            "og:image:height": "627",
+            "awa-stv": "9.2.0",
+            "awa-env": "Production",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In this issue: RELEVANCE automatically evaluates creative LLM responses; Recyclable vitrimer-based printed circuit boards; Lean Attention: Hardware-aware scalable attention mechanism; WaveCoder: a fine-tuned code LLM; New AutoGen training course:",
+            "og:locale": "en_US",
+            "og:url": "https://www.microsoft.com/en-us/research/blog/research-focus-week-of-june-10-2024/",
+            "research-area": "Artificial intelligence; Computer vision; Data platforms and analytics; Hardware and devices; Systems and networking; Technology for emerging markets",
+            "awa-pgidx": "1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/06/FB-TWITTER-LI-1200x627-1.jpg"
+          }
+        ],
+        "blogposting": [
+          {
+            "articlebody": "Welcome to Research Focus, a series of blog posts that highlights notable publications, events, code/datasets, new hires and other milestones from across the research community at Microsoft....",
+            "headline": "Research Focus: Week of June 10, 2024",
+            "datepublished": "2024-06-12T09:00:00-07:00",
+            "url": "Recyclable vitrimer-based printed circuit boards for sustainable electronics",
+            "mainentityofpage": "Research Focus: Week of June 10, 2024 Published June 12, 2024 Share this page Share on Facebook Share on X Share on LinkedIn Share on Reddit Subscribe to our RSS feed Welcome to Research Focus,..."
+          }
+        ],
+        "article": [
+          {
+            "name": "Research Focus: Week of November 11, 2024",
+            "datepublished": "2024-11-13T09:00:00-08:00",
+            "url": "Research Focus: Week of November 11, 2024"
+          },
+          {
+            "name": "Research Focus: Week of August 26, 2024",
+            "datepublished": "2024-08-28T09:00:00-07:00",
+            "url": "Research Focus: Week of August 26, 2024"
+          },
+          {
+            "name": "Research Focus: Week of June 24, 2024",
+            "datepublished": "2024-06-26T09:00:00-07:00",
+            "url": "Research Focus: Week of June 24, 2024"
+          },
+          {
+            "name": "Research Focus: Week of May 27, 2024",
+            "datepublished": "2024-05-29T09:00:00-07:00",
+            "url": "Research Focus: Week of May 27, 2024"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Microsoft Research Forum Episode 3: Globally inclusive and ...",
+      "htmlTitle": "Microsoft Research Forum Episode 3: Globally inclusive and ...",
+      "link": "https://www.microsoft.com/en-us/research/blog/microsoft-research-forum-episode-3-globally-inclusive-and-equitable-ai-new-use-cases-for-ai-and-more/",
+      "displayLink": "www.microsoft.com",
+      "snippet": "Jun 5, 2024 ... Researchers explored the importance of globally inclusive and equitable AI, shared updates on AutoGen and MatterGen, presented novel use cases for AI.",
+      "htmlSnippet": "Jun 5, 2024 <b>...</b> Researchers explored the importance of globally inclusive and equitable AI, shared updates on <b>AutoGen</b> and MatterGen, presented novel use cases for AI.",
+      "formattedUrl": "https://www.microsoft.com/.../microsoft-research-forum-episode-3-globally...",
+      "htmlFormattedUrl": "https://www.microsoft.com/.../microsoft-research-forum-episode-3-globally...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0UdYv_lW9ARKJCkEo9LojhKYcvGO3OXrvFQsYfZBDoMxkTaLUWFKuo9k&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "imageobject": [
+          {
+            "width": "216",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2020/07/logo_ms.png",
+            "height": "46"
+          },
+          {
+            "width": "1024",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2024/06/RF-Ep3-Recap-BlogHeroFeature-1400x788-1-1024x576.jpg",
+            "height": "576"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          },
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://www.microsoft.com/en-us/research/uploads/prod/2024/06/RF-Ep3-Recap-TWLIFB-1200x627-1.jpg",
+            "article:published_time": "2024-06-05T16:08:14+00:00",
+            "og:image:width": "1200",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft Research",
+            "awa\u2010asst": "1043418",
+            "og:image:type": "image/jpeg",
+            "og:description": "\u201cWe\u2019re at the very early stage of generative AI and the impacts it will have on work. This is a fast-moving field, and there's an immense opportunity to take control of the agenda and build truly globally equitable AI systems\u201d, \u2014Jacki O\u2019Neill, Lab Director, Microsoft Research Africa, Nairobi",
+            "twitter:creator": "@MSFTResearch",
+            "twitter:dnt": "on",
+            "article:publisher": "https://www.facebook.com/microsoftresearch/",
+            "twitter:image": "https://www.microsoft.com/en-us/research/uploads/prod/2024/06/RF-Ep3-Recap-TWLIFB-1200x627-1.jpg",
+            "awa-product": "MSR",
+            "twitter:site": "@MSFTResearch",
+            "article:modified_time": "2024-06-05T16:08:16+00:00",
+            "awa-pgtot": "-1",
+            "og:type": "article",
+            "twitter:title": "Research Forum Episode 3: Globally inclusive and equitable AI",
+            "awa-market": "en-us",
+            "author": "Alyssa Hughes",
+            "awa-pgtop": "Artificial intelligence",
+            "og:title": "Research Forum Episode 3: Globally inclusive and equitable AI",
+            "awa-pagetype": "Post",
+            "og:image:height": "627",
+            "awa-stv": "9.2.0",
+            "awa-env": "Production",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "\u201cWe\u2019re at the very early stage of generative AI and the impacts it will have on work. This is a fast-moving field, and there's an immense opportunity to take control of the agenda and build truly globally equitable AI systems\u201d, \u2014Jacki O\u2019Neill, Lab Director, Microsoft Research Africa, Nairobi",
+            "og:locale": "en_US",
+            "og:url": "https://www.microsoft.com/en-us/research/blog/microsoft-research-forum-episode-3-globally-inclusive-and-equitable-ai-new-use-cases-for-ai-and-more/",
+            "research-area": "Artificial intelligence",
+            "awa-pgidx": "1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://www.microsoft.com/en-us/research/uploads/prod/2024/06/RF-Ep3-Recap-TWLIFB-1200x627-1.jpg"
+          }
+        ],
+        "blogposting": [
+          {
+            "articlebody": "In the latest episode of Microsoft Research Forum, researchers explored the importance of globally inclusive and equitable AI, shared updates on AutoGen and MatterGen, presented novel use cases...",
+            "headline": "Microsoft Research Forum Episode 3: Globally inclusive and equitable AI, new use cases for AI, and more",
+            "datepublished": "2024-06-05T09:08:14-07:00",
+            "mainentityofpage": "Microsoft Research Forum Episode 3: Globally inclusive and equitable AI, new use cases for AI, and more Published June 5, 2024 Share this page Share on Facebook Share on X Share on LinkedIn..."
+          }
+        ],
+        "article": [
+          {
+            "name": "Ideas: AI for materials discovery with Tian Xie and Ziheng Lu",
+            "datepublished": "2025-01-16T02:12:46-08:00",
+            "url": "Ideas: AI for materials discovery with Tian Xie and Ziheng Lu"
+          },
+          {
+            "name": "MatterGen: A new paradigm of materials design with generative AI",
+            "datepublished": "2025-01-16T02:05:45-08:00",
+            "url": "MatterGen: A new paradigm of materials design with generative AI"
+          },
+          {
+            "name": "Research Forum Episode 2: Transforming health care and the natural sciences, AI and society, and the evolution of foundational AI technologies",
+            "datepublished": "2024-03-06T12:12:15-08:00",
+            "url": "Research Forum Episode 2: Transforming health care and the natural sciences, AI and society, and the evolution of foundational AI technologies"
+          },
+          {
+            "name": "MatterGen: Property-guided materials design",
+            "datepublished": "2023-12-07T12:32:32-08:00",
+            "url": "MatterGen: Property-guided materials design"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Orca-Math: Demonstrating the potential of SLMs with model ...",
+      "htmlTitle": "Orca-Math: Demonstrating the potential of SLMs with model ...",
+      "link": "https://www.microsoft.com/en-us/research/blog/orca-math-demonstrating-the-potential-of-slms-with-model-specialization/",
+      "displayLink": "www.microsoft.com",
+      "snippet": "Mar 5, 2024 ... Training on high-quality synthetic data with 200,000 math problems, created using multi-agents (AutoGen). This is smaller than other math datasets, which\u00a0...",
+      "htmlSnippet": "Mar 5, 2024 <b>...</b> Training on high-quality synthetic data with 200,000 math problems, created using multi-agents (<b>AutoGen</b>). This is smaller than other math datasets, which&nbsp;...",
+      "formattedUrl": "https://www.microsoft.com/.../orca-math-demonstrating-the-potential-of-sl...",
+      "htmlFormattedUrl": "https://www.microsoft.com/.../orca-math-demonstrating-the-potential-of-sl...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGxjNFjiO2kDMayc0A10N779qDWAx9y7TTNBcVIFuM85vSSnm-HjOtDFYA&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "imageobject": [
+          {
+            "width": "216",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2020/07/logo_ms.png",
+            "height": "46"
+          },
+          {
+            "width": "1024",
+            "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/02/ORCA-BlogHeroFeature-1400x788-1-1024x576.png",
+            "height": "576"
+          }
+        ],
+        "person": [
+          {
+            "jobtitle": "Senior Researcher",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Senior Program Manager",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Senior Researcher",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Partner Research Manager",
+            "url": "Learn more"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          },
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/02/ORCA-TWLIFB-1200x627-1.png",
+            "article:published_time": "2024-03-05T14:00:00+00:00",
+            "og:image:width": "1200",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft Research",
+            "awa\u2010asst": "1010406",
+            "og:image:type": "image/png",
+            "og:description": "Microsoft\u2019s Orca-Math, a specialized small language model, outperforms much larger models in solving math problems that require multi-step reasoning and shows the potential of using feedback to improve language models. Learn more.",
+            "twitter:creator": "@MSFTResearch",
+            "twitter:dnt": "on",
+            "article:publisher": "https://www.facebook.com/microsoftresearch/",
+            "twitter:image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/02/ORCA-TWLIFB-1200x627-1.png",
+            "awa-product": "MSR",
+            "twitter:site": "@MSFTResearch",
+            "article:modified_time": "2024-03-06T16:41:49+00:00",
+            "awa-pgtot": "-1",
+            "og:type": "article",
+            "twitter:title": "Orca-Math: Demonstrating the potential of SLMs with model specialization",
+            "awa-market": "en-us",
+            "author": "Alyssa Hughes",
+            "awa-pgtop": "Artificial intelligence; Human language technologies",
+            "og:title": "Orca-Math: Demonstrating the potential of SLMs with model specialization",
+            "awa-pagetype": "Post",
+            "og:image:height": "627",
+            "awa-stv": "9.3.0",
+            "awa-env": "Production",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Microsoft\u2019s Orca-Math, a specialized small language model, outperforms much larger models in solving math problems that require multi-step reasoning and shows the potential of using feedback to improve language models. Learn more.",
+            "og:locale": "en_US",
+            "og:url": "https://www.microsoft.com/en-us/research/blog/orca-math-demonstrating-the-potential-of-slms-with-model-specialization/",
+            "research-area": "Artificial intelligence; Human language technologies",
+            "awa-pgidx": "1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/02/ORCA-TWLIFB-1200x627-1.png"
+          }
+        ],
+        "blogposting": [
+          {
+            "articlebody": "Our work on Orca and Orca 2 demonstrated the power of improved training signals and methods to enhance the reasoning abilities of smaller language models, getting closer to the levels found...",
+            "author": "Arindam Mitra",
+            "headline": "Orca-Math: Demonstrating the potential of SLMs with model specialization",
+            "datepublished": "2024-03-05T06:00:00-08:00",
+            "url": "Orca: Progressive Learning from Complex Explanation Traces of GPT-4",
+            "mainentityofpage": "Orca-Math: Demonstrating the potential of SLMs with model specialization Published March 5, 2024 By Arindam Mitra , Senior Researcher Hamed Khanpour , Senior Program Manager Corby Rosset ,..."
+          }
+        ],
+        "article": [
+          {
+            "name": "Orca-AgentInstruct: Agentic flows can be effective synthetic-data generators",
+            "datepublished": "2024-11-14T09:00:00-08:00",
+            "url": "Orca-AgentInstruct: Agentic flows can be effective synthetic-data generators"
+          },
+          {
+            "name": "Phi-2: The surprising power of small language models",
+            "datepublished": "2023-12-12T06:00:00-08:00",
+            "url": "Phi-2: The surprising power of small language models"
+          },
+          {
+            "name": "LLMLingua: Innovating LLM efficiency with prompt compression",
+            "datepublished": "2023-12-07T09:00:00-08:00",
+            "url": "LLMLingua: Innovating LLM efficiency with prompt compression"
+          },
+          {
+            "name": "Orca 2: Teaching Small Language Models How to Reason",
+            "datepublished": "2023-11-20T18:04:33-08:00",
+            "url": "Orca 2: Teaching Small Language Models How to Reason"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Learning from interaction with Microsoft Copilot (web) - Microsoft ...",
+      "htmlTitle": "Learning from interaction with Microsoft Copilot (web) - Microsoft ...",
+      "link": "https://www.microsoft.com/en-us/research/blog/learning-from-interaction-with-microsoft-copilot-web/",
+      "displayLink": "www.microsoft.com",
+      "snippet": "Mar 27, 2024 ... AutoGen diagram. September 25, 2023. AutoGen: Enabling next-generation large language model applications \u00b7 See all blog posts. Research Areas. Artificial\u00a0...",
+      "htmlSnippet": "Mar 27, 2024 <b>...</b> <b>AutoGen</b> diagram. September 25, 2023. <b>AutoGen</b>: Enabling next-generation large language model applications &middot; See all blog posts. Research Areas. Artificial&nbsp;...",
+      "formattedUrl": "https://www.microsoft.com/.../learning-from-interaction-with-microsoft-cop...",
+      "htmlFormattedUrl": "https://www.microsoft.com/.../learning-from-interaction-with-microsoft-cop...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7EEtMOaUb7TklZlnz1gfkZWJVoG1AvWwmaCOqvcPv-jyVFyZRPTHScns&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "imageobject": [
+          {
+            "width": "216",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2020/07/logo_ms.png",
+            "height": "46"
+          },
+          {
+            "width": "1024",
+            "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/03/Learning-from-User-Interactions-BlogHeroFeature-1400x788-1-1024x576.jpg",
+            "height": "576"
+          }
+        ],
+        "person": [
+          {
+            "jobtitle": "Senior Principal Research Manager",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Partner Research Manager",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Principal Applied Research Scientist",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "General Manager and Deputy Lab Director",
+            "url": "Learn more"
+          },
+          {
+            "jobtitle": "Principal Applied Research Manager",
+            "url": "Learn more"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          },
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/03/Learning-from-User-Interactions-TWLIFB-1200x627-1.jpg",
+            "article:published_time": "2024-03-27T22:22:24+00:00",
+            "og:image:width": "1200",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft Research",
+            "awa\u2010asst": "1017150",
+            "og:image:type": "image/jpeg",
+            "og:description": "Microsoft researchers are taking a comprehensive and dynamic approach to help Copilot (web) continuously learn from interaction and feedback, improving the AI system and making it increasingly useful for consumers. Learn more.",
+            "twitter:creator": "@MSFTResearch",
+            "twitter:dnt": "on",
+            "article:publisher": "https://www.facebook.com/microsoftresearch/",
+            "twitter:image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/03/Learning-from-User-Interactions-TWLIFB-1200x627-1.jpg",
+            "awa-product": "MSR",
+            "twitter:site": "@MSFTResearch",
+            "article:modified_time": "2024-04-12T21:39:48+00:00",
+            "awa-pgtot": "-1",
+            "og:type": "article",
+            "twitter:title": "Learning from interaction with Microsoft Copilot (web)",
+            "awa-market": "en-us",
+            "author": "Alyssa Hughes",
+            "awa-pgtop": "Artificial intelligence; Human language technologies; Search and information retrieval; Social sciences",
+            "og:title": "Learning from interaction with Microsoft Copilot (web)",
+            "awa-pagetype": "Post",
+            "og:image:height": "627",
+            "awa-stv": "9.3.0",
+            "awa-env": "Production",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Microsoft researchers are taking a comprehensive and dynamic approach to help Copilot (web) continuously learn from interaction and feedback, improving the AI system and making it increasingly useful for consumers. Learn more.",
+            "og:locale": "en_US",
+            "og:url": "https://www.microsoft.com/en-us/research/blog/learning-from-interaction-with-microsoft-copilot-web/",
+            "research-area": "Artificial intelligence; Human language technologies; Search and information retrieval; Social sciences",
+            "awa-pgidx": "1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/03/Learning-from-User-Interactions-TWLIFB-1200x627-1.jpg"
+          }
+        ],
+        "blogposting": [
+          {
+            "articlebody": "(opens in new tab) AI systems like Bing and Microsoft Copilot (web) are as good as they are because they continuously learn and improve from people\u2019s interactions. Since the early 2000s,...",
+            "author": "Scott Counts",
+            "headline": "Learning from interaction with Microsoft Copilot (web)",
+            "datepublished": "2024-03-27T15:22:24-07:00",
+            "url": "Using Large Language Models to Generate, Validate, and Apply User Intent Taxonomies",
+            "mainentityofpage": "Learning from interaction with Microsoft Copilot (web) Published March 27, 2024 By Scott Counts , Senior Principal Research Manager Jennifer Neville , Partner Research Manager Mengting Wan..."
+          }
+        ],
+        "article": [
+          {
+            "name": "Semantic Telemetry: Understanding how users interact with AI systems",
+            "datepublished": "2025-03-10T09:00:00-07:00",
+            "url": "Semantic Telemetry: Understanding how users interact with AI systems"
+          },
+          {
+            "name": "RUBICON: Evaluating conversations between humans and AI systems",
+            "datepublished": "2024-07-15T09:00:00-07:00",
+            "url": "RUBICON: Evaluating conversations between humans and AI systems"
+          },
+          {
+            "name": "HoloAssist: A multimodal dataset for next-gen AI copilots for the physical world",
+            "datepublished": "2023-10-05T09:00:00-07:00",
+            "url": "HoloAssist: A multimodal dataset for next-gen AI copilots for the physical world"
+          },
+          {
+            "name": "AutoGen: Enabling next-generation large language model applications",
+            "datepublished": "2023-09-25T09:00:00-07:00",
+            "url": "AutoGen: Enabling next-generation large language model applications"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Research Focus: Week of May 27, 2024 - Microsoft Research",
+      "htmlTitle": "Research Focus: Week of May 27, 2024 - Microsoft Research",
+      "link": "https://www.microsoft.com/en-us/research/blog/research-focus-week-of-may-27-2024/",
+      "displayLink": "www.microsoft.com",
+      "snippet": "May 29, 2024 ... ... AutoGen and MatterGen. Your registration includes access to our live chat with researchers on the event day. Episode 3 will air Tuesday, June 4 at 9:00 AM\u00a0...",
+      "htmlSnippet": "May 29, 2024 <b>...</b> ... <b>AutoGen</b> and MatterGen. Your registration includes access to our live chat with researchers on the event day. Episode 3 will air Tuesday, June 4 at 9:00 AM&nbsp;...",
+      "formattedUrl": "https://www.microsoft.com/en-us/.../research-focus-week-of-may-27-2024/",
+      "htmlFormattedUrl": "https://www.microsoft.com/en-us/.../research-focus-week-of-may-27-2024/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQx--k-CBFgQAXWkLrHWFG2Q0ZdpSSd57tslRoGj5Mgc74yRmjE1BPJsg&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "imageobject": [
+          {
+            "width": "216",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2020/07/logo_ms.png",
+            "height": "46"
+          },
+          {
+            "width": "1024",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2024/05/RF42-BlogHeroFeature-1400x788-1-1024x576.png",
+            "height": "576"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://img-prod-cms-rt-microsoft-com.akamaized.net/cms/api/am/imageFileData/RE1Mu3b?ver=5c31",
+            "url": "Microsoft"
+          },
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://www.microsoft.com/en-us/research/uploads/prod/2024/05/RF42_FBLITW-1200x627-1.jpg",
+            "article:published_time": "2024-05-29T16:00:00+00:00",
+            "og:image:width": "1200",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft Research",
+            "awa\u2010asst": "1039806",
+            "og:image:type": "image/jpeg",
+            "og:description": "How can generative AI tools represent less common identities and narratives; Can LLMs help players participate in game narratives; Using LLMs to improve geospatial demographic data; A Graph RAG Approach to Query-Focused Summarization; and more:",
+            "twitter:creator": "@MSFTResearch",
+            "twitter:dnt": "on",
+            "article:publisher": "https://www.facebook.com/microsoftresearch/",
+            "twitter:image": "https://www.microsoft.com/en-us/research/uploads/prod/2024/05/RF42_FBLITW-1200x627-1.jpg",
+            "awa-product": "MSR",
+            "twitter:site": "@MSFTResearch",
+            "article:modified_time": "2024-07-18T14:53:27+00:00",
+            "awa-pgtot": "-1",
+            "og:type": "article",
+            "twitter:title": "The politics of visibility, gamer narratives, NLP in geodemographics",
+            "awa-market": "en-us",
+            "author": "Brenda Potts",
+            "awa-pgtop": "Artificial intelligence; Human language technologies; Social sciences; Systems and networking",
+            "og:title": "The politics of visibility, gamer narratives, NLP in geodemographics",
+            "awa-pagetype": "Post",
+            "og:image:height": "627",
+            "awa-stv": "9.2.0",
+            "awa-env": "Production",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "How can generative AI tools represent less common identities and narratives; Can LLMs help players participate in game narratives; Using LLMs to improve geospatial demographic data; A Graph RAG Approach to Query-Focused Summarization; and more:",
+            "og:locale": "en_US",
+            "og:url": "https://www.microsoft.com/en-us/research/blog/research-focus-week-of-may-27-2024/",
+            "research-area": "Artificial intelligence; Human language technologies; Social sciences; Systems and networking",
+            "awa-pgidx": "1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://www.microsoft.com/en-us/research/uploads/prod/2024/05/RF42_FBLITW-1200x627-1.jpg"
+          }
+        ],
+        "blogposting": [
+          {
+            "articlebody": "Welcome to Research Focus, a series of blog posts that highlights notable publications, events, code/datasets, new hires and other milestones from across the research community at Microsoft....",
+            "headline": "Research Focus: Week of May 27, 2024",
+            "datepublished": "2024-05-29T09:00:00-07:00",
+            "url": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+            "mainentityofpage": "Research Focus: Week of May 27, 2024 Published May 29, 2024 Share this page Share on Facebook Share on X Share on LinkedIn Share on Reddit Subscribe to our RSS feed Welcome to Research Focus,..."
+          }
+        ],
+        "article": [
+          {
+            "name": "Research Focus: Week of January 27, 2025",
+            "datepublished": "2025-01-31T09:17:08-08:00",
+            "url": "Research Focus: Week of January 27, 2025"
+          },
+          {
+            "name": "Research Focus: Week of July 29, 2024",
+            "datepublished": "2024-07-31T09:00:00-07:00",
+            "url": "Research Focus: Week of July 29, 2024"
+          },
+          {
+            "name": "Research Focus: Week of June 24, 2024",
+            "datepublished": "2024-06-26T09:00:00-07:00",
+            "url": "Research Focus: Week of June 24, 2024"
+          },
+          {
+            "name": "Research Focus: Week of April 15, 2024",
+            "datepublished": "2024-04-17T09:00:00-07:00",
+            "url": "Research Focus: Week of April 15, 2024"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Research Forum Episode 2: Transforming health care and the ...",
+      "htmlTitle": "Research Forum Episode 2: Transforming health care and the ...",
+      "link": "https://www.microsoft.com/en-us/research/blog/research-forum-episode-2-transforming-health-care-and-the-natural-sciences-ai-and-society-and-the-evolution-of-foundational-ai-technologies/",
+      "displayLink": "www.microsoft.com",
+      "snippet": "Mar 6, 2024 ... Keynote: The Revolution in Scientific Discovery \u00b7 Panel discussion: Transforming the natural sciences with AI \u00b7 Lightning talk: What's new in AutoGen?",
+      "htmlSnippet": "Mar 6, 2024 <b>...</b> Keynote: The Revolution in Scientific Discovery &middot; Panel discussion: Transforming the natural sciences with AI &middot; Lightning talk: What&#39;s new in <b>AutoGen</b>?",
+      "formattedUrl": "https://www.microsoft.com/.../research-forum-episode-2-transforming-healt...",
+      "htmlFormattedUrl": "https://www.microsoft.com/.../research-forum-episode-2-transforming-healt...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkT3H2zLvaOHP1mGJciV1OFDc8xKq49Na9D3-SSfZmoBHN77HBBCMhYPI&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "imageobject": [
+          {
+            "width": "216",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2020/07/logo_ms.png",
+            "height": "46"
+          },
+          {
+            "width": "1024",
+            "url": "https://www.microsoft.com/en-us/research/uploads/prod/2024/03/Research-Forum-Ep2-BlogHeroFeature-1400x788-1-1024x576.jpg",
+            "height": "576"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          },
+          {
+            "name": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://www.microsoft.com/en-us/research/uploads/prod/2024/03/Research-Forum-Ep2-TWLIFB-1200x627-1.jpg",
+            "article:published_time": "2024-03-06T20:12:15+00:00",
+            "og:image:width": "1200",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft Research",
+            "awa\u2010asst": "1011936",
+            "og:image:type": "image/jpeg",
+            "og:description": "Research advances are driving real-world impact faster than ever. Episode 2 of Microsoft Research Forum explores how AI is transforming health care and the natural sciences, the intersection of AI and society, and the evolution of foundational AI technologies.",
+            "twitter:creator": "@MSFTResearch",
+            "twitter:dnt": "on",
+            "article:publisher": "https://www.facebook.com/microsoftresearch/",
+            "twitter:image": "https://www.microsoft.com/en-us/research/uploads/prod/2024/03/Research-Forum-Ep2-TWLIFB-1200x627-1.jpg",
+            "awa-product": "MSR",
+            "twitter:site": "@MSFTResearch",
+            "article:modified_time": "2024-04-05T15:06:50+00:00",
+            "awa-pgtot": "-1",
+            "og:type": "article",
+            "twitter:title": "Research Forum Episode 2: Transforming health care, natural sciences",
+            "awa-market": "en-us",
+            "author": "Alyssa Hughes",
+            "awa-pgtop": "Artificial intelligence",
+            "og:title": "Research Forum Episode 2: Transforming health care, natural sciences",
+            "awa-pagetype": "Post",
+            "og:image:height": "627",
+            "awa-stv": "9.2.0",
+            "awa-env": "Production",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Research advances are driving real-world impact faster than ever. Episode 2 of Microsoft Research Forum explores how AI is transforming health care and the natural sciences, the intersection of AI and society, and the evolution of foundational AI technologies.",
+            "og:locale": "en_US",
+            "og:url": "https://www.microsoft.com/en-us/research/blog/research-forum-episode-2-transforming-health-care-and-the-natural-sciences-ai-and-society-and-the-evolution-of-foundational-ai-technologies/",
+            "research-area": "Artificial intelligence",
+            "awa-pgidx": "1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://www.microsoft.com/en-us/research/uploads/prod/2024/03/Research-Forum-Ep2-TWLIFB-1200x627-1.jpg"
+          }
+        ],
+        "blogposting": [
+          {
+            "articlebody": "Research advances are driving real-world impact faster than ever. Recent developments in AI are reshaping the way people live, work, and think. In the latest episode of Microsoft Research Forum...",
+            "headline": "Research Forum Episode 2: Transforming health care and the natural sciences, AI and society, and the evolution of foundational AI technologies",
+            "datepublished": "2024-03-06T12:12:15-08:00",
+            "mainentityofpage": "Research Forum Episode 2: Transforming health care and the natural sciences, AI and society, and the evolution of foundational AI technologies Published March 6, 2024 Share this page Share..."
+          }
+        ],
+        "article": [
+          {
+            "name": "Microsoft Research Forum Episode 4: The future of multimodal models, a new \u201csmall\u201d language model, and other AI updates",
+            "datepublished": "2024-09-26T05:15:00-07:00",
+            "url": "Microsoft Research Forum Episode 4: The future of multimodal models, a new \u201csmall\u201d language model, and other AI updates"
+          },
+          {
+            "name": "Microsoft Research Forum Episode 3: Globally inclusive and equitable AI, new use cases for AI, and more",
+            "datepublished": "2024-06-05T09:08:14-07:00",
+            "url": "Microsoft Research Forum Episode 3: Globally inclusive and equitable AI, new use cases for AI, and more"
+          },
+          {
+            "name": "Abstracts: February 29, 2024",
+            "datepublished": "2024-02-29T06:00:00-08:00",
+            "url": "Abstracts: February 29, 2024"
+          },
+          {
+            "name": "Microsoft Research Forum: New series explores bold ideas in technology research in the era of AI",
+            "datepublished": "2024-01-31T13:00:00-08:00",
+            "url": "Microsoft Research Forum: New series explores bold ideas in technology research in the era of AI"
+          }
+        ]
+      }
+    }
+  ]
+}

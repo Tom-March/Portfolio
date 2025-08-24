@@ -1,0 +1,4 @@
+Pour installer le package et pouvoir l'utiliser, vous avez tout simplement besoin de l'installer avec pip sur votre machine.
+Si vous ne savez pas comment le faire, je vous conseille de suivre le guide utilisateur mis a disposition.
+
+La page correspondante au package : https://pypi.org/project/Energy4TreeClassification/.

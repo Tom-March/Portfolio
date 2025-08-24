@@ -1,0 +1,489 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://community.sap.com/t5/technology-blogs-by-sap after:2023-08-10 before:2024-08-10",
+        "totalResults": "25",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://community.sap.com/t5/technology-blogs-by-sap after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://community.sap.com/t5/technology-blogs-by-sap after:2023-08-10 before:2024-08-10",
+        "totalResults": "25",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://community.sap.com/t5/technology-blogs-by-sap after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://community.sap.com/t5/technology-blogs-by-sap after:2023-08-10 before:2024-08-10",
+        "totalResults": "25",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://community.sap.com/t5/technology-blogs-by-sap after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 21,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.172597,
+    "formattedSearchTime": "0.17",
+    "totalResults": "25",
+    "formattedTotalResults": "25"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Harnessing Generative AI Capabilities with SAP HANA Cloud Vector ...",
+      "htmlTitle": "Harnessing Generative AI Capabilities with SAP HANA Cloud Vector ...",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/harnessing-generative-ai-capabilities-with-sap-hana-cloud-vector-engine/ba-p/13649019",
+      "displayLink": "community.sap.com",
+      "snippet": "Mar 27, 2024 ... The SAP Langchain plugin aids in the ingestion of embedded data into SAP HANA Cloud. The Vector Engine can be leveraged to query the embedded texts in SAP\u00a0...",
+      "htmlSnippet": "Mar 27, 2024 <b>...</b> The SAP <b>Langchain</b> plugin aids in the ingestion of embedded data into SAP HANA Cloud. The Vector Engine can be leveraged to query the embedded texts in SAP&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13649019",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13649019",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-03-27T06:27:12.706Z",
+            "og:site_name": "SAP Community",
+            "author": "Vivek-RR",
+            "og:title": "Harnessing Generative AI Capabilities with SAP HANA Cloud Vector Engine - Part 1 [Architecture]",
+            "og:description": "As we approach the close of the first quarter, we're excited to announce the availability of the \"Vector Engine\" feature in SAP HANA Cloud as part of the QRC1 Release. This new feature is set to enhance the multi-model capabilities of SAP HANA Cloud by incorporating vector database capabilities for ...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/143545",
+            "article:tag": "Expert Insights\u200b",
+            "article:modified_time": "2024-04-15T15:09:04+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "70e51fb0128d4729ab531ea39d2d3411",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/harnessing-generative-ai-capabilities-with-sap-hana-cloud-vector-engine/ba-p/13649019"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "First steps using the Hana Vector Engine with SAP GEN AI",
+      "htmlTitle": "First steps using the Hana Vector Engine with SAP GEN AI",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/first-steps-using-the-hana-vector-engine-with-sap-gen-ai/ba-p/13649384",
+      "displayLink": "community.sap.com",
+      "snippet": "Mar 26, 2024 ... Langchain Vector Stores - SAP HANA Cloud Vector Engine. SAP notes that posts about potential uses of generative AI and large language models are merely the\u00a0...",
+      "htmlSnippet": "Mar 26, 2024 <b>...</b> <b>Langchain</b> Vector Stores - SAP HANA Cloud Vector Engine. SAP notes that posts about potential uses of generative AI and large language models are merely the&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13649384",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13649384",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-03-26T09:34:11.796Z",
+            "og:site_name": "SAP Community",
+            "author": "AronMac",
+            "og:title": "First steps using the Hana Vector Engine with SAP GEN AI",
+            "og:description": "NOTE:\u00a0The views and opinions expressed in this blog are my own In a recent blog\u00a0Which Embedding Model should I use with my Corporate LLM?\u00a0I highlighted the importance of considering which embedding model you may be using if combining RAG (Retrieval-Augmented Generation) with LLM calls, to enrich you...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/125338",
+            "article:tag": "Expert Insights\u200b",
+            "article:modified_time": "2024-07-30T11:23:05+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "11cafab6c33648a392b632b80c9cdce9",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/first-steps-using-the-hana-vector-engine-with-sap-gen-ai/ba-p/13649384"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Embedding Business Context with the SAP HANA Cloud... - SAP ...",
+      "htmlTitle": "Embedding Business Context with the SAP HANA Cloud... - SAP ...",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/embedding-business-context-with-the-sap-hana-cloud-vector-engine/ba-p/13693738",
+      "displayLink": "community.sap.com",
+      "snippet": "May 7, 2024 ... You can consume them using standard SQL script, Python through hana-ml library or Langchain, and also using CAP. And we close the introduction looking at\u00a0...",
+      "htmlSnippet": "May 7, 2024 <b>...</b> You can consume them using standard SQL script, Python through hana-ml library or <b>Langchain</b>, and also using CAP. And we close the introduction looking at&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13693738",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13693738",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKqAfzXe10mMBJMtoo0LHv7U5eeBjcei0MVi-zgmYtYuOyRcsMtKoAli8&s",
+            "width": "259",
+            "height": "194"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://i.ytimg.com/vi/erGK0fwrtsQ/hqdefault.jpg",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-05-07T10:27:05.550Z",
+            "og:site_name": "SAP Community",
+            "author": "thiago",
+            "og:title": "Embedding Business Context with the SAP HANA Cloud, Vector Engine",
+            "og:description": "Authors:  | | | | | |   This blog post is part of a webinar series to show you how to explore the Generative AI capabilities of SAP AI Foundation, along with proof of concepts in the form of use cases: Replay: Embedding Business Context with the SAP HANA Cloud Vector Engine Here we will see the meth...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/4678",
+            "article:tag": "Technology Updates\u200b",
+            "article:modified_time": "2024-08-30T10:47:27+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "cfc3fe28ad5e47048a77790254c91931",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/embedding-business-context-with-the-sap-hana-cloud-vector-engine/ba-p/13693738"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://i.ytimg.com/vi/erGK0fwrtsQ/hqdefault.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "RAG with SAP HANA Cloud Vector Engine, GenAI Hub & CAP",
+      "htmlTitle": "RAG with SAP HANA Cloud Vector Engine, GenAI Hub &amp; CAP",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/rag-with-sap-hana-cloud-vector-engine-genai-hub-amp-cap/ba-p/13700459",
+      "displayLink": "community.sap.com",
+      "snippet": "May 21, 2024 ... In the CAP application code the LangChain Text Loader and Recursive ... langchain/text_splitter') let textChunkEntries = [] const loader = new\u00a0...",
+      "htmlSnippet": "May 21, 2024 <b>...</b> In the CAP application code the <b>LangChain</b> Text Loader and Recursive ... <b>langchain</b>/text_splitter&#39;) let textChunkEntries = [] const loader = new&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13700459",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13700459",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-05-21T12:20:05.471Z",
+            "og:site_name": "SAP Community",
+            "author": "KevinR",
+            "og:title": "RAG with SAP HANA Cloud Vector Engine, GenAI Hub & CAP",
+            "og:description": "Artificial Intelligence is the most significant trend in 2024, and for good reason. The possibilities for users leveraging AI are immense, including generating code, AI-supported debugging, image and video generation, text generation, and process automation. Popular AI models like ChatGPT and DALL\u00b7E...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/1423549",
+            "article:tag": "Expert Insights\u200b",
+            "article:modified_time": "2024-07-22T20:00:44+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "a966a113d45849558539d27698bf885d",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/rag-with-sap-hana-cloud-vector-engine-genai-hub-amp-cap/ba-p/13700459"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "It's Christmas! Ollama+Phi-2 on SAP AI Core - SAP Community",
+      "htmlTitle": "It&#39;s Christmas! Ollama+Phi-2 on SAP AI Core - SAP Community",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/it-s-christmas-ollama-phi-2-on-sap-ai-core/ba-p/13580532",
+      "displayLink": "community.sap.com",
+      "snippet": "Dec 20, 2023 ... ... langchain support and more. It has an active community! What is Phi-2 and why should you care? Phi-2 is a 2.7 billion-parameter language model developed by\u00a0...",
+      "htmlSnippet": "Dec 20, 2023 <b>...</b> ... <b>langchain</b> support and more. It has an active community! What is Phi-2 and why should you care? Phi-2 is a 2.7 billion-parameter language model developed by&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13580532",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13580532",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2023-12-20T07:45:28.000Z",
+            "og:site_name": "SAP Community",
+            "author": "Gunter",
+            "og:title": "It's Christmas! Ollama+Phi-2 on SAP AI Core",
+            "og:description": "\u201dPhi-2, introduce yourself with a rhyme considering Christmas is coming soon!\u201d  \uff0a\uff0a\uff0a  \u2033Ho ho there, merry Christmas friend I'm Phi-2 with a big heart and mind Born on the first of December I love to bring joy, no matter the weather  With a smile as bright as the North Star And a warmth that's sure to...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/727",
+            "article:tag": "Generative AI",
+            "article:modified_time": "2024-04-02T06:25:29+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "07f107a674fa48499fc1ed58294feca1",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/it-s-christmas-ollama-phi-2-on-sap-ai-core/ba-p/13580532"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Enhancing S/4HANA with SAP HANA Cloud Vector Store and GenAI",
+      "htmlTitle": "Enhancing S/4HANA with SAP HANA Cloud Vector Store and GenAI",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/enhancing-s-4hana-with-sap-hana-cloud-vector-store-and-genai/ba-p/13655191",
+      "displayLink": "community.sap.com",
+      "snippet": "Apr 2, 2024 ... If you use langchain's LCEL representation you can model the complete chain like in below example where retriever is the returned object of retrieve_data.",
+      "htmlSnippet": "Apr 2, 2024 <b>...</b> If you use <b>langchain&#39;s</b> LCEL representation you can model the complete chain like in below example where retriever is the returned object of retrieve_data.",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13655191",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13655191",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-04-02T12:41:41.606Z",
+            "og:site_name": "SAP Community",
+            "author": "Gunter",
+            "og:title": "Enhancing S/4HANA with SAP HANA Cloud Vector Store and GenAI",
+            "og:description": "\u00a0Introduction The advent of SAP HANA Cloud's Vector Store engine marks a significant milestone in the realm of intelligent data applications. This feature enhances the ability to manage and retrieve unstructured data, such as text, images, and audio, by storing them as high-dimensional vectors or em...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/727",
+            "article:tag": "Expert Insights\u200b",
+            "article:modified_time": "2024-10-15T06:18:57+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "07f107a674fa48499fc1ed58294feca1",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/enhancing-s-4hana-with-sap-hana-cloud-vector-store-and-genai/ba-p/13655191"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "GenAI Mail Insights - Leveraging the generative AI... - SAP Community",
+      "htmlTitle": "GenAI Mail Insights - Leveraging the generative AI... - SAP Community",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/genai-mail-insights-leveraging-the-generative-ai-hub-in-sap-ai-core-to/ba-p/13579600",
+      "displayLink": "community.sap.com",
+      "snippet": "Nov 15, 2023 ... Plus, these wrappers ensure compatibility with available LangChain features once the LLM object is instantiated. This allows you as a developer to keep\u00a0...",
+      "htmlSnippet": "Nov 15, 2023 <b>...</b> Plus, these wrappers ensure compatibility with available <b>LangChain</b> features once the LLM object is instantiated. This allows you as a developer to keep&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs.../13579600",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs.../13579600",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2023-11-15T06:52:06.000Z",
+            "og:site_name": "SAP Community",
+            "author": "martinfrick",
+            "og:title": "GenAI Mail Insights - Leveraging the generative AI hub in SAP AI Core to improve customer support",
+            "og:description": "Hey folks! \ud83d\ude4b\u200d  Another AI blog post, right? Nope, not this time \u2013 let's finally stop talking and start walking!  We've got some real goodies to share with you, whether you're an SAP customer, SAP partner, or just one of those strange but adorable enthusiasts like me, who can't get enough of SAP.   ...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/15118",
+            "article:tag": "Kyma",
+            "article:modified_time": "2025-02-07T12:12:37+01:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "ffb164e04831453ba18258e5dcc25158",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/genai-mail-insights-leveraging-the-generative-ai-hub-in-sap-ai-core-to/ba-p/13579600"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "SAP Business AI : Infuse AI in applications using ... - SAP Community",
+      "htmlTitle": "SAP Business AI : Infuse AI in applications using ... - SAP Community",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/sap-business-ai-infuse-ai-in-applications-using-sap-btp-with-some-use-cases/ba-p/13600062",
+      "displayLink": "community.sap.com",
+      "snippet": "Feb 18, 2024 ... Maximize the potential of LangChain in CAP model and implement advanced methods such as custom schema-based output parsing or Retrieval Augmented Generation\u00a0...",
+      "htmlSnippet": "Feb 18, 2024 <b>...</b> Maximize the potential of <b>LangChain</b> in CAP model and implement advanced methods such as custom schema-based output parsing or Retrieval Augmented Generation&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs.../13600062",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs.../13600062",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9cRCOdXCMEE57FPVilkjhriVs4DZfTuzQbcRxxfNmvB8Fdf-x0IPuxLeW&s",
+            "width": "259",
+            "height": "194"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://i.ytimg.com/vi/Lr4JWPVdI0k/hqdefault.jpg",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-02-18T03:43:44.423Z",
+            "og:site_name": "SAP Community",
+            "author": "VinayBhatt",
+            "og:title": "SAP Business AI : Infuse AI in applications using SAP BTP (with some Use Cases)",
+            "og:description": "Introduction The primary focus of this article is to lucidly present a broad classification of SAP Business AI, followed by an in-depth explanation on how to infuse AI into applications using SAP Business Technology Platform (BTP). The spotlight will be on the AI/ML services within SAP BTP. The arti...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/162013",
+            "article:tag": "SAP Business AI",
+            "article:modified_time": "2024-11-17T11:53:29+01:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "fa01554e6ee04141af05aa2dc096f41b",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/sap-business-ai-infuse-ai-in-applications-using-sap-btp-with-some-use-cases/ba-p/13600062"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://i.ytimg.com/vi/Lr4JWPVdI0k/hqdefault.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Generative AI: Some thoughts on using Embeddings - SAP Community",
+      "htmlTitle": "Generative AI: Some thoughts on using Embeddings - SAP Community",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/generative-ai-some-thoughts-on-using-embeddings/ba-p/13601637",
+      "displayLink": "community.sap.com",
+      "snippet": "Feb 11, 2024 ... ... haystack if we got to pay for the haystack and the needle? It would be ... Developing, Running, and Monitoring LangChain Applications on SAP BTP in Technology\u00a0...",
+      "htmlSnippet": "Feb 11, 2024 <b>...</b> ... <b>haystack</b> if we got to pay for the <b>haystack</b> and the needle? It would be ... Developing, Running, and Monitoring <b>LangChain</b> Applications on SAP BTP in Technology&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs-by-sap/.../13601637",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs-by-sap/.../13601637",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-02-11T14:20:55.432Z",
+            "og:site_name": "SAP Community",
+            "author": "Gunter",
+            "og:title": "Generative AI: Some thoughts on using Embeddings",
+            "og:description": "\u00a0A practitioner's view on embeddings... with a touch of SAP BTP! I'm writing these lines with the motivation of saving you time understanding what embeddings are, what they are used for, how to pick 'the right' embedding for your application under consideration of performance, data security and late...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/727",
+            "article:tag": "Expert Insights\u200b",
+            "article:modified_time": "2024-05-30T11:42:49+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "07f107a674fa48499fc1ed58294feca1",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/generative-ai-some-thoughts-on-using-embeddings/ba-p/13601637"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "GenAI Agentic Workflows with the Supply Chain Advi... - SAP ...",
+      "htmlTitle": "GenAI Agentic Workflows with the Supply Chain Advi... - SAP ...",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/genai-agentic-workflows-with-the-supply-chain-advisor/ba-p/13700531",
+      "displayLink": "community.sap.com",
+      "snippet": "May 20, 2024 ... Knowledge is the data we allow the agent to attach to perform the task. In our case of the IBP OL and metadata logs, we use the LangChain CSV Agent. It uses the\u00a0...",
+      "htmlSnippet": "May 20, 2024 <b>...</b> Knowledge is the data we allow the agent to attach to perform the task. In our case of the IBP OL and metadata logs, we use the <b>LangChain</b> CSV Agent. It uses the&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs-by...p/13700531",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs-by...p/13700531",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-05-20T09:37:02.521Z",
+            "og:site_name": "SAP Community",
+            "author": "vedant_gupta",
+            "og:title": "GenAI Agentic Workflows with the Supply Chain Advisor",
+            "og:description": "CONTEXT Supply Chains are complex networks of interconnected entities and processes responsible for the planning, sourcing, manufacturing, transportation, and delivery of goods or services to customers. The networks typically include suppliers, manufacturers, distributors, logistics providers, retai...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/161071",
+            "article:tag": "GenAI",
+            "article:modified_time": "2024-05-29T08:03:30+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "d37fde100a02443ca76fcf1ea465236b",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/genai-agentic-workflows-with-the-supply-chain-advisor/ba-p/13700531"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    }
+  ]
+}

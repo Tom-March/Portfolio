@@ -1,0 +1,476 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://community.sap.com/t5/technology-blogs-by-sap after:2023-08-10 before:2024-08-10",
+        "totalResults": "25",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://community.sap.com/t5/technology-blogs-by-sap after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://community.sap.com/t5/technology-blogs-by-sap after:2023-08-10 before:2024-08-10",
+        "totalResults": "25",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://community.sap.com/t5/technology-blogs-by-sap after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.155767,
+    "formattedSearchTime": "0.16",
+    "totalResults": "25",
+    "formattedTotalResults": "25"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "AutoGen with SAP AI Core - SAP Community",
+      "htmlTitle": "<b>AutoGen</b> with SAP AI Core - SAP Community",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/autogen-with-sap-ai-core/ba-p/13662908",
+      "displayLink": "community.sap.com",
+      "snippet": "Apr 8, 2024 ... My colleague Carina Kothe, who is part of the Kyma team, has been looking into AutoGen . (Disclaimer: There are no plans to integrate AutoGen into Kyma).",
+      "htmlSnippet": "Apr 8, 2024 <b>...</b> My colleague Carina Kothe, who is part of the Kyma team, has been looking into <b>AutoGen</b> . (Disclaimer: There are no plans to integrate <b>AutoGen</b> into Kyma).",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs.../autogen.../13662908",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs.../<b>autogen</b>.../13662908",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-04-08T20:07:37.334Z",
+            "og:site_name": "SAP Community",
+            "author": "lars_gregori",
+            "og:title": "AutoGen with SAP AI Core",
+            "og:description": "My colleague Carina Kothe, who is part of the Kyma team, has been looking into AutoGen. (Disclaimer: There are no plans to integrate AutoGen into Kyma). During her research, she came across my\u00a0A Chess Game with AutoGen and ChatGPT blog post and asked me if I had used AutoGen with SAP AI Core. For an...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/407116",
+            "article:tag": "AutoGen",
+            "article:modified_time": "2024-04-09T14:05:17+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "fdf4969b187c48b0a46f6b8521505e65",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/autogen-with-sap-ai-core/ba-p/13662908"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "HANA Vector Engine and LangChain - SAP Community",
+      "htmlTitle": "HANA Vector Engine and <b>LangChain</b> - SAP Community",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/hana-vector-engine-and-langchain/ba-p/13636959",
+      "displayLink": "community.sap.com",
+      "snippet": "Mar 13, 2024 ... The popular LangChain framework makes it easy to build powerful AI applications . For many of these scenarios, it is essential to use a high-performance\u00a0...",
+      "htmlSnippet": "Mar 13, 2024 <b>...</b> The popular <b>LangChain</b> framework makes it easy to build powerful AI applications . For many of these scenarios, it is essential to use a high-performance&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs...langchain/.../13636959",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs...<b>langchain</b>/.../13636959",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-03-13T16:43:24.305Z",
+            "og:site_name": "SAP Community",
+            "author": "MartinKolb",
+            "og:title": "HANA Vector Engine and LangChain",
+            "og:description": "The popular LangChain framework makes it easy to build powerful AI applications. For many of these scenarios, it is essential to use a high-performance vector store. With HANA Vector Engine, the enterprise-grade HANA database, which in known for its outstanding performance, enters the field of vecto...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/180606",
+            "article:tag": "Expert Insights\u200b",
+            "article:modified_time": "2024-07-26T10:05:09+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "b3d20baae66a4c38b3179fa84a3c4983",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/hana-vector-engine-and-langchain/ba-p/13636959"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "A Chess Game with AutoGen and ChatGPT - SAP Community",
+      "htmlTitle": "A Chess Game with <b>AutoGen</b> and ChatGPT - SAP Community",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/a-chess-game-with-autogen-and-chatgpt/ba-p/13606422",
+      "displayLink": "community.sap.com",
+      "snippet": "Feb 16, 2024 ... I've decided to use chess as a first try of AutoGen with ChatGPT and together with a Stockfish chess engine API to play a chess match.",
+      "htmlSnippet": "Feb 16, 2024 <b>...</b> I&#39;ve decided to use chess as a first try of <b>AutoGen</b> with ChatGPT and together with a Stockfish chess engine API to play a chess match.",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs...autogen.../13606422",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs...<b>autogen</b>.../13606422",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-02-16T15:01:30.476Z",
+            "og:site_name": "SAP Community",
+            "author": "lars_gregori",
+            "og:title": "A Chess Game with AutoGen and ChatGPT",
+            "og:description": "The domain of artificial intelligence considers chess play as a conventional challenge. Therefore, I\u2019ve decided to use chess as a first try of AutoGen with ChatGPT and together with a Stockfish chess engine API to play a chess match. ChatGPT, developed by OpenAI, is an AI model that, while not speci...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/407116",
+            "article:tag": "AutoGen",
+            "article:modified_time": "2024-02-16T16:01:30+01:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "fdf4969b187c48b0a46f6b8521505e65",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/a-chess-game-with-autogen-and-chatgpt/ba-p/13606422"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "From Developer's Desk: SAP HANA Cloud Vector Engin... - SAP ...",
+      "htmlTitle": "From Developer&#39;s Desk: SAP HANA Cloud Vector Engin... - SAP ...",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/from-developer-s-desk-sap-hana-cloud-vector-engine/ba-p/13589792",
+      "displayLink": "community.sap.com",
+      "snippet": "Feb 9, 2024 ... Langchain Link-Up: Q: How compatible is the SAP HANA Cloud Vector Engine with Langchain, and what opportunities does it unlock for the development community?",
+      "htmlSnippet": "Feb 9, 2024 <b>...</b> <b>Langchain</b> Link-Up: Q: How compatible is the SAP HANA Cloud Vector Engine with <b>Langchain</b>, and what opportunities does it unlock for the development community?",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs-by...s.../13589792",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs-by...s.../13589792",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-02-09T20:21:29.733Z",
+            "og:site_name": "SAP Community",
+            "author": "shabana",
+            "og:title": "From Developer's Desk: SAP HANA Cloud Vector Engine",
+            "og:description": "In the previous blog, the upcoming SAP HANA Cloud Vector Engine was explored, discussing its potential use cases and its role in SAP's Gen AI strategy. In this blog, we will dive deeper into this new addition from a technical perspective. I am happy to share with you all an interview featuring Mathi...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/38259",
+            "article:tag": "Expert Insights\u200b",
+            "article:modified_time": "2024-03-15T23:33:28+01:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "de0af4efa2d14497b4713f369ea1f880",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/from-developer-s-desk-sap-hana-cloud-vector-engine/ba-p/13589792"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Python RAG sample for beginners using SAP HANA Clo... - SAP ...",
+      "htmlTitle": "Python RAG sample for beginners using SAP HANA Clo... - SAP ...",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/python-rag-sample-for-beginners-using-sap-hana-cloud-and-sap-ai-core/ba-p/13678902",
+      "displayLink": "community.sap.com",
+      "snippet": "Apr 23, 2024 ... langchain.openai import ChatOpenAI from hana_ml import ConnectionContext from hana_ml.dataframe import create_dataframe_from_pandas from langchain.prompts\u00a0...",
+      "htmlSnippet": "Apr 23, 2024 <b>...</b> <b>langchain</b>.openai import ChatOpenAI from hana_ml import ConnectionContext from hana_ml.dataframe import create_dataframe_from_pandas from <b>langchain</b>.prompts&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs.../13678902",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs.../13678902",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-04-23T05:59:56.392Z",
+            "og:site_name": "SAP Community",
+            "author": "Fukuhara",
+            "og:title": "Python RAG sample for beginners using SAP HANA Cloud and SAP AI Core",
+            "og:description": "I am crafting this blog to deliver an illustrative example of implementing Python RAG using the SAP HANA Cloud Vector Engine, SAP AI Core, and Python on Google Colab.  The contents is based on an official tutorial \"Retrieval Augmented Generation using generative-ai-hub-sdk and HANA vector search\" wi...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/44116",
+            "article:tag": "Expert Insights\u200b",
+            "article:modified_time": "2024-05-29T02:03:59+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "e8323af7dd5742e69a1482df9cea3192",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/python-rag-sample-for-beginners-using-sap-hana-cloud-and-sap-ai-core/ba-p/13678902"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "How SAP's Generative AI Hub facilitates embedded, ... - SAP ...",
+      "htmlTitle": "How SAP&#39;s Generative AI Hub facilitates embedded, ... - SAP ...",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/how-sap-s-generative-ai-hub-facilitates-embedded-trustworthy-and-reliable/ba-p/13596153",
+      "displayLink": "community.sap.com",
+      "snippet": "Feb 7, 2024 ... The generative AI hub is designed to work seamlessly with LangChain and similar libraries. Consider an application that would like to utilize a database of\u00a0...",
+      "htmlSnippet": "Feb 7, 2024 <b>...</b> The generative AI hub is designed to work seamlessly with <b>LangChain</b> and similar libraries. Consider an application that would like to utilize a database of&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13596153",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13596153",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-02-07T09:40:16.480Z",
+            "og:site_name": "SAP Community",
+            "author": "andreas_roth",
+            "og:title": "How SAP\u2019s Generative AI Hub facilitates embedded, trustworthy, and reliable AI",
+            "og:description": "This blog\u00a0post is part of a series that dives into various aspects of SAP\u2019s approach to generative AI, and its technical underpinnings. Read the first blog post of the series.  \u00a0 Introduction In our previous blog post, we discussed how SAP's comprehensive architecture components underpin business AI...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/217337",
+            "article:tag": "Generative AI",
+            "article:modified_time": "2024-12-24T18:53:19+01:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "4ec8e470f6444dcb93598b92277ee6b4",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/how-sap-s-generative-ai-hub-facilitates-embedded-trustworthy-and-reliable/ba-p/13596153"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Augmenting SAP BTP Use Cases with AI Foundation: A... - SAP ...",
+      "htmlTitle": "Augmenting SAP BTP Use Cases with AI Foundation: A... - SAP ...",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/augmenting-sap-btp-use-cases-with-ai-foundation-a-deep-dive-into-the/ba-p/13645289",
+      "displayLink": "community.sap.com",
+      "snippet": "Mar 25, 2024 ... Langchain can be used in combination with SAP tools for Generative AI, we will talk about it later in this blog. Overview on SAP's Generative AI Hub. Artificial\u00a0...",
+      "htmlSnippet": "Mar 25, 2024 <b>...</b> <b>Langchain</b> can be used in combination with SAP tools for Generative AI, we will talk about it later in this blog. Overview on SAP&#39;s Generative AI Hub. Artificial&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs...a.../13645289",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs...a.../13645289",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEmWlhXqypPlwxSlOcIDUt8kWi0kRYJUoV0AwIjf_HvmIoqnOELJ5oH4kv&s",
+            "width": "259",
+            "height": "194"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://i.ytimg.com/vi/1hk0E6Lsejs/hqdefault.jpg",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-03-25T14:08:29.967Z",
+            "og:site_name": "SAP Community",
+            "author": "Trinidad",
+            "og:title": "Augmenting SAP BTP Use Cases with AI Foundation: A Deep Dive into the Generative AI Hub",
+            "og:description": "\u2003Authors: Alice Magnani, Cesare Calabria, Jacob Tan, Mostafa Sharaf, Trinidad Martinez. \u00a0 Generative AI is accelerating in the industry, with a McKinsey report stating that Generative AI could add between $2.6 trillion to $4.4 trillion in incremental value to the global economy annually. Companies g...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/3013",
+            "article:tag": "Expert Insights\u200b",
+            "article:modified_time": "2024-08-24T19:45:53+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "3fa339211ada405d98e26bf8ec3d9ee3",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/augmenting-sap-btp-use-cases-with-ai-foundation-a-deep-dive-into-the/ba-p/13645289"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://i.ytimg.com/vi/1hk0E6Lsejs/hqdefault.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "SAP HANA Cloud Vector Engine: Quick FAQ Reference - SAP ...",
+      "htmlTitle": "SAP HANA Cloud Vector Engine: Quick FAQ Reference - SAP ...",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/sap-hana-cloud-vector-engine-quick-faq-reference/ba-p/13675212",
+      "displayLink": "community.sap.com",
+      "snippet": "Apr 18, 2024 ... This integration enables seamless synergy between the vector engine and Langchain, allowing developers to leverage the power of both technologies for innovative\u00a0...",
+      "htmlSnippet": "Apr 18, 2024 <b>...</b> This integration enables seamless synergy between the vector engine and <b>Langchain</b>, allowing developers to leverage the power of both technologies for innovative&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs-by...p/13675212",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs-by...p/13675212",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-04-18T21:07:59.993Z",
+            "og:site_name": "SAP Community",
+            "author": "shabana",
+            "og:title": "SAP HANA Cloud Vector Engine: Quick FAQ Reference",
+            "og:description": "SAP HANA Cloud is SAP\u2019s flagship database delivered as a service from the cloud as part of the Business Technology Platform (BTP). As of today, SAP HANA Cloud is the second most consumed service within BTP and growing at an increasing rate as SAP, customer, and partner engineering teams are building...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/38259",
+            "article:tag": "CAP",
+            "article:modified_time": "2024-10-23T17:51:31+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "de0af4efa2d14497b4713f369ea1f880",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/sap-hana-cloud-vector-engine-quick-faq-reference/ba-p/13675212"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Using Ragas with AI core + other metrics to evalua... - SAP Community",
+      "htmlTitle": "Using Ragas with AI core + other metrics to evalua... - SAP Community",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/using-ragas-with-ai-core-other-metrics-to-evaluate-llms/ba-p/13709830",
+      "displayLink": "community.sap.com",
+      "snippet": "Jun 13, 2024 ... langchain.init_models import init_llm from gen_ai_hub.proxy.langchain.init_models import init_embedding_model from datasets import Dataset import pandas as\u00a0...",
+      "htmlSnippet": "Jun 13, 2024 <b>...</b> <b>langchain</b>.init_models import init_llm from gen_ai_hub.proxy.<b>langchain</b>.init_models import init_embedding_model from datasets import Dataset import pandas as&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13709830",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs-by.../13709830",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-06-12T23:24:38.369Z",
+            "og:site_name": "SAP Community",
+            "author": "jimmyhenrydouglas",
+            "og:title": "Using Ragas with AI core + other metrics to evaluate LLMs",
+            "og:description": "Challenges: LLMs must be evaluated for accuracy before they are deployed. It is difficult to qualify the accuracy simply by observation, especially for complicated tasks involving Retrieval Augmented Generation or translation/summarization. These metrics discussed in this blog post provide quantitat...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/878425",
+            "article:tag": "Technology Updates\u200b",
+            "article:modified_time": "2024-06-13T01:24:38+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "5d488f4325ed47bdb81447876f12cacb",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/using-ragas-with-ai-core-other-metrics-to-evaluate-llms/ba-p/13709830"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Harnessing the Power of SAP HANA Cloud Vector Engine for ...",
+      "htmlTitle": "Harnessing the Power of SAP HANA Cloud Vector Engine for ...",
+      "link": "https://community.sap.com/t5/technology-blogs-by-sap/harnessing-the-power-of-sap-hana-cloud-vector-engine-for-context-aware-llm/ba-p/13664710",
+      "displayLink": "community.sap.com",
+      "snippet": "Apr 14, 2024 ... hdbcli on PyPI: Installation and usage of a Python client for SAP HANA to connect to and manipulate data in a SAP HANA database; Langchain Data Connection -\u00a0...",
+      "htmlSnippet": "Apr 14, 2024 <b>...</b> hdbcli on PyPI: Installation and usage of a Python client for SAP HANA to connect to and manipulate data in a SAP HANA database; <b>Langchain</b> Data Connection -&nbsp;...",
+      "formattedUrl": "https://community.sap.com/t5/technology-blogs.../13664710",
+      "htmlFormattedUrl": "https://community.sap.com/t5/technology-blogs.../13664710",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgXMJaFTtfgfLaRdazZAr3PagFHNvcO1fsr1DPumahV376EoXhevWxjR7C&s",
+            "width": "200",
+            "height": "200"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png",
+            "og:type": "article",
+            "article:section": "Technology Blogs by SAP",
+            "article:published_time": "2024-04-14T13:14:52.302Z",
+            "og:site_name": "SAP Community",
+            "author": "rishabhdhakarwal",
+            "og:title": "Harnessing the Power of SAP HANA Cloud Vector Engine for Context-Aware LLM Architecture",
+            "og:description": "Introduction In the rapidly evolving world of business, the ability to leverage advanced technologies to extract meaningful insights from data is paramount. One such technology that has been making waves is the Language Model (LLM), known for its ability to understand, generate, and augment human la...",
+            "article:author": "https://community.sap.com/t5/user/viewprofilepage/user-id/698059",
+            "article:tag": "chatbot",
+            "article:modified_time": "2024-04-30T11:57:14+02:00",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+            "author_id": "380aa7a5c64f4d6ab8cd3fe28c9859cc",
+            "og:url": "https://community.sap.com/t5/technology-blogs-by-sap/harnessing-the-power-of-sap-hana-cloud-vector-engine-for-context-aware-llm/ba-p/13664710"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://groups.community.sap.com/html/assets/SAP_R_grad_200x200.png"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+Ces catégories sont pris de l'article : https://arxiv.org/abs/2410.09012
+Model deployment & operation:
+  - Model deployment on cloud
+  - Model serving & scaling
+  - Model monitoring
+  - Model compression
+  - Model deployment on local
+
+System architecture & orchestration:
+  - Model & prompt chaining
+  - Workflow orchestration
+  - Building AI agents
+  - Development platform & studio
+  - Implementing guardrails
+
+Data management:
+  - RAG integration
+  - Specialized databases
+  - Dataset cleaning & preparation
+  - Dataset collection
+  - Feature engineering
+  - Dataset labelling
+
+Model customization:
+  - General fine-tuning
+  - LoRA
+  - RLHF
+
+Evaluation & quality assurance:
+  - Model evaluation
+  - Model safety & compliance
+  - Model risk & trust
+  - Testing strategies
+  - Model fairness & bias
+  - Model explainability
+
+Prompt construction:
+  - Prompt engineering
+  - Automated prompt generation
+
+Requirements engineering

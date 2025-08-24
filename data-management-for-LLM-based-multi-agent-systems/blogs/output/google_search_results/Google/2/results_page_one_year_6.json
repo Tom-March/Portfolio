@@ -1,0 +1,617 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 41,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 51,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 61,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.237656,
+    "formattedSearchTime": "0.24",
+    "totalResults": "210",
+    "formattedTotalResults": "210"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Google Cloud operational database enhancements for AI | Google ...",
+      "htmlTitle": "Google Cloud operational database enhancements for AI | Google ...",
+      "link": "https://cloud.google.com/blog/products/databases/google-cloud-operational-database-enhancements-for-ai",
+      "displayLink": "cloud.google.com",
+      "snippet": "Aug 1, 2024 ... ... LangChain. But we've also heard from customers that in order to build intelligent AI applications, they want to reason about knowledge \u2014 not just the data\u00a0...",
+      "htmlSnippet": "Aug 1, 2024 <b>...</b> ... <b>LangChain</b>. But we&#39;ve also heard from customers that in order to build intelligent AI applications, they want to reason about knowledge \u2014 not just the data&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../google-cloud-operational-database-enhanceme...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../google-cloud-operational-database-enhanceme...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Google Cloud operational database enhancements for AI",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/google-cloud-operational-database-enhancements-for-ai",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "New for Google Cloud database are Spanner Graph, vector search, and advanced full-text search, Bigtable SQL and Bigtable distributed counters.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Andi Gutmans",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-08-01 22:08:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Google Cloud operational database enhancements for AI | Google Cloud Blog",
+            "og:title": "Google Cloud operational database enhancements for AI | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-08-01 22:08:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "New for Google Cloud database are Spanner Graph, vector search, and advanced full-text search, Bigtable SQL and Bigtable distributed counters.",
+            "track-metadata-page_post_author_role": "GM & VP of Engineering, Databases",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/google-cloud-operational-database-enhancements-for-ai"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Introducing Cloud Run volume mounts | Google Cloud Blog",
+      "htmlTitle": "Introducing Cloud Run volume mounts | Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/serverless/introducing-cloud-run-volume-mounts",
+      "displayLink": "cloud.google.com",
+      "snippet": "Mar 22, 2024 ... If you have your Langchain application deployed on Cloud Run, you may need a vector database, like ChromaDB. Because the indexed documents are constantly\u00a0...",
+      "htmlSnippet": "Mar 22, 2024 <b>...</b> If you have your <b>Langchain</b> application deployed on Cloud Run, you may need a vector database, like ChromaDB. Because the indexed documents are constantly&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/blog/.../introducing-cloud-run-volume-mounts",
+      "htmlFormattedUrl": "https://cloud.google.com/blog/.../introducing-cloud-run-volume-mounts",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4BHX72m9j0f36s66i5FPi3EYSVcHjyB6xjKZRtPqK-ZjUetVB2Pdb-Pwg&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/31_-_Serverless_jUYyB2k.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Introducing Cloud Run volume mounts",
+            "twitter:url": "https://cloud.google.com/blog/products/serverless/introducing-cloud-run-volume-mounts",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Cloud Run volume mounts lets you mount a Cloud Storage bucket or NFS share to your Cloud Run service or job.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/31_-_Serverless_jUYyB2k.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Christoph Stanger",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-03-22 23:03:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Introducing Cloud Run volume mounts | Google Cloud Blog",
+            "og:title": "Introducing Cloud Run volume mounts | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-03-22 23:03:00",
+            "track-metadata-page_post_labels": "Serverless",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Cloud Run volume mounts lets you mount a Cloud Storage bucket or NFS share to your Cloud Run service or job.",
+            "track-metadata-page_post_author_role": "Strategic Cloud Engineer",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/serverless/introducing-cloud-run-volume-mounts"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/31_-_Serverless_jUYyB2k.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "BigQuery vector search now in preview. | Google Cloud Blog",
+      "htmlTitle": "BigQuery vector search now in preview. | Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/data-analytics/introducing-new-vector-search-capabilities-in-bigquery",
+      "displayLink": "cloud.google.com",
+      "snippet": "Feb 15, 2024 ... The LangChain implementation simplifies Python-based integrations with other open-source and third-party frameworks. The VECTOR_SEARCH function is optimized\u00a0...",
+      "htmlSnippet": "Feb 15, 2024 <b>...</b> The <b>LangChain</b> implementation simplifies Python-based integrations with other open-source and third-party frameworks. The VECTOR_SEARCH function is optimized&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../introducing-new-vector-search-capabilities-in-b...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../introducing-new-vector-search-capabilities-in-b...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp79zjTJbBSrldBJeWud4VYTto41XBRNaq990NyrR-EThPf9j9u9B1GA6q&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/09_-_Data_Analytics_tFH57V6.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "BigQuery vector search now in preview.",
+            "twitter:url": "https://cloud.google.com/blog/products/data-analytics/introducing-new-vector-search-capabilities-in-bigquery",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Vector search in BigQuery, or approximate nearest-neighbor search, enables AI use cases like semantic search, similarity detection, and RAG with LLMs.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/09_-_Data_Analytics_tFH57V6.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Omid Fatemieh",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-02-15 01:02:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "BigQuery vector search now in preview. | Google Cloud Blog",
+            "og:title": "BigQuery vector search now in preview. | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-02-15 01:02:00",
+            "track-metadata-page_post_labels": "Data Analytics",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Vector search in BigQuery, or approximate nearest-neighbor search, enables AI use cases like semantic search, similarity detection, and RAG with LLMs.",
+            "track-metadata-page_post_author_role": "Engineering Lead, Google Cloud",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/data-analytics/introducing-new-vector-search-capabilities-in-bigquery"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/09_-_Data_Analytics_tFH57V6.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Llama 3.1 on Vertex AI | Google Cloud Blog",
+      "htmlTitle": "Llama 3.1 on Vertex AI | Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/llama-3-1-on-vertex-ai",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jul 23, 2024 ... Craft intelligent agents: Create and orchestrate agents powered by Llama 3.1, using Vertex AI's comprehensive set of tools, including LangChain on Vertex AI.",
+      "htmlSnippet": "Jul 23, 2024 <b>...</b> Craft intelligent agents: Create and orchestrate agents powered by Llama 3.1, using Vertex AI&#39;s comprehensive set of tools, including <b>LangChain</b> on Vertex AI.",
+      "formattedUrl": "https://cloud.google.com/blog/products/ai-machine.../llama-3-1-on-vertex-a...",
+      "htmlFormattedUrl": "https://cloud.google.com/blog/products/ai-machine.../llama-3-1-on-vertex-a...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrExAE3YfdJ6B1Uwg5wKAuIKaXBHUMsmfF_gHOobCcHvWeGuifNAVupgY&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Llama 3.1 on Vertex AI",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/llama-3-1-on-vertex-ai",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Meta's Llama 3.1 family of models, including a new 405B model, is now available on Vertex AI. Try Llama 3.1 on Google Cloud today.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Warren Barkley",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-07-23 22:07:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Llama 3.1 on Vertex AI | Google Cloud Blog",
+            "og:title": "Llama 3.1 on Vertex AI | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-07-23 22:07:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Meta's Llama 3.1 family of models, including a new 405B model, is now available on Vertex AI. Try Llama 3.1 on Google Cloud today.",
+            "track-metadata-page_post_author_role": "Sr. Director, Product Management, Vertex",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/llama-3-1-on-vertex-ai"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "How Formula E uses Google Cloud generative AI | Google Cloud Blog",
+      "htmlTitle": "How Formula E uses Google Cloud generative AI | Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/how-formula-e-uses-google-cloud-generative-ai",
+      "displayLink": "cloud.google.com",
+      "snippet": "Oct 11, 2023 ... By using Langchain with Google's PaLM 2 API for text available in Vertex AI , the backend service can first identify the sorts of questions that would require\u00a0...",
+      "htmlSnippet": "Oct 11, 2023 <b>...</b> By using <b>Langchain</b> with Google&#39;s PaLM 2 API for text available in Vertex AI , the backend service can first identify the sorts of questions that would require&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../how-formula-e-uses-google-cloud-generative-a...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../how-formula-e-uses-google-cloud-generative-a...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmV72lp50aTSFVHyhotmQMzsxHO154ZWvF7PvngjHSuffhqKA9bZw4iVA&s",
+            "width": "320",
+            "height": "158"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GCN23_GE_BlogHeader_2436x1200_9.max-2500x2500.png",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "How Formula E uses Google Cloud generative AI",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/how-formula-e-uses-google-cloud-generative-ai",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Formula E combined race and car telemetry data with gen AI to provide a conversational interface for drivers and fans to ask wide-ranging questions.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GCN23_GE_BlogHeader_2436x1200_9.max-2500x2500.png",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Sam Weeks",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2023-10-11 15:10:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "How Formula E uses Google Cloud generative AI | Google Cloud Blog",
+            "og:title": "How Formula E uses Google Cloud generative AI | Google Cloud Blog",
+            "track-metadata-page_last_published": "2023-10-11 15:10:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Formula E combined race and car telemetry data with gen AI to provide a conversational interface for drivers and fans to ask wide-ranging questions.",
+            "track-metadata-page_post_author_role": "AI/ML Customer Engineer",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/how-formula-e-uses-google-cloud-generative-ai"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GCN23_GE_BlogHeader_2436x1200_9.max-2500x2500.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Rapidly build an application in Gradio power by a Generative AI ...",
+      "htmlTitle": "Rapidly build an application in Gradio power by a Generative AI ...",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/rapidly-build-an-application-in-gradio-power-by-a-generative-ai-agent",
+      "displayLink": "cloud.google.com",
+      "snippet": "Oct 16, 2023 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read \u00b7 https://storage.googleapis.com/gweb-cloudblog-publish/. AI\u00a0...",
+      "htmlSnippet": "Oct 16, 2023 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read &middot; https://storage.googleapis.com/gweb-cloudblog-publish/. AI&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../rapidly-build-an-application-in-gradio-power-b...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../rapidly-build-an-application-in-gradio-power-b...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrExAE3YfdJ6B1Uwg5wKAuIKaXBHUMsmfF_gHOobCcHvWeGuifNAVupgY&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Rapidly build an application in Gradio power by a Generative AI Agent",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/rapidly-build-an-application-in-gradio-power-by-a-generative-ai-agent",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Carolina Hernandez",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2023-10-16 23:10:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Rapidly build an application in Gradio power by a Generative AI Agent | Google Cloud Blog",
+            "og:title": "Rapidly build an application in Gradio power by a Generative AI Agent | Google Cloud Blog",
+            "track-metadata-page_last_published": "2023-10-16 23:10:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "track-metadata-page_post_author_role": "Cloud Solution Architect, Google",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/rapidly-build-an-application-in-gradio-power-by-a-generative-ai-agent"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Spanner now supports Approximate Nearest Neighbor (ANN ...",
+      "htmlTitle": "Spanner now supports Approximate Nearest Neighbor (ANN ...",
+      "link": "https://cloud.google.com/blog/products/databases/spanner-now-supports-approximate-nearest-neighbor-search",
+      "displayLink": "cloud.google.com",
+      "snippet": "Aug 8, 2024 ... Spanner's AI ecosystem integrations including LangChain and the open ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath\u00a0...",
+      "htmlSnippet": "Aug 8, 2024 <b>...</b> Spanner&#39;s AI ecosystem integrations including <b>LangChain</b> and the open ... Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../spanner-now-supports-approximate-nearest-nei...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../spanner-now-supports-approximate-nearest-nei...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Spanner now supports Approximate Nearest Neighbor (ANN) search",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/spanner-now-supports-approximate-nearest-neighbor-search",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "ANN vector search in Spanner offers fast, high-recall search across datasets of any size, operational simplicity, and transactional consistency.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Zhiyan Liu",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-08-08 23:08:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Spanner now supports Approximate Nearest Neighbor (ANN) search | Google Cloud Blog",
+            "og:title": "Spanner now supports Approximate Nearest Neighbor (ANN) search | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-08-08 23:08:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "ANN vector search in Spanner offers fast, high-recall search across datasets of any size, operational simplicity, and transactional consistency.",
+            "track-metadata-page_post_author_role": "Software Engineer",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/spanner-now-supports-approximate-nearest-neighbor-search"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "STS \ubc0f Retrieval \uc0ac\uc6a9 \uc0ac\ub840\uc5d0 \ud55c\uad6d\uc5b4 \uc784\ubca0\ub529 \ubaa8\ub378 \ud65c\uc6a9\ud558\uae30 | Google ...",
+      "htmlTitle": "STS \ubc0f Retrieval \uc0ac\uc6a9 \uc0ac\ub840\uc5d0 \ud55c\uad6d\uc5b4 \uc784\ubca0\ub529 \ubaa8\ub378 \ud65c\uc6a9\ud558\uae30 | Google ...",
+      "link": "https://cloud.google.com/blog/ko/products/ai-machine-learning/sts-retrieval-embeddings-usecase",
+      "displayLink": "cloud.google.com",
+      "snippet": "Apr 11, 2024 ... \ubcf8 \ub2e8\uacc4\ub294 LangChain Google Vertex AI PaLM \uc5d0 rate_limit\uc744 \ucd94\uac00\ud55c Embedding \ubaa8\ub378\uc744 \ud65c\uc6a9\ud558\uc5ec \ub73b\ud480\uc774\ub97c \ubca1\ud130\ud654\ud55c \ub4a4, Vector Search\uc5d0 \uc801\uc7ac\ud558\ub294 \uacfc\uc815\uc785\ub2c8\ub2e4. Vector\u00a0...",
+      "htmlSnippet": "Apr 11, 2024 <b>...</b> \ubcf8 \ub2e8\uacc4\ub294 <b>LangChain</b> Google Vertex AI PaLM \uc5d0 rate_limit\uc744 \ucd94\uac00\ud55c Embedding \ubaa8\ub378\uc744 \ud65c\uc6a9\ud558\uc5ec \ub73b\ud480\uc774\ub97c \ubca1\ud130\ud654\ud55c \ub4a4, Vector Search\uc5d0 \uc801\uc7ac\ud558\ub294 \uacfc\uc815\uc785\ub2c8\ub2e4. Vector&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/blog/ko/.../ai.../sts-retrieval-embeddings-usecase",
+      "htmlFormattedUrl": "https://cloud.google.com/blog/ko/.../ai.../sts-retrieval-embeddings-usecase",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrExAE3YfdJ6B1Uwg5wKAuIKaXBHUMsmfF_gHOobCcHvWeGuifNAVupgY&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud \ube14\ub85c\uadf8",
+            "track-metadata-page_post_title": "STS \ubc0f Retrieval \uc0ac\uc6a9 \uc0ac\ub840\uc5d0 \ud55c\uad6d\uc5b4 \uc784\ubca0\ub529 \ubaa8\ub378 \ud65c\uc6a9\ud558\uae30 | Google Cloud \ube14\ub85c\uadf8",
+            "twitter:url": "https://cloud.google.com/blog/ko/products/ai-machine-learning/sts-retrieval-embeddings-usecase",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Embeddings, Text Embeddings, AI/ML, GenAI, LLM, STS, Retrieval, \uc784\ubca0\ub529, \ud14d\uc2a4\ud2b8 \uc784\ubca0\ub529, \ud55c\uad6d\uc5b4,",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "David (Taebeom) Kim",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-04-11 08:04:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "STS \ubc0f Retrieval \uc0ac\uc6a9 \uc0ac\ub840\uc5d0 \ud55c\uad6d\uc5b4 \uc784\ubca0\ub529 \ubaa8\ub378 \ud65c\uc6a9\ud558\uae30 | Google Cloud \ube14\ub85c\uadf8",
+            "og:title": "STS \ubc0f Retrieval \uc0ac\uc6a9 \uc0ac\ub840\uc5d0 \ud55c\uad6d\uc5b4 \uc784\ubca0\ub529 \ubaa8\ub378 \ud65c\uc6a9\ud558\uae30 | Google Cloud \ube14\ub85c\uadf8",
+            "track-metadata-page_last_published": "2024-04-11 08:04:00",
+            "track-metadata-page_post_labels": "AI \ubc0f \uba38\uc2e0\ub7ec\ub2dd",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Embeddings, Text Embeddings, AI/ML, GenAI, LLM, STS, Retrieval, \uc784\ubca0\ub529, \ud14d\uc2a4\ud2b8 \uc784\ubca0\ub529, \ud55c\uad6d\uc5b4,",
+            "track-metadata-page_post_author_role": "AI Consultant",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/ko/products/ai-machine-learning/sts-retrieval-embeddings-usecase"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Elevating software development with Duet AI and strategic partners ...",
+      "htmlTitle": "Elevating software development with Duet AI and strategic partners ...",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/elevating-software-development-with-duet-ai-and-strategic-partners",
+      "displayLink": "cloud.google.com",
+      "snippet": "Dec 13, 2023 ... LangChain helps developers build context-aware reasoning applications through its popular developer framework. With Duet AI, developers will be able to use\u00a0...",
+      "htmlSnippet": "Dec 13, 2023 <b>...</b> <b>LangChain</b> helps developers build context-aware reasoning applications through its popular developer framework. With Duet AI, developers will be able to use&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../elevating-software-development-with-duet-ai-a...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../elevating-software-development-with-duet-ai-a...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMBXg_VTEFCKUWqsND936TwIann27PAxA0SpGJpRFmyBOBGIFg4h4Raa-K&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Enhancing_Duet_AI_for_Developers.max-2500x2500.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Elevating software development with Duet AI and strategic partners",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/elevating-software-development-with-duet-ai-and-strategic-partners",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Google Cloud announces Duet AI for Developers, an AI-powered tool that enhances the software development lifecycle for DevOps, SRE, and IT teams.  Duet AI offers the largest ecosystem of development assistant partners in the industry.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Enhancing_Duet_AI_for_Developers.max-2500x2500.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Gabe Monroy",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2023-12-13 23:12:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Elevating software development with Duet AI and strategic partners | Google Cloud Blog",
+            "og:title": "Elevating software development with Duet AI and strategic partners | Google Cloud Blog",
+            "track-metadata-page_last_published": "2023-12-13 23:12:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Google Cloud announces Duet AI for Developers, an AI-powered tool that enhances the software development lifecycle for DevOps, SRE, and IT teams.  Duet AI offers the largest ecosystem of development assistant partners in the industry.",
+            "track-metadata-page_post_author_role": "VP & GM Cloud Runtimes",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/elevating-software-development-with-duet-ai-and-strategic-partners"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Enhancing_Duet_AI_for_Developers.max-2500x2500.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Catalog your Cloud SQL data with Dataplex Catalog | Google Cloud ...",
+      "htmlTitle": "Catalog your Cloud SQL data with Dataplex Catalog | Google Cloud ...",
+      "link": "https://cloud.google.com/blog/products/databases/catalog-your-cloud-sql-data-with-dataplex-catalog/",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jul 30, 2024 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read \u00b7 https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Jul 30, 2024 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read &middot; https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../catalog-your-cloud-sql-data-with-dataplex-catal...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../catalog-your-cloud-sql-data-with-dataplex-catal...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Catalog your Cloud SQL data with Dataplex Catalog",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/catalog-your-cloud-sql-data-with-dataplex-catalog",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Catalog Cloud SQL data with Dataplex to gain insights into Cloud SQL resources, streamline data management, and accelerate data-driven initiatives.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Akash Gangil",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-07-30 23:07:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Catalog your Cloud SQL data with Dataplex Catalog | Google Cloud Blog",
+            "og:title": "Catalog your Cloud SQL data with Dataplex Catalog | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-07-30 23:07:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Catalog Cloud SQL data with Dataplex to gain insights into Cloud SQL resources, streamline data management, and accelerate data-driven initiatives.",
+            "track-metadata-page_post_author_role": "Engineering Manager",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/catalog-your-cloud-sql-data-with-dataplex-catalog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

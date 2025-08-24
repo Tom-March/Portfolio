@@ -1,0 +1,22 @@
+Keywords:
+- CrewAI ✅ 59					(first release on git november 2023)
+- Langchain ✅ 2359				(Octobre 2022)
+- Microsoft AutoGen/ AutoGen ✅ +-170		(11 september 2023)
+- Llama Index "llama-index’’  ✅ 411		(first time on GitHub January 2023)
+- Microsoft Semantic Kernel "semantic-kernel" ✅61 (release date 25 April 2023)
+- Dify ❌
+- Haystack ✅ (ensuite supprimer les données ayant comme tag « django-haystack »,car django-haystack est different de «haystack» ) (first release on git 2021)
+- EmbedChain ❌
+- SuperAGI ❌
+- AGIXT ❌
+- XAgent ❌
+- OpenAgents ❌ cependant "openai-agents" ✅4
+- AI Legion ❌
+- Agent Protocol ❌
+- Agents.js ❌
+- minions ❌
+- Smolagents ❌
+- Flowise ✅ 28		(release date 30 may 2023)
+- Pydantic AI ❌
+- Upsonic❌
+- MetaGPT❌

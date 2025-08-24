@@ -1,0 +1,757 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 31,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 41,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 51,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.237833,
+    "formattedSearchTime": "0.24",
+    "totalResults": "160",
+    "formattedTotalResults": "160"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Generate AI powered insights for Amazon Security Lake using ...",
+      "htmlTitle": "Generate AI powered insights for Amazon Security Lake using ...",
+      "link": "https://aws.amazon.com/blogs/security/generate-ai-powered-insights-for-amazon-security-lake-using-amazon-sagemaker-studio-and-amazon-bedrock/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Jan 16, 2024 ... The inferred schema enables the LLM to generate SQL queries in response to the questions being asked. LangChain uses SQLAlchemy, which is a Python SQL toolkit\u00a0...",
+      "htmlSnippet": "Jan 16, 2024 <b>...</b> The inferred schema enables the LLM to generate SQL queries in response to the questions being asked. <b>LangChain</b> uses SQLAlchemy, which is a Python SQL toolkit&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../generate-ai-powered-insights-for-amazon-securit...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../generate-ai-powered-insights-for-amazon-securit...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1GOsHJXgqldcTaApwmWBxTr78N1Ti2G5fbiGzNekkzWifg16oBab2Uac&s",
+            "width": "318",
+            "height": "159"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-01-16T15:00:29-07:00",
+            "noopener": "part 1",
+            "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2024/01/16/Generate-AI-powered-insights-social2-1260x630.jpg",
+            "keywords": "Amazon Security Lake, artificial intelligence, SageMaker, Security Blog",
+            "articleBody": "In part 1, we discussed how to use Amazon SageMaker Studio to analyze time-series data in Amazon Security Lake to identify critical areas and prioritize efforts to help increase your security...",
+            "name": "Generate AI powered insights for Amazon Security Lake using Amazon SageMaker Studio and Amazon Bedrock",
+            "inLanguage": "en-US",
+            "noreferrer": "contact AWS Support",
+            "tag": "Amazon Security Lake",
+            "headline": "Generate AI powered insights for Amazon Security Lake using Amazon SageMaker Studio and Amazon Bedrock",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/security/generate-ai-powered-insights-for-amazon-security-lake-using-amazon-sagemaker-studio-and-amazon-bedrock/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2024/01/16/Generate-AI-powered-insights-social2-1260x630.jpg",
+            "og:image:width": "1260",
+            "article:published_time": "2024-01-16T15:00:29-07:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In part 1, we discussed how to use Amazon SageMaker Studio to analyze time-series data in Amazon Security Lake to identify critical areas and prioritize efforts to help increase your security posture. Security Lake provides additional visibility into your environment by consolidating and normalizing security data from both AWS and non-AWS sources. Security teams can [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2024/01/16/Generate-AI-powered-insights-social2-1260x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-07-22T13:46:54-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2024/01/16/Generate-AI-powered-insights-social2-1260x630.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Generate AI powered insights for Amazon Security Lake using Amazon SageMaker Studio and Amazon Bedrock | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Generate AI powered insights for Amazon Security Lake using Amazon SageMaker Studio and Amazon Bedrock | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-07-22T13:46:54-07:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In part 1, we discussed how to use Amazon SageMaker Studio to analyze time-series data in Amazon Security Lake to identify critical areas and prioritize efforts to help increase your security posture. Security Lake provides additional visibility into your environment by consolidating and normalizing security data from both AWS and non-AWS sources. Security teams can [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/security/generate-ai-powered-insights-for-amazon-security-lake-using-amazon-sagemaker-studio-and-amazon-bedrock/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2024/01/16/Generate-AI-powered-insights-social2-1260x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "How Twilio generated SQL using Looker Modeling Language data ...",
+      "htmlTitle": "How Twilio generated SQL using Looker Modeling Language data ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-twilio-generated-sql-using-looker-modeling-language-data-with-amazon-bedrock/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Aug 8, 2024 ... Use FMs on Amazon Bedrock to generate accurate SQL queries based on the retrieved table and view information. Create a simple web application using LangChain\u00a0...",
+      "htmlSnippet": "Aug 8, 2024 <b>...</b> Use FMs on Amazon Bedrock to generate accurate SQL queries based on the retrieved table and view information. Create a simple web application using <b>LangChain</b>&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../how-twilio-generated-sql-using-looker-modelin...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../how-twilio-generated-sql-using-looker-modelin...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqQQlKw81xNdb00IVaTjbtpx3HenQeW6OOPEhLuYt12uu5_oQvfeXy2po&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-08-08T08:48:15-08:00",
+            "noopener": "Twilio\u2019s",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/08/08/how-twilio-generated-sql-using-looker-1123x630.jpg",
+            "keywords": "AI/ML, AWS Customer, Generative AI",
+            "articleBody": "This post is co-written with Aishwarya Gupta, Apurva Gawad, and Oliver Cody from Twilio. Today\u2019s leading companies trust Twilio\u2019s Customer Engagement Platform (CEP) to build direct, personalize...",
+            "name": "How Twilio generated SQL using Looker Modeling Language data with Amazon Bedrock",
+            "inLanguage": "en-US",
+            "tag": "AI/ML",
+            "headline": "How Twilio generated SQL using Looker Modeling Language data with Amazon Bedrock",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/how-twilio-generated-sql-using-looker-modeling-language-data-with-amazon-bedrock/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/08/08/how-twilio-generated-sql-using-looker-1123x630.jpg",
+            "og:image:width": "1123",
+            "article:published_time": "2024-08-08T08:48:15-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "As one of the largest AWS customers, Twilio engages with data, artificial intelligence (AI), and machine learning (ML) services to run their daily workloads. This post highlights how Twilio enabled natural language-driven data exploration of business intelligence (BI) data with RAG and Amazon Bedrock.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/08/08/how-twilio-generated-sql-using-looker-1123x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-08-08T08:48:15-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/08/08/how-twilio-generated-sql-using-looker-1123x630.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "How Twilio generated SQL using Looker Modeling Language data with Amazon Bedrock | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "How Twilio generated SQL using Looker Modeling Language data with Amazon Bedrock | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-08-08T08:48:15-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "As one of the largest AWS customers, Twilio engages with data, artificial intelligence (AI), and machine learning (ML) services to run their daily workloads. This post highlights how Twilio enabled natural language-driven data exploration of business intelligence (BI) data with RAG and Amazon Bedrock.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/how-twilio-generated-sql-using-looker-modeling-language-data-with-amazon-bedrock/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/08/08/how-twilio-generated-sql-using-looker-1123x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Diagram-as-code using generative AI to build a data model for ...",
+      "htmlTitle": "Diagram-as-code using generative AI to build a data model for ...",
+      "link": "https://aws.amazon.com/blogs/database/diagram-as-code-using-generative-ai-to-build-a-data-model-for-amazon-neptune/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 13, 2023 ... Query the test data using natural language queries. This is accomplished using the LLM augmented by Neptune using the LangChain library. We discuss how this\u00a0...",
+      "htmlSnippet": "Nov 13, 2023 <b>...</b> Query the test data using natural language queries. This is accomplished using the LLM augmented by Neptune using the <b>LangChain</b> library. We discuss how this&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../diagram-as-code-using-generative-ai-to-build-a-...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../diagram-as-code-using-generative-ai-to-build-a-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwSxtdkFiIsQFgeiMiDqBoN2QWAR15VfYD2oDzDHYtKEctHZNcZjymufu0&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-13T12:16:57-07:00",
+            "noopener": "Amazon Neptune",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2023/11/13/DBBLOG-3440-featured-images-1120x630.jpg",
+            "articleBody": "To be successful with a graph database\u2014such as Amazon Neptune, a managed graph database service\u2014you need a graph data model that captures the data you need and can answer your questions...",
+            "name": "Diagram-as-code using generative AI to build a data model for Amazon Neptune",
+            "inLanguage": "en-US",
+            "headline": "Diagram-as-code using generative AI to build a data model for Amazon Neptune",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/database/diagram-as-code-using-generative-ai-to-build-a-data-model-for-amazon-neptune/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2023/11/13/DBBLOG-3440-featured-images-1120x630.jpg",
+            "og:image:width": "1120",
+            "article:published_time": "2023-11-13T12:16:57-07:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "To be successful with a graph database\u2014such as Amazon Neptune, a managed graph database service\u2014you need a graph data model that captures the data you need and can answer your questions efficiently. Building that model is an iterative process. The earliest stage of the process, in which you are merely getting initial elements on paper [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2023/11/13/DBBLOG-3440-featured-images-1120x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-11-13T12:16:57-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2023/11/13/DBBLOG-3440-featured-images-1120x630.jpg",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "Diagram-as-code using generative AI to build a data model for Amazon Neptune | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Diagram-as-code using generative AI to build a data model for Amazon Neptune | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2023-11-13T12:16:57-07:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "To be successful with a graph database\u2014such as Amazon Neptune, a managed graph database service\u2014you need a graph data model that captures the data you need and can answer your questions efficiently. Building that model is an iterative process. The earliest stage of the process, in which you are merely getting initial elements on paper [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/database/diagram-as-code-using-generative-ai-to-build-a-data-model-for-amazon-neptune/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2023/11/13/DBBLOG-3440-featured-images-1120x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Evaluate large language models for quality and responsibility | AWS ...",
+      "htmlTitle": "Evaluate large language models for quality and responsibility | AWS ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/evaluate-large-language-models-for-quality-and-responsibility/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 30, 2023 ... You can also use it to evaluate LLMs hosted on 3rd party model-building platforms, such as ChatGPT, HuggingFace, and LangChain. This option allows customers\u00a0...",
+      "htmlSnippet": "Nov 30, 2023 <b>...</b> You can also use it to evaluate LLMs hosted on 3rd party model-building platforms, such as ChatGPT, HuggingFace, and <b>LangChain</b>. This option allows customers&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../evaluate-large-language-models-for-quality-and...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../evaluate-large-language-models-for-quality-and...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBHFDNSZMVPqil_BlQUNMaWMVMh-JMTGvX5HNNc5tnwvsHBa3KD4au_p5h&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-30T06:36:59-08:00",
+            "noopener": "have been well-publicized",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/30/featured-images-ML-15982-1120x630.jpg",
+            "articleBody": "The risks associated with generative AI have been well-publicized. Toxicity, bias, escaped PII, and hallucinations negatively impact an organization\u2019s reputation and damage customer trust....",
+            "name": "Evaluate large language models for quality and responsibility",
+            "inLanguage": "en-US",
+            "headline": "Evaluate large language models for quality and responsibility",
+            "articleSection": "Amazon SageMaker",
+            "url": "https://aws.amazon.com/blogs/machine-learning/evaluate-large-language-models-for-quality-and-responsibility/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/30/featured-images-ML-15982-1120x630.jpg",
+            "og:image:width": "1120",
+            "article:published_time": "2023-11-30T06:36:59-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "The risks associated with generative AI have been well-publicized. Toxicity, bias, escaped PII, and hallucinations negatively impact an organization\u2019s reputation and damage customer trust. Research shows that not only do risks for bias and toxicity transfer from pre-trained foundation models (FM) to task-specific generative AI services, but that tuning an FM for specific tasks, on [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/30/featured-images-ML-15982-1120x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-11-30T06:36:59-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/30/featured-images-ML-15982-1120x630.jpg",
+            "og:type": "article",
+            "article:section": "Amazon SageMaker",
+            "twitter:title": "Evaluate large language models for quality and responsibility | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Evaluate large language models for quality and responsibility | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2023-11-30T06:36:59-08:00",
+            "article:tag": "Amazon SageMaker",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "The risks associated with generative AI have been well-publicized. Toxicity, bias, escaped PII, and hallucinations negatively impact an organization\u2019s reputation and damage customer trust. Research shows that not only do risks for bias and toxicity transfer from pre-trained foundation models (FM) to task-specific generative AI services, but that tuning an FM for specific tasks, on [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/evaluate-large-language-models-for-quality-and-responsibility/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/30/featured-images-ML-15982-1120x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Personalize your generative AI applications with Amazon ...",
+      "htmlTitle": "Personalize your generative AI applications with Amazon ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/personalize-your-generative-ai-applications-with-amazon-sagemaker-feature-store/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Oct 6, 2023 ... Generative AI developers can use frameworks like LangChain, which offers modules for integrating with LLMs and orchestration tools for task management and\u00a0...",
+      "htmlSnippet": "Oct 6, 2023 <b>...</b> Generative AI developers can use frameworks like <b>LangChain</b>, which offers modules for integrating with LLMs and orchestration tools for task management and&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../personalize-your-generative-ai-applications-with...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../personalize-your-generative-ai-applications-with...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStJ_gD_1KPwv0d5V8nCvpqQK_JTUNuv68_IQorIEV0ERM2Qog-Fi-oJl5o&s",
+            "width": "308",
+            "height": "164"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-10-06T08:26:35-08:00",
+            "noopener": "Generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/21/LLMRecIllustration-1183x630.png",
+            "keywords": "AI/ML, feature store, Recommendation Engine",
+            "articleBody": "Large language models (LLMs) are revolutionizing fields like search engines, natural language processing (NLP), healthcare, robotics, and code generation. The applications also extend into...",
+            "name": "Personalize your generative AI applications with Amazon SageMaker Feature Store",
+            "inLanguage": "en-US",
+            "tag": "AI/ML",
+            "headline": "Personalize your generative AI applications with Amazon SageMaker Feature Store",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/personalize-your-generative-ai-applications-with-amazon-sagemaker-feature-store/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/21/LLMRecIllustration-1183x630.png",
+            "og:image:width": "1183",
+            "article:published_time": "2023-10-06T08:26:35-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In this post, we elucidate the simple yet powerful idea of combining user profiles and item attributes to generate personalized content recommendations using LLMs. As demonstrated throughout the post, these models hold immense potential in generating high-quality, context-aware input text, which leads to enhanced recommendations. To illustrate this, we guide you through the process of integrating a feature store (representing user profiles) with an LLM to generate these personalized recommendations.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/21/LLMRecIllustration-1183x630.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-02-05T09:51:19-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/21/LLMRecIllustration-1183x630.png",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "Personalize your generative AI applications with Amazon SageMaker Feature Store | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Personalize your generative AI applications with Amazon SageMaker Feature Store | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-02-05T09:51:19-08:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In this post, we elucidate the simple yet powerful idea of combining user profiles and item attributes to generate personalized content recommendations using LLMs. As demonstrated throughout the post, these models hold immense potential in generating high-quality, context-aware input text, which leads to enhanced recommendations. To illustrate this, we guide you through the process of integrating a feature store (representing user profiles) with an LLM to generate these personalized recommendations.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/personalize-your-generative-ai-applications-with-amazon-sagemaker-feature-store/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/21/LLMRecIllustration-1183x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "RAG architecture with Voyage AI embedding models on Amazon ...",
+      "htmlTitle": "RAG architecture with Voyage AI embedding models on Amazon ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/rag-architecture-with-voyage-ai-embedding-models-on-amazon-sagemaker-jumpstart-and-anthropic-claude-3-models/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "May 14, 2024 ... ... LangChain PyPDFLoader (which uses pypdf) and recursive character text splitter: from langchain_community.document_loaders import PyPDFLoader from\u00a0...",
+      "htmlSnippet": "May 14, 2024 <b>...</b> ... <b>LangChain</b> PyPDFLoader (which uses pypdf) and recursive character text splitter: from langchain_community.document_loaders import PyPDFLoader from&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../rag-architecture-with-voyage-ai-embedding-mo...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../rag-architecture-with-voyage-ai-embedding-mo...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkZaBm31bthSetQTS8VmyWZ41X6gAqpG6GOblQQeYa-eQgl6w9jZojyp0&s",
+            "width": "336",
+            "height": "150"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-05-14T11:29:57-08:00",
+            "noopener": "Amazon SageMaker Jumpstart",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/14/image003-2-1024x458-1.jpg",
+            "keywords": "Generative AI",
+            "articleBody": "This post is a guest post co-written with Tengyu Ma and Wen Phan from Voyage AI. Organizations today have access to vast amounts of data, much of it proprietary, which holds the potential to...",
+            "name": "RAG architecture with Voyage AI embedding models on Amazon SageMaker JumpStart and Anthropic Claude 3 models",
+            "inLanguage": "en-US",
+            "tag": "Generative AI",
+            "headline": "RAG architecture with Voyage AI embedding models on Amazon SageMaker JumpStart and Anthropic Claude 3 models",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/rag-architecture-with-voyage-ai-embedding-models-on-amazon-sagemaker-jumpstart-and-anthropic-claude-3-models/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/14/image003-2-1024x458-1.jpg",
+            "og:image:width": "1024",
+            "article:published_time": "2024-05-14T11:29:57-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In this post, we provide an overview of the state-of-the-art embedding models by Voyage AI and show a RAG implementation with Voyage AI\u2019s text embedding model on Amazon SageMaker Jumpstart, Anthropic\u2019s Claude 3 model on Amazon Bedrock, and Amazon OpenSearch Service. Voyage AI\u2019s embedding models are the preferred embedding models for Anthropic. In addition to general-purpose embedding models, Voyage AI offers domain-specific embedding models that are tuned to a particular domain.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/14/image003-2-1024x458-1.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-05-14T11:29:57-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/14/image003-2-1024x458-1.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "RAG architecture with Voyage AI embedding models on Amazon SageMaker JumpStart and Anthropic Claude 3 models | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "RAG architecture with Voyage AI embedding models on Amazon SageMaker JumpStart and Anthropic Claude 3 models | Amazon Web Services",
+            "og:image:height": "458",
+            "og:updated_time": "2024-05-14T11:29:57-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In this post, we provide an overview of the state-of-the-art embedding models by Voyage AI and show a RAG implementation with Voyage AI\u2019s text embedding model on Amazon SageMaker Jumpstart, Anthropic\u2019s Claude 3 model on Amazon Bedrock, and Amazon OpenSearch Service. Voyage AI\u2019s embedding models are the preferred embedding models for Anthropic. In addition to general-purpose embedding models, Voyage AI offers domain-specific embedding models that are tuned to a particular domain.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/rag-architecture-with-voyage-ai-embedding-models-on-amazon-sagemaker-jumpstart-and-anthropic-claude-3-models/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/14/image003-2-1024x458-1.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Advanced RAG patterns on Amazon SageMaker | AWS Machine ...",
+      "htmlTitle": "Advanced RAG patterns on Amazon SageMaker | AWS Machine ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/advanced-rag-patterns-on-amazon-sagemaker/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Mar 28, 2024 ... This post discusses RAG patterns to improve response accuracy using LangChain and tools such as the parent document retriever in addition to techniques like\u00a0...",
+      "htmlSnippet": "Mar 28, 2024 <b>...</b> This post discusses RAG patterns to improve response accuracy using <b>LangChain</b> and tools such as the parent document retriever in addition to techniques like&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../advanced-rag-patterns-on-amazon-sagemaker/",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../advanced-rag-patterns-on-amazon-sagemaker/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuTvJ0paS7O_hZRqPicK6JYuRokFJ0xV6_vGk-vXgLSGf_dcPzxFmbNB4&s",
+            "width": "317",
+            "height": "159"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-03-28T08:18:02-08:00",
+            "noopener": "generative AI",
+            "articleBody": "Today, customers of all industries\u2014whether it\u2019s financial services, healthcare and life sciences, travel and hospitality, media and entertainment, telecommunications, software as a service...",
+            "name": "Advanced RAG patterns on Amazon SageMaker",
+            "inLanguage": "en-US",
+            "headline": "Advanced RAG patterns on Amazon SageMaker",
+            "articleSection": "Amazon Machine Learning",
+            "url": "https://aws.amazon.com/blogs/machine-learning/advanced-rag-patterns-on-amazon-sagemaker/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png",
+            "og:image:width": "768",
+            "article:published_time": "2024-03-28T08:18:02-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Today, customers of all industries\u2014whether it\u2019s financial services, healthcare and life sciences, travel and hospitality, media and entertainment, telecommunications, software as a service (SaaS), and even proprietary model providers\u2014are using large language models (LLMs) to build applications like question and answering (QnA) chatbots, search engines, and knowledge bases. These generative AI applications are not only [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-03-28T08:18:02-08:00",
+            "og:type": "article",
+            "article:section": "Amazon Machine Learning",
+            "twitter:title": "Advanced RAG patterns on Amazon SageMaker | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Advanced RAG patterns on Amazon SageMaker | Amazon Web Services",
+            "og:image:height": "385",
+            "og:updated_time": "2024-03-28T08:18:02-08:00",
+            "article:tag": "Amazon Machine Learning",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Today, customers of all industries\u2014whether it\u2019s financial services, healthcare and life sciences, travel and hospitality, media and entertainment, telecommunications, software as a service (SaaS), and even proprietary model providers\u2014are using large language models (LLMs) to build applications like question and answering (QnA) chatbots, search engines, and knowledge bases. These generative AI applications are not only [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/advanced-rag-patterns-on-amazon-sagemaker/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/827bfc458708f0b442009c9c9836f7e4b65557fb/2020/06/03/Blog-Post_thumbnail.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Imperva optimizes SQL generation from natural language using ...",
+      "htmlTitle": "Imperva optimizes SQL generation from natural language using ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/imperva-optimizes-sql-generation-from-natural-language-using-amazon-bedrock/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Jun 20, 2024 ... ... easily. The following is an example code using the LangChain python library, which allows using different models and embeddings: import boto3 from\u00a0...",
+      "htmlSnippet": "Jun 20, 2024 <b>...</b> ... easily. The following is an example code using the <b>LangChain</b> python library, which allows using different models and embeddings: import boto3 from&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../imperva-optimizes-sql-generation-from-natural-l...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../imperva-optimizes-sql-generation-from-natural-l...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDnFBPebdhxZDKjOklfdtnANsYnwm8RX4Id-aMPuMahNm4pNfrrA4jAFCT&s",
+            "width": "291",
+            "height": "173"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-06-20T09:19:02-08:00",
+            "noopener": "Imperva",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/05/ML-16586-image004-1060x630.png",
+            "articleBody": "This is a guest post co-written with Ori Nakar from Imperva. Imperva Cloud WAF protects hundreds of thousands of websites against cyber threats and blocks billions of security events every...",
+            "name": "Imperva optimizes SQL generation from natural language using Amazon Bedrock",
+            "inLanguage": "en-US",
+            "headline": "Imperva optimizes SQL generation from natural language using Amazon Bedrock",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/imperva-optimizes-sql-generation-from-natural-language-using-amazon-bedrock/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/05/ML-16586-image004-1060x630.png",
+            "og:image:width": "1060",
+            "article:published_time": "2024-06-20T09:19:02-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "This is a guest post co-written with Ori Nakar from Imperva. Imperva Cloud WAF protects hundreds of thousands of websites against cyber threats and blocks billions of security events every day. Counters and insights based on security events are calculated daily and used by users from multiple departments. Millions of counters are added daily, together [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/05/ML-16586-image004-1060x630.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-06-20T09:19:02-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/05/ML-16586-image004-1060x630.png",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Imperva optimizes SQL generation from natural language using Amazon Bedrock | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Imperva optimizes SQL generation from natural language using Amazon Bedrock | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-06-20T09:19:02-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "This is a guest post co-written with Ori Nakar from Imperva. Imperva Cloud WAF protects hundreds of thousands of websites against cyber threats and blocks billions of security events every day. Counters and insights based on security events are calculated daily and used by users from multiple departments. Millions of counters are added daily, together [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/imperva-optimizes-sql-generation-from-natural-language-using-amazon-bedrock/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/05/ML-16586-image004-1060x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "AWS AI services enhanced with FM-powered capabilities | AWS ...",
+      "htmlTitle": "AWS AI services enhanced with FM-powered capabilities | AWS ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/aws-ai-services-enhanced-with-fm-powered-capabilities/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 27, 2023 ... ... LangChain ecosystem. \u201cWe are integrating generative AI with Amazon Personalize in order to deliver hyper-personalized experiences to our users. Amazon\u00a0...",
+      "htmlSnippet": "Nov 27, 2023 <b>...</b> ... <b>LangChain</b> ecosystem. \u201cWe are integrating generative AI with Amazon Personalize in order to deliver hyper-personalized experiences to our users. Amazon&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../aws-ai-services-enhanced-with-fm-powered-cap...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../aws-ai-services-enhanced-with-fm-powered-cap...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2RTQADsAwBjjIcVouAYCEZXz2DIHFrjvOxYsc2xst6s_u7O5LguWXmDk&s",
+            "width": "243",
+            "height": "207"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-27T08:03:39-08:00",
+            "noopener": "Amazon Transcribe",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/22/ML-15745-image003.jpg",
+            "articleBody": "Artificial intelligence (AI) continues to transform how we do business and serve our customers. AWS offers a range of pre-trained AI services that provide ready-to-use intelligence for your...",
+            "name": "AWS AI services enhanced with FM-powered capabilities",
+            "inLanguage": "en-US",
+            "headline": "AWS AI services enhanced with FM-powered capabilities",
+            "articleSection": "Amazon Machine Learning",
+            "url": "https://aws.amazon.com/blogs/machine-learning/aws-ai-services-enhanced-with-fm-powered-capabilities/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/22/ML-15745-image003.jpg",
+            "og:image:width": "594",
+            "article:published_time": "2023-11-27T08:03:39-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Artificial intelligence (AI) continues to transform how we do business and serve our customers. AWS offers a range of pre-trained AI services that provide ready-to-use intelligence for your applications. In this post, we explore the new AI service capabilities and how they are enhanced using foundation models (FMs). We focus on the following major updates [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/22/ML-15745-image003.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-11-27T08:03:39-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/22/ML-15745-image003.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Machine Learning",
+            "twitter:title": "AWS AI services enhanced with FM-powered capabilities | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "AWS AI services enhanced with FM-powered capabilities | Amazon Web Services",
+            "og:image:height": "506",
+            "og:updated_time": "2023-11-27T08:03:39-08:00",
+            "article:tag": "Amazon Machine Learning",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Artificial intelligence (AI) continues to transform how we do business and serve our customers. AWS offers a range of pre-trained AI services that provide ready-to-use intelligence for your applications. In this post, we explore the new AI service capabilities and how they are enhanced using foundation models (FMs). We focus on the following major updates [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/aws-ai-services-enhanced-with-fm-powered-capabilities/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/22/ML-15745-image003.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Monitor embedding drift for LLMs deployed from Amazon ...",
+      "htmlTitle": "Monitor embedding drift for LLMs deployed from Amazon ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/monitor-embedding-drift-for-llms-deployed-from-amazon-sagemaker-jumpstart/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Feb 2, 2024 ... We use an interactive flow, which includes a user interface for capturing prompts, combined with a RAG orchestration layer, using LangChain. The data\u00a0...",
+      "htmlSnippet": "Feb 2, 2024 <b>...</b> We use an interactive flow, which includes a user interface for capturing prompts, combined with a RAG orchestration layer, using <b>LangChain</b>. The data&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../monitor-embedding-drift-for-llms-deployed-fro...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../monitor-embedding-drift-for-llms-deployed-fro...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP2mY6kl-1kkcdo7O7KpBvkB6_3TSBerFCq5VJoEqjNzBG8Q_yEpvLj_E&s",
+            "width": "283",
+            "height": "178"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-02-02T09:46:45-08:00",
+            "noopener": "Amazon SageMaker JumpStart",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/01/18/8-998x630.jpg",
+            "articleBody": "One of the most useful application patterns for generative AI workloads is Retrieval Augmented Generation (RAG). In the RAG pattern, we find pieces of reference content related to an input...",
+            "name": "Monitor embedding drift for LLMs deployed from Amazon SageMaker JumpStart",
+            "inLanguage": "en-US",
+            "headline": "Monitor embedding drift for LLMs deployed from Amazon SageMaker JumpStart",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/monitor-embedding-drift-for-llms-deployed-from-amazon-sagemaker-jumpstart/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/01/18/8-998x630.jpg",
+            "og:image:width": "998",
+            "article:published_time": "2024-02-02T09:46:45-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "One of the most useful application patterns for generative AI workloads is Retrieval Augmented Generation (RAG). In the RAG pattern, we find pieces of reference content related to an input prompt by performing similarity searches on embeddings. Embeddings capture the information content in bodies of text, allowing natural language processing (NLP) models to work with [\u2026]",
+            "twitter:creator": "@Abdulola04",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/01/18/8-998x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-02-02T09:46:45-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/01/18/8-998x630.jpg",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "Monitor embedding drift for LLMs deployed from Amazon SageMaker JumpStart | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Monitor embedding drift for LLMs deployed from Amazon SageMaker JumpStart | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-02-02T09:46:45-08:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "One of the most useful application patterns for generative AI workloads is Retrieval Augmented Generation (RAG). In the RAG pattern, we find pieces of reference content related to an input prompt by performing similarity searches on embeddings. Embeddings capture the information content in bodies of text, allowing natural language processing (NLP) models to work with [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/monitor-embedding-drift-for-llms-deployed-from-amazon-sagemaker-jumpstart/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/01/18/8-998x630.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

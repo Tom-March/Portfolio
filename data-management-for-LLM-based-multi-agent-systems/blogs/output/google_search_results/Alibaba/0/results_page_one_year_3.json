@@ -1,0 +1,519 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "126",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "126",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 21,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "126",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 31,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.189504,
+    "formattedSearchTime": "0.19",
+    "totalResults": "126",
+    "formattedTotalResults": "126"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Best Practices for AI Model Inference Configuration in Knative ...",
+      "htmlTitle": "Best Practices for AI Model Inference Configuration in Knative ...",
+      "link": "https://www.alibabacloud.com/blog/601454",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Jul 31, 2024 ... High Availability and Performance: Best Practices for Deploying Dify based on ACK \u00b7 Argo Workflows 3.6: Key New Features in Cloud-native Orchestration. loading.",
+      "htmlSnippet": "Jul 31, 2024 <b>...</b> High Availability and Performance: Best Practices for Deploying <b>Dify</b> based on ACK &middot; Argo Workflows 3.6: Key New Features in Cloud-native Orchestration. loading.",
+      "formattedUrl": "https://www.alibabacloud.com/blog/601454",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/601454",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNppQfc2s4OsB1tAaE2DOzYSM1swrmqzsi3fIZXimQG6MaOucVIVzOj7UY&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/ecd9881523aa9142b837ae7e03eccb2ee89897c8.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Best Practices for AI Model Inference Configuration in Knative",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Best Practices for AI Model Inference Configuration in Knative",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "The article introduces best practices for deploying and configuring AI model inference in Knative, focusing on the optimization of GPU resource utilization and rapid scaling.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/ecd9881523aa9142b837ae7e03eccb2ee89897c8.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "The article introduces best practices for deploying and configuring AI model inference in Knative, focusing on the optimization of GPU resource utilization and rapid scaling.",
+            "csrf-token": "4IGE81VEMZ",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/best-practices-for-ai-model-inference-configuration-in-knative_601454"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/ecd9881523aa9142b837ae7e03eccb2ee89897c8.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Compute Nest\u3067LLM\u3092\u4f7f\u7528\u3057\u3066PAI-EAS\u3068AnalyticDB for ...",
+      "htmlTitle": "Compute Nest\u3067LLM\u3092\u4f7f\u7528\u3057\u3066PAI-EAS\u3068AnalyticDB for ...",
+      "link": "https://www.alibabacloud.com/blog/600821",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Feb 1, 2024 ... \u672c\u8a18\u4e8b\u3067\u306f\u3001Compute Nest\u3092\u4f7f\u7528\u3057\u3001PAI-EAS\u4e0a\u306eLLM\u3001\u30d9\u30af\u30c8\u30eb\u30b9\u30c8\u30a2\u3068\u3057\u3066\u306eAnalyticDB for PostgreSQL\u3001\u30a6\u30a7\u30d6UI\u3068\u3057\u3066\u306eGradio\u3001\u30aa\u30fc\u30b1\u30b9\u30c8\u30ec\u30fc\u30b7\u30e7\u30f3\u3068\u3057\u3066\u306eLangchain\u00a0...",
+      "htmlSnippet": "Feb 1, 2024 <b>...</b> \u672c\u8a18\u4e8b\u3067\u306f\u3001Compute Nest\u3092\u4f7f\u7528\u3057\u3001PAI-EAS\u4e0a\u306eLLM\u3001\u30d9\u30af\u30c8\u30eb\u30b9\u30c8\u30a2\u3068\u3057\u3066\u306eAnalyticDB for PostgreSQL\u3001\u30a6\u30a7\u30d6UI\u3068\u3057\u3066\u306eGradio\u3001\u30aa\u30fc\u30b1\u30b9\u30c8\u30ec\u30fc\u30b7\u30e7\u30f3\u3068\u3057\u3066\u306e<b>Langchain</b>&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/blog/600821",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/600821",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-YQYbzeGIAuj9T9NihytnYOjMgF_qz1YKeTMk-_565p43vcdhbMvBZiY&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/f8e611245355d35dbdd23bdc3e51b7d431857b16.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Compute Nest\u3067LLM\u3092\u4f7f\u7528\u3057\u3066PAI-EAS\u3068AnalyticDB for PostgreSQL\u3067RAG\u30b5\u30fc\u30d3\u30b9\u3092\u69cb\u7bc9\u3059\u308b",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Compute Nest\u3067LLM\u3092\u4f7f\u7528\u3057\u3066PAI-EAS\u3068AnalyticDB for PostgreSQL\u3067RAG\u30b5\u30fc\u30d3\u30b9\u3092\u69cb\u7bc9\u3059\u308b",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "\u672c\u8a18\u4e8b\u3067\u306f\u3001Compute Nest\u3092\u4f7f\u7528\u3057\u3001PAI-EAS\u4e0a\u306eLLM\u3001\u30d9\u30af\u30c8\u30eb\u30b9\u30c8\u30a2\u3068\u3057\u3066\u306eAnalyticDB for PostgreSQL\u3001\u30a6\u30a7\u30d6UI\u3068\u3057\u3066\u306eGradio\u3001\u30aa\u30fc\u30b1\u30b9\u30c8\u30ec\u30fc\u30b7\u30e7\u30f3\u3068\u3057\u3066\u306eLangchain\u3092\u4f7f\u7528\u3057\u3066RAG\u30b5\u30fc\u30d3\u30b9\u3092\u4f5c\u6210\u3059\u308b\u65b9\u6cd5\u306b\u3064\u3044\u3066\u8aac\u660e\u3057\u307e\u3059\u3002",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/f8e611245355d35dbdd23bdc3e51b7d431857b16.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "\u672c\u8a18\u4e8b\u3067\u306f\u3001Compute Nest\u3092\u4f7f\u7528\u3057\u3001PAI-EAS\u4e0a\u306eLLM\u3001\u30d9\u30af\u30c8\u30eb\u30b9\u30c8\u30a2\u3068\u3057\u3066\u306eAnalyticDB for PostgreSQL\u3001\u30a6\u30a7\u30d6UI\u3068\u3057\u3066\u306eGradio\u3001\u30aa\u30fc\u30b1\u30b9\u30c8\u30ec\u30fc\u30b7\u30e7\u30f3\u3068\u3057\u3066\u306eLangchain\u3092\u4f7f\u7528\u3057\u3066RAG\u30b5\u30fc\u30d3\u30b9\u3092\u4f5c\u6210\u3059\u308b\u65b9\u6cd5\u306b\u3064\u3044\u3066\u8aac\u660e\u3057\u307e\u3059\u3002",
+            "csrf-token": "GLUPEB4N24",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/compute-nest%E3%81%A7llm%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%A6pai-eas%E3%81%A8analyticdb-for-postgresql%E3%81%A7rag%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%92%E6%A7%8B%E7%AF%89%E3%81%99%E3%82%8B_600821"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/f8e611245355d35dbdd23bdc3e51b7d431857b16.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Deploying Serverless Applications with ACK One and Knative for On ...",
+      "htmlTitle": "Deploying Serverless Applications with ACK One and Knative for On ...",
+      "link": "https://www.alibabacloud.com/blog/deploying-serverless-applications-with-ack-one-and-knative-for-on-premises-data-centers_601049",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Apr 18, 2024 ... ACK clusters on the public cloud and self-built on-premises IDC clusters provide higher stability. Deploy LangChain-Chatchat Based on ACK One + Knative.",
+      "htmlSnippet": "Apr 18, 2024 <b>...</b> ACK clusters on the public cloud and self-built on-premises IDC clusters provide higher stability. Deploy <b>LangChain</b>-Chatchat Based on ACK One + Knative.",
+      "formattedUrl": "https://www.alibabacloud.com/.../deploying-serverless-applications-with-ac...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../deploying-serverless-applications-with-ac...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB0vp9CBFYu4rJFoLRLG-dPxKybL2xs-Di6ILhNPdUaNOnCNu8R-1AjPMT&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/83a6442bd022836c14648d05efa0997f38efe62d.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Deploying Serverless Applications with ACK One and Knative for On-Premises Data Centers",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Deploying Serverless Applications with ACK One and Knative for On-Premises Data Centers",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "This article introduces how to use ACK One and Knative to manage cloud resources.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/83a6442bd022836c14648d05efa0997f38efe62d.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "This article introduces how to use ACK One and Knative to manage cloud resources.",
+            "csrf-token": "KT7Z8VO0RA",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/deploying-serverless-applications-with-ack-one-and-knative-for-on-premises-data-centers_601049"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/83a6442bd022836c14648d05efa0997f38efe62d.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Compute Nest: Enabling Cutting-Edge Generative AI Integration and ...",
+      "htmlTitle": "Compute Nest: Enabling Cutting-Edge Generative AI Integration and ...",
+      "link": "https://www.alibabacloud.com/blog/compute-nest-enabling-cutting-edge-generative-ai-integration-and-knowledge-base-systems-in-collaboration-with-alibaba-cloud_600421",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Sep 22, 2023 ... Compute Nest also offers seamless integration with Langchain, an advanced interface for managing and orchestrating generative AI models. With Langchain\u00a0...",
+      "htmlSnippet": "Sep 22, 2023 <b>...</b> Compute Nest also offers seamless integration with <b>Langchain</b>, an advanced interface for managing and orchestrating generative AI models. With <b>Langchain</b>&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../compute-nest-enabling-cutting-edge-gene...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../compute-nest-enabling-cutting-edge-gene...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6JmVOp3twMYu664OfyIA54af9TwECJA5xL3VLgi_bRDAleVQHRjkwkHs&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/1e79ea976aabf5f51b05694aec49b296a33cccf2.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Compute Nest: Enabling Cutting-Edge Generative AI Integration and Knowledge Base Systems in Collaboration with Alibaba Cloud",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Compute Nest: Enabling Cutting-Edge Generative AI Integration and Knowledge Base Systems in Collaboration with Alibaba Cloud",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "This article introduces Compute Nest, a comprehensive cloud integration Platform-as-a-Service (PaaS) solution.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/1e79ea976aabf5f51b05694aec49b296a33cccf2.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "This article introduces Compute Nest, a comprehensive cloud integration Platform-as-a-Service (PaaS) solution.",
+            "csrf-token": "X4HBO3AV61",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/compute-nest-enabling-cutting-edge-generative-ai-integration-and-knowledge-base-systems-in-collaboration-with-alibaba-cloud_600421"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/1e79ea976aabf5f51b05694aec49b296a33cccf2.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Quickly Deploy Open Source LLMs in EAS - Alibaba Cloud Community",
+      "htmlTitle": "Quickly Deploy Open Source LLMs in EAS - Alibaba Cloud Community",
+      "link": "https://www.alibabacloud.com/blog/quickly-deploy-open-source-llms-in-eas_601291",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Jun 17, 2024 ... After you deploy an LLM, you can use the LangChain framework to build a Q&A chatbot that is connected to a custom knowledge base. You can also use the\u00a0...",
+      "htmlSnippet": "Jun 17, 2024 <b>...</b> After you deploy an LLM, you can use the <b>LangChain</b> framework to build a Q&amp;A chatbot that is connected to a custom knowledge base. You can also use the&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../quickly-deploy-open-source-llms-in-eas_...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../quickly-deploy-open-source-llms-in-eas_...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCLnU3_OL11sGxMvFdPh2eH-67tjrBmIgdEYw18MHoX-6Aor4mPIsvBt4&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/6860b695143a1800c175df50c79196d59ba9211a.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Quickly Deploy Open Source LLMs in EAS",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Quickly Deploy Open Source LLMs in EAS",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "This article describes how to deploy an LLM in EAS and call the model.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/6860b695143a1800c175df50c79196d59ba9211a.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "This article describes how to deploy an LLM in EAS and call the model.",
+            "csrf-token": "GGCW4HIVCS",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/quickly-deploy-open-source-llms-in-eas_601291"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/6860b695143a1800c175df50c79196d59ba9211a.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Best Practices for Large Model Inference in ACK: TensorRT-LLM ...",
+      "htmlTitle": "Best Practices for Large Model Inference in ACK: TensorRT-LLM ...",
+      "link": "https://www.alibabacloud.com/blog/601428",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Jul 24, 2024 ... High Availability and Performance: Best Practices for Deploying Dify based on ACK \u00b7 Argo Workflows 3.6: Key New Features in Cloud-native Orchestration. loading.",
+      "htmlSnippet": "Jul 24, 2024 <b>...</b> High Availability and Performance: Best Practices for Deploying <b>Dify</b> based on ACK &middot; Argo Workflows 3.6: Key New Features in Cloud-native Orchestration. loading.",
+      "formattedUrl": "https://www.alibabacloud.com/blog/601428",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/601428",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg54ORZP4C7mR6IR2EuBrfVj30GRVPiEYq0ZGM5bNPMuljGF1jlYyDrZo&s",
+            "width": "281",
+            "height": "180"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/d2215e117da064e980bfa8c7cf178af218222dd9.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Best Practices for Large Model Inference in ACK: TensorRT-LLM",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Best Practices for Large Model Inference in ACK: TensorRT-LLM",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "This article uses the Llama-2-7b-hf model as an example to demonstrate how to deploy the Triton framework using KServe in Alibaba Cloud ACK.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/d2215e117da064e980bfa8c7cf178af218222dd9.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "This article uses the Llama-2-7b-hf model as an example to demonstrate how to deploy the Triton framework using KServe in Alibaba Cloud ACK.",
+            "csrf-token": "M85FQMGYUA",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/best-practices-for-large-model-inference-in-ack-tensorrt-llm_601428"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/d2215e117da064e980bfa8c7cf178af218222dd9.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Building a Retrieval-Augmented Generation (RAG) Service on ...",
+      "htmlTitle": "Building a Retrieval-Augmented Generation (RAG) Service on ...",
+      "link": "https://www.alibabacloud.com/blog/601412",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Jul 18, 2024 ... AnalyticDB for PostgreSQL Documentation \u00b7 Gradio Documentation. Related Tutorials: Empowering Generative AI with Alibaba Cloud PAI's Advanced LLM and LangChain\u00a0...",
+      "htmlSnippet": "Jul 18, 2024 <b>...</b> AnalyticDB for PostgreSQL Documentation &middot; Gradio Documentation. Related Tutorials: Empowering Generative AI with Alibaba Cloud PAI&#39;s Advanced LLM and <b>LangChain</b>&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/blog/601412",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/601412",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReOqfsTSspORaLweiRWpcbvEoi-FgpV1wNqzPoGAG7ykzR9ytP7CTHrp1n&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/8f85a4c58f546355ff45dbcd5ea2063d46226d3d.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Building a Retrieval-Augmented Generation (RAG) Service on Compute Nest with Alibaba Cloud Model Studio and AnalyticDB for PostgreSQL",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Building a Retrieval-Augmented Generation (RAG) Service on Compute Nest with Alibaba Cloud Model Studio and AnalyticDB for PostgreSQL",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "This article provides a step-by-step guide to setting up a Retrieval-Augmented Generation (RAG) service using Alibaba Cloud Model Studio, Compute Nest, and AnalyticDB for PostgreSQL.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/8f85a4c58f546355ff45dbcd5ea2063d46226d3d.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "This article provides a step-by-step guide to setting up a Retrieval-Augmented Generation (RAG) service using Alibaba Cloud Model Studio, Compute Nest, and AnalyticDB for PostgreSQL.",
+            "csrf-token": "5CIKTSFPQZ",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/building-a-retrieval-augmented-generation-rag-service-on-compute-nest-with-alibaba-cloud-model-studio-and-analyticdb-for-postgresql_601412"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/8f85a4c58f546355ff45dbcd5ea2063d46226d3d.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Building Multimodal Services with Qwen and Model Studio - Alibaba ...",
+      "htmlTitle": "Building Multimodal Services with Qwen and Model Studio - Alibaba ...",
+      "link": "https://www.alibabacloud.com/blog/600962",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Mar 22, 2024 ... Igniting the AI Revolution - A Journey with Qwen, RAG, and LangChain \u00b7 Deploy Your Own AI Chat Buddy - The Qwen Chat Model Deployment with Hugging Face Guide\u00a0...",
+      "htmlSnippet": "Mar 22, 2024 <b>...</b> Igniting the AI Revolution - A Journey with Qwen, RAG, and <b>LangChain</b> &middot; Deploy Your Own AI Chat Buddy - The Qwen Chat Model Deployment with Hugging Face Guide&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/blog/600962",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/600962",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtBrB94WQq6CIpGX4bioRt79oTbTmgyEMbxDcxmgLQ4Xql7yuAWz6rq8yg&s",
+            "width": "270",
+            "height": "187"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/23cb280d9cf79fbe5bb8df89dfe08de0ce2ee591.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Building Multimodal Services with Qwen and Model Studio",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Building Multimodal Services with Qwen and Model Studio",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "This article describes how to implement multimodal AI using Alibaba Cloud's Model Studio, Qwen-Audio, Qwen-VL, Qwen-Agent, and OpenSearch (LLM-Based C.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/23cb280d9cf79fbe5bb8df89dfe08de0ce2ee591.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "This article describes how to implement multimodal AI using Alibaba Cloud's Model Studio, Qwen-Audio, Qwen-VL, Qwen-Agent, and OpenSearch (LLM-Based C.",
+            "csrf-token": "QOASL00X4Y",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/building-multimodal-services-with-qwen-and-model-studio_600962"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/23cb280d9cf79fbe5bb8df89dfe08de0ce2ee591.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Deploy Your Own AI Chat Buddy - The Qwen Chat Model ...",
+      "htmlTitle": "Deploy Your Own AI Chat Buddy - The Qwen Chat Model ...",
+      "link": "https://www.alibabacloud.com/blog/600859",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Feb 19, 2024 ... Igniting the AI Revolution - A Journey with Qwen, RAG, and LangChain. Farruh - February 26, 2024. GenAI Model Optimization: Guide to Fine-Tuning and\u00a0...",
+      "htmlSnippet": "Feb 19, 2024 <b>...</b> Igniting the AI Revolution - A Journey with Qwen, RAG, and <b>LangChain</b>. Farruh - February 26, 2024. GenAI Model Optimization: Guide to Fine-Tuning and&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/blog/600859",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/600859",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQKVRDU1LX3yHX89_yI_Pk3A_KSfCvMVUR1IceC8f6E3bv23X4nIgT6HAe&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/e2c702105559641e512fad160c4b2891e6211616.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Deploy Your Own AI Chat Buddy - The Qwen Chat Model Deployment with Hugging Face Guide",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Deploy Your Own AI Chat Buddy - The Qwen Chat Model Deployment with Hugging Face Guide",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "This article delves into the transformative journey of Generative AI and LLM (Large Language Model).",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/e2c702105559641e512fad160c4b2891e6211616.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "This article delves into the transformative journey of Generative AI and LLM (Large Language Model).",
+            "csrf-token": "ZC9W5E7BE5",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/deploy-your-own-ai-chat-buddy---the-qwen-chat-model-deployment-with-hugging-face-guide_600859"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/e2c702105559641e512fad160c4b2891e6211616.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Th\u1eed nghi\u1ec7m chatbot \u0111\u01a1n gi\u1ea3n s\u1eed d\u1ee5ng Qwen-Plus Python SDK ...",
+      "htmlTitle": "Th\u1eed nghi\u1ec7m chatbot \u0111\u01a1n gi\u1ea3n s\u1eed d\u1ee5ng Qwen-Plus Python SDK ...",
+      "link": "https://www.alibabacloud.com/blog/th%E1%BB%AD-nghi%E1%BB%87m-chatbot-%C4%91%C6%A1n-gi%E1%BA%A3n-s%E1%BB%AD-d%E1%BB%A5ng-qwen-plus-python-sdk_601388",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Jul 13, 2024 ... Customer Support Chatbot using QwenPlus and RAG with Langchain.",
+      "htmlSnippet": "Jul 13, 2024 <b>...</b> Customer Support Chatbot using QwenPlus and RAG with <b>Langchain</b>.",
+      "formattedUrl": "https://www.alibabacloud.com/.../th\u1eed-nghi\u1ec7m-chatbot-\u0111\u01a1n-gi\u1ea3n-s\u1eed-d\u1ee5ng-q...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../th\u1eed-nghi\u1ec7m-chatbot-\u0111\u01a1n-gi\u1ea3n-s\u1eed-d\u1ee5ng-q...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsEw84f-H40-nOAtptsEGqTd0aD-1AYiKOtuhg2h4Oafx_MszW6VFBKCU&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/83d0437068986da2abbc8c38afdd548fa6c2933e.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Th\u1eed nghi\u1ec7m chatbot \u0111\u01a1n gi\u1ea3n s\u1eed d\u1ee5ng Qwen-Plus Python SDK",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Th\u1eed nghi\u1ec7m chatbot \u0111\u01a1n gi\u1ea3n s\u1eed d\u1ee5ng Qwen-Plus Python SDK",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "Customer Support Chatbot using QwenPlus and RAG with Langchain",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/83d0437068986da2abbc8c38afdd548fa6c2933e.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "Customer Support Chatbot using QwenPlus and RAG with Langchain",
+            "csrf-token": "MZ6KGEBWTK",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/th%E1%BB%AD-nghi%E1%BB%87m-chatbot-%C4%91%C6%A1n-gi%E1%BA%A3n-s%E1%BB%AD-d%E1%BB%A5ng-qwen-plus-python-sdk_601388"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/83d0437068986da2abbc8c38afdd548fa6c2933e.jpeg"
+          }
+        ]
+      }
+    }
+  ]
+}

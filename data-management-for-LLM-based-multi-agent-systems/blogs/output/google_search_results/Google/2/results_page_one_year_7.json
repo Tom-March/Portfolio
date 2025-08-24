@@ -1,0 +1,619 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 51,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 61,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 71,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.198157,
+    "formattedSearchTime": "0.20",
+    "totalResults": "210",
+    "formattedTotalResults": "210"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Cloud SQL for MySQL supports vector embeddings search | Google ...",
+      "htmlTitle": "Cloud SQL for MySQL supports vector embeddings search | Google ...",
+      "link": "https://cloud.google.com/blog/products/databases/cloud-sql-for-mysql-supports-vector-embeddings-search",
+      "displayLink": "cloud.google.com",
+      "snippet": "Mar 7, 2024 ... Announcing the GA of AlloyDB AI, a new pgvector-compatible PostgreSQL extension, vector search & LangChain integrations across Google Cloud databases. By\u00a0...",
+      "htmlSnippet": "Mar 7, 2024 <b>...</b> Announcing the GA of AlloyDB AI, a new pgvector-compatible PostgreSQL extension, vector search &amp; <b>LangChain</b> integrations across Google Cloud databases. By&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../cloud-sql-for-mysql-supports-vector-embeddin...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../cloud-sql-for-mysql-supports-vector-embeddin...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Cloud SQL for MySQL supports vector embeddings search",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/cloud-sql-for-mysql-supports-vector-embeddings-search",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "You can now use Cloud SQL for MySQL to perform similarity searches by indexing and searching for vector embeddings generated by your favorite LLM.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Alex Joseph",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-03-07 04:03:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Cloud SQL for MySQL supports vector embeddings search | Google Cloud Blog",
+            "og:title": "Cloud SQL for MySQL supports vector embeddings search | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-03-07 00:03:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "You can now use Cloud SQL for MySQL to perform similarity searches by indexing and searching for vector embeddings generated by your favorite LLM.",
+            "track-metadata-page_post_author_role": "Engineering Manager",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/cloud-sql-for-mysql-supports-vector-embeddings-search"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Cloud SQL Enterprise Plus for SQL Server now GA | Google Cloud ...",
+      "htmlTitle": "Cloud SQL Enterprise Plus for SQL Server now GA | Google Cloud ...",
+      "link": "https://cloud.google.com/blog/products/databases/cloud-sql-enterprise-plus-for-sql-server-now-ga",
+      "displayLink": "cloud.google.com",
+      "snippet": "Aug 2, 2024 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read \u00b7 https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Aug 2, 2024 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read &middot; https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../cloud-sql-enterprise-plus-for-sql-server-now-ga",
+      "htmlFormattedUrl": "https://cloud.google.com/.../cloud-sql-enterprise-plus-for-sql-server-now-ga",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Cloud SQL Enterprise Plus for SQL Server now GA",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/cloud-sql-enterprise-plus-for-sql-server-now-ga",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "The GA of Cloud SQL Enterprise Plus edition for SQL Server offers new machine families, a data cache, new DR capabilities and 99.99% availability SLA.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Sujatha Mandava",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-08-02 09:08:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Cloud SQL Enterprise Plus for SQL Server now GA | Google Cloud Blog",
+            "og:title": "Cloud SQL Enterprise Plus for SQL Server now GA | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-08-02 08:08:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "The GA of Cloud SQL Enterprise Plus edition for SQL Server offers new machine families, a data cache, new DR capabilities and 99.99% availability SLA.",
+            "track-metadata-page_post_author_role": "Director, Product Management",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/cloud-sql-enterprise-plus-for-sql-server-now-ga"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "BigQuery and AlloyDB hit major milestone with AI-enabled updates ...",
+      "htmlTitle": "BigQuery and AlloyDB hit major milestone with AI-enabled updates ...",
+      "link": "https://cloud.google.com/blog/products/databases/bigquery-and-alloydb-hit-major-milestone-with-ai-enabled-updates",
+      "displayLink": "cloud.google.com",
+      "snippet": "Feb 29, 2024 ... ... LangChain, a popular framework for developing applications powered by language models. All these database capabilities join our existing integrations with\u00a0...",
+      "htmlSnippet": "Feb 29, 2024 <b>...</b> ... <b>LangChain</b>, a popular framework for developing applications powered by language models. All these database capabilities join our existing integrations with&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../bigquery-and-alloydb-hit-major-milestone-with...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../bigquery-and-alloydb-hit-major-milestone-with...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "BigQuery and AlloyDB hit major milestone with AI-enabled updates",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/bigquery-and-alloydb-hit-major-milestone-with-ai-enabled-updates",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Announcing new generative AI capabilities across Google's data cloud for transformative experiences.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Brad Calder",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-02-29 23:02:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "BigQuery and AlloyDB hit major milestone with AI-enabled updates | Google Cloud Blog",
+            "og:title": "BigQuery and AlloyDB hit major milestone with AI-enabled updates | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-02-29 23:02:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Announcing new generative AI capabilities across Google's data cloud for transformative experiences.",
+            "track-metadata-page_post_author_role": "Vice President and GM, Google Cloud",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/bigquery-and-alloydb-hit-major-milestone-with-ai-enabled-updates"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Introducing new automated Cloud SQL upgrade tool | Google Cloud ...",
+      "htmlTitle": "Introducing new automated Cloud SQL upgrade tool | Google Cloud ...",
+      "link": "https://cloud.google.com/blog/products/databases/introducing-new-automated-cloud-sql-upgrade-tool",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jul 9, 2024 ... Key features \u00b7 Using the Cloud SQL upgrade tool \u00b7 Build GraphRAG applications using Spanner Graph and LangChain \u00b7 Build richer gen AI experiences using model\u00a0...",
+      "htmlSnippet": "Jul 9, 2024 <b>...</b> Key features &middot; Using the Cloud SQL upgrade tool &middot; Build GraphRAG applications using Spanner Graph and <b>LangChain</b> &middot; Build richer gen AI experiences using model&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../introducing-new-automated-cloud-sql-upgrade...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../introducing-new-automated-cloud-sql-upgrade...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Introducing new automated Cloud SQL upgrade tool",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/introducing-new-automated-cloud-sql-upgrade-tool",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "A new automated Cloud SQL upgrade tool makes it easier to adopt MySQL and PostgreSQL major versions and Enterprise Plus.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Swati Aggarwal",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-07-09 23:07:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Introducing new automated Cloud SQL upgrade tool | Google Cloud Blog",
+            "og:title": "Introducing new automated Cloud SQL upgrade tool | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-07-09 23:07:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "A new automated Cloud SQL upgrade tool makes it easier to adopt MySQL and PostgreSQL major versions and Enterprise Plus.",
+            "track-metadata-page_post_author_role": "Product Manager, Google",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/introducing-new-automated-cloud-sql-upgrade-tool"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Announcing BigQuery Studio | Google Cloud Blog",
+      "htmlTitle": "Announcing BigQuery Studio | Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/data-analytics/announcing-bigquery-studio",
+      "displayLink": "cloud.google.com",
+      "snippet": "Aug 30, 2023 ... ... haystack. https://storage.googleapis.com/gweb-cloudblog-publish/. Code composition, code completion\u00a0...",
+      "htmlSnippet": "Aug 30, 2023 <b>...</b> ... <b>haystack</b>. https://storage.googleapis.com/gweb-cloudblog-publish/. Code composition, code completion&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/blog/products/data.../announcing-bigquery-studio",
+      "htmlFormattedUrl": "https://cloud.google.com/blog/products/data.../announcing-bigquery-studio",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmV72lp50aTSFVHyhotmQMzsxHO154ZWvF7PvngjHSuffhqKA9bZw4iVA&s",
+            "width": "320",
+            "height": "158"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GCN23_GE_BlogHeader_2436x1200_9.max-2500x2500.png",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Announcing BigQuery Studio",
+            "twitter:url": "https://cloud.google.com/blog/products/data-analytics/announcing-bigquery-studio",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "BigQuery Studio lets analytics practitioners use SQL, Python, Spark or natural language directly within BigQuery, to streamline analytics workflows.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GCN23_GE_BlogHeader_2436x1200_9.max-2500x2500.png",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Manish Dalwadi",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2023-08-30 23:08:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Announcing BigQuery Studio | Google Cloud Blog",
+            "og:title": "Announcing BigQuery Studio | Google Cloud Blog",
+            "track-metadata-page_last_published": "2023-08-30 23:08:00",
+            "track-metadata-page_post_labels": "Data Analytics",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "BigQuery Studio lets analytics practitioners use SQL, Python, Spark or natural language directly within BigQuery, to streamline analytics workflows.",
+            "track-metadata-page_post_author_role": "Director, Product Management",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/data-analytics/announcing-bigquery-studio"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GCN23_GE_BlogHeader_2436x1200_9.max-2500x2500.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Deckmatch powers insights for venture capitalists with Cloud SQL ...",
+      "htmlTitle": "Deckmatch powers insights for venture capitalists with Cloud SQL ...",
+      "link": "https://cloud.google.com/blog/products/databases/deckmatch-powers-insights-for-venture-capitalists-with-cloud-sql",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jul 22, 2024 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read \u00b7 https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Jul 22, 2024 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read &middot; https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../deckmatch-powers-insights-for-venture-capitali...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../deckmatch-powers-insights-for-venture-capitali...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Deckmatch powers insights for venture capitalists with Cloud SQL",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/deckmatch-powers-insights-for-venture-capitalists-with-cloud-sql",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "With Cloud SQL for PostgreSQL, Deckmatch is providing investors with in-depth intelligence and insights on startups and their competition.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Walid Mustapha",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-07-22 23:07:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Deckmatch powers insights for venture capitalists with Cloud SQL | Google Cloud Blog",
+            "og:title": "Deckmatch powers insights for venture capitalists with Cloud SQL | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-07-22 23:07:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "With Cloud SQL for PostgreSQL, Deckmatch is providing investors with in-depth intelligence and insights on startups and their competition.",
+            "track-metadata-page_post_author_role": "Co-founder and CTO of Deckmatch",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/deckmatch-powers-insights-for-venture-capitalists-with-cloud-sql"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Maxxton: 60% better app performance with Google Cloud | Google ...",
+      "htmlTitle": "Maxxton: 60% better app performance with Google Cloud | Google ...",
+      "link": "https://cloud.google.com/blog/products/databases/maxxton-60-percent-better-app-performance-with-google-cloud",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jul 29, 2024 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read \u00b7 https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Jul 29, 2024 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read &middot; https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../maxxton-60-percent-better-app-performance-w...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../maxxton-60-percent-better-app-performance-w...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Maxxton: 60% better app performance with Google Cloud",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/maxxton-60-percent-better-app-performance-with-google-cloud",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Migrating to Bare Metal for Oracle, Maxxton successfully bridged its legacy-cloud gap while driving operational efficiency and higher app performance.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Rob Sonke",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-07-29 23:07:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Maxxton: 60% better app performance with Google Cloud | Google Cloud Blog",
+            "og:title": "Maxxton: 60% better app performance with Google Cloud | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-07-29 23:07:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Migrating to Bare Metal for Oracle, Maxxton successfully bridged its legacy-cloud gap while driving operational efficiency and higher app performance.",
+            "track-metadata-page_post_author_role": "Chief Technical Officer, Maxxton",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/maxxton-60-percent-better-app-performance-with-google-cloud"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Understanding natural language support in AlloyDB | Google Cloud ...",
+      "htmlTitle": "Understanding natural language support in AlloyDB | Google Cloud ...",
+      "link": "https://cloud.google.com/blog/products/databases/understanding-natural-language-support-in-alloydb",
+      "displayLink": "cloud.google.com",
+      "snippet": "Apr 10, 2024 ... The benefit of this approach is that it is predictable and easy to secure. AlloyDB's LangChain integration makes it easy for you to build and integrate these\u00a0...",
+      "htmlSnippet": "Apr 10, 2024 <b>...</b> The benefit of this approach is that it is predictable and easy to secure. AlloyDB&#39;s <b>LangChain</b> integration makes it easy for you to build and integrate these&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../understanding-natural-language-support-in-allo...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../understanding-natural-language-support-in-allo...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvNd5XHIIJO8iscJayDLbry4C_Tlrt7sl8uGAzUrYqFnXFIbtHtoC3GMP4&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Next24_Blog_blank_2-04.max-2500x2500.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Understanding natural language support in AlloyDB",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/understanding-natural-language-support-in-alloydb",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "With new natural language capabilities in AlloyDB, developers can integrate real-time operational data into generative AI applications.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Next24_Blog_blank_2-04.max-2500x2500.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Sandy Ghai",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-04-10 23:04:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Understanding natural language support in AlloyDB | Google Cloud Blog",
+            "og:title": "Understanding natural language support in AlloyDB | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-04-10 23:04:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "With new natural language capabilities in AlloyDB, developers can integrate real-time operational data into generative AI applications.",
+            "track-metadata-page_post_author_role": "Group Product Manager",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/understanding-natural-language-support-in-alloydb"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Next24_Blog_blank_2-04.max-2500x2500.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Announcing the general availability of AlloyDB Omni | Google Cloud ...",
+      "htmlTitle": "Announcing the general availability of AlloyDB Omni | Google Cloud ...",
+      "link": "https://cloud.google.com/blog/products/databases/announcing-the-general-availability-of-alloydb-omni",
+      "displayLink": "cloud.google.com",
+      "snippet": "Oct 11, 2023 ... AlloyDB Omni, the downloadable edition of AlloyDB, is now generally available \u00b7 Build GraphRAG applications using Spanner Graph and LangChain \u00b7 Build richer gen\u00a0...",
+      "htmlSnippet": "Oct 11, 2023 <b>...</b> AlloyDB Omni, the downloadable edition of AlloyDB, is now generally available &middot; Build GraphRAG applications using Spanner Graph and <b>LangChain</b> &middot; Build richer gen&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../announcing-the-general-availability-of-alloydb...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../announcing-the-general-availability-of-alloydb...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTry4aGViixDe4vRMBlJWnHgHXbYZFulfVRMSUPJQhKAhMVrpQ9QcPqhWZE&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GCN23_GE_BlogHeader_2436x1200_16.max-2500x2500.png",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Announcing the general availability of AlloyDB Omni",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/announcing-the-general-availability-of-alloydb-omni",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "AlloyDB Omni, the Downloadable Edition of AlloyDB, is now generally available and includes AlloyDB AI, new pricing, and the Kubernetes operator",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GCN23_GE_BlogHeader_2436x1200_16.max-2500x2500.png",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Kevin Jernigan",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2023-10-11 15:10:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Announcing the general availability of AlloyDB Omni | Google Cloud Blog",
+            "og:title": "Announcing the general availability of AlloyDB Omni | Google Cloud Blog",
+            "track-metadata-page_last_published": "2023-10-11 15:10:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "AlloyDB Omni, the Downloadable Edition of AlloyDB, is now generally available and includes AlloyDB AI, new pricing, and the Kubernetes operator",
+            "track-metadata-page_post_author_role": "Senior Product Manager",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/announcing-the-general-availability-of-alloydb-omni"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GCN23_GE_BlogHeader_2436x1200_16.max-2500x2500.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Firestore adds point-in-time recovery and scheduled backups ...",
+      "htmlTitle": "Firestore adds point-in-time recovery and scheduled backups ...",
+      "link": "https://cloud.google.com/blog/products/databases/firestore-adds-point-in-time-recovery-and-scheduled-backups",
+      "displayLink": "cloud.google.com",
+      "snippet": "Sep 8, 2023 ... Point-in-time recovery example walkthrough \u00b7 Scheduled backups example walkthrough \u00b7 Next steps \u00b7 Build GraphRAG applications using Spanner Graph and LangChain.",
+      "htmlSnippet": "Sep 8, 2023 <b>...</b> Point-in-time recovery example walkthrough &middot; Scheduled backups example walkthrough &middot; Next steps &middot; Build GraphRAG applications using Spanner Graph and <b>LangChain</b>.",
+      "formattedUrl": "https://cloud.google.com/.../firestore-adds-point-in-time-recovery-and-sche...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../firestore-adds-point-in-time-recovery-and-sche...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Firestore adds point-in-time recovery and scheduled backups",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/firestore-adds-point-in-time-recovery-and-scheduled-backups",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Firestore adds support for Point-in-time recovery and Scheduled Backups and Restores for both Datastore and Firestore Native Customers.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Malike Stewart",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2023-09-08 23:09:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Firestore adds point-in-time recovery and scheduled backups | Google Cloud Blog",
+            "og:title": "Firestore adds point-in-time recovery and scheduled backups | Google Cloud Blog",
+            "track-metadata-page_last_published": "2023-09-08 23:09:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Firestore adds support for Point-in-time recovery and Scheduled Backups and Restores for both Datastore and Firestore Native Customers.",
+            "track-metadata-page_post_author_role": "Product Manager, Firestore",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/firestore-adds-point-in-time-recovery-and-scheduled-backups"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

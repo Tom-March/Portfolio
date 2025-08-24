@@ -1,0 +1,272 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "45",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 5,
+        "startIndex": 31,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "45",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 5,
+        "startIndex": 41,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.158814,
+    "formattedSearchTime": "0.16",
+    "totalResults": "45",
+    "formattedTotalResults": "45"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "\u751f\u6210AI\u306e\u672a\u6765\u3068\u4f01\u696d\u304c\u77e5\u3063\u3066\u304a\u304f\u3079\u304d\u3053\u3068",
+      "htmlTitle": "\u751f\u6210AI\u306e\u672a\u6765\u3068\u4f01\u696d\u304c\u77e5\u3063\u3066\u304a\u304f\u3079\u304d\u3053\u3068",
+      "link": "https://blogs.oracle.com/saas-jp/post/gen-ai-enterprise",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Feb 16, 2024 ... \u307e\u305f\u3001LangChain\u7d71\u5408\u3001\u30a8\u30f3\u30c9\u30dd\u30a4\u30f3\u30c8\u7ba1\u7406\u3001\u30b3\u30f3\u30c6\u30f3\u30c4\u30e2\u30c7\u30ec\u30fc\u30b7\u30e7\u30f3\u306a\u3069\u306e\u6a5f\u80fd\u306b\u3088\u308a\u3001LLM\u3068\u306e\u9023\u643a\u3092\u5bb9\u6613\u306b\u3059\u308b\u305f\u3081\u306e\u6539\u5584\u3082\u52a0\u3048\u307e\u3057\u305f\u3002 OCI Generative AI\u306f\u00a0...",
+      "htmlSnippet": "Feb 16, 2024 <b>...</b> \u307e\u305f\u3001<b>LangChain</b>\u7d71\u5408\u3001\u30a8\u30f3\u30c9\u30dd\u30a4\u30f3\u30c8\u7ba1\u7406\u3001\u30b3\u30f3\u30c6\u30f3\u30c4\u30e2\u30c7\u30ec\u30fc\u30b7\u30e7\u30f3\u306a\u3069\u306e\u6a5f\u80fd\u306b\u3088\u308a\u3001LLM\u3068\u306e\u9023\u643a\u3092\u5bb9\u6613\u306b\u3059\u308b\u305f\u3081\u306e\u6539\u5584\u3082\u52a0\u3048\u307e\u3057\u305f\u3002 OCI Generative AI\u306f&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/saas-jp/post/gen-ai-enterprise",
+      "htmlFormattedUrl": "https://blogs.oracle.com/saas-jp/post/gen-ai-enterprise",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTA4E7E51EC3F94D4C8CDB5719D83C1366/Medium?cb=_cache_675f&format=jpg&channelToken=af760352df8a470d8735b19cf614604b",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "\u751f\u6210AI\u306e\u672a\u6765\u3068\u4f01\u696d\u304c\u77e5\u3063\u3066\u304a\u304f\u3079\u304d\u3053\u3068",
+            "author": "\u677e\u4e0b \u88d5\u4e5f",
+            "og:title": "\u751f\u6210AI\u306e\u672a\u6765\u3068\u4f01\u696d\u304c\u77e5\u3063\u3066\u304a\u304f\u3079\u304d\u3053\u3068",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/saas-jp/",
+            "title": "\u751f\u6210AI\u306e\u672a\u6765\u3068\u4f01\u696d\u304c\u77e5\u3063\u3066\u304a\u304f\u3079\u304d\u3053\u3068",
+            "og:description": "\u751f\u6210AI\u306b\u95a2\u3057\u3066\u30aa\u30e9\u30af\u30eb\u304c\u63d0\u4f9b\u3067\u304d\u308b\u4fa1\u5024\u306b\u3064\u3044\u3066\u8aac\u660e\u3044\u305f\u3057\u307e\u3059",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTA4E7E51EC3F94D4C8CDB5719D83C1366/Medium?cb=_cache_675f&format=jpg&channelToken=af760352df8a470d8735b19cf614604b",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "\u751f\u6210AI\u306b\u95a2\u3057\u3066\u30aa\u30e9\u30af\u30eb\u304c\u63d0\u4f9b\u3067\u304d\u308b\u4fa1\u5024\u306b\u3064\u3044\u3066\u8aac\u660e\u3044\u305f\u3057\u307e\u3059",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/saas-jp/post/gen-ai-enterprise",
+            "category": "SaaS\u30c6\u30af\u30ce\u30ed\u30b8\u30fc",
+            "publish_date": "February 16, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle Cloud Applications Japan Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTA4E7E51EC3F94D4C8CDB5719D83C1366/Medium?cb=_cache_675f&format=jpg&channelToken=af760352df8a470d8735b19cf614604b"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "An\u00fancio do curso e da certifica\u00e7\u00e3o OCI Generative AI 2024",
+      "htmlTitle": "An\u00fancio do curso e da certifica\u00e7\u00e3o OCI Generative AI 2024",
+      "link": "https://blogs.oracle.com/oracle-brasil/post/certificao-oci-generative-ai-2024",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "May 8, 2024 ... Em seguida, nos aprofundamos na estrutura LangChain, incluindo Prompts, Modelos e Cadeias. Depois, adicionamos mem\u00f3ria para tornar nosso chatbot conversacional\u00a0...",
+      "htmlSnippet": "May 8, 2024 <b>...</b> Em seguida, nos aprofundamos na estrutura <b>LangChain</b>, incluindo Prompts, Modelos e Cadeias. Depois, adicionamos mem\u00f3ria para tornar nosso chatbot conversacional&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/oracle-brasil/post/certificao-oci-generative-ai-2024",
+      "htmlFormattedUrl": "https://blogs.oracle.com/oracle-brasil/post/certificao-oci-generative-ai-2024",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTA7973D9B56234F6B9C3A22774ED09746/Medium?cb=_cache_c04f&format=jpg&channelToken=d182d4af4c7841f48587753eb063fb54",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "An\u00fancio do curso e da certifica\u00e7\u00e3o OCI Generative AI 2024",
+            "author": "Rohit Rahi",
+            "og:title": "An\u00fancio do curso e da certifica\u00e7\u00e3o OCI Generative AI 2024",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/oracle-brasil/",
+            "title": "An\u00fancio do curso e da certifica\u00e7\u00e3o OCI Generative AI 2024",
+            "og:description": "A IA generativa est\u00e1 na vanguarda de uma revolu\u00e7\u00e3o tecnol\u00f3gica, pronta para dar in\u00edcio a uma nova era de inova\u00e7\u00e3o.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTA7973D9B56234F6B9C3A22774ED09746/Medium?cb=_cache_c04f&format=jpg&channelToken=d182d4af4c7841f48587753eb063fb54",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "A IA generativa est\u00e1 na vanguarda de uma revolu\u00e7\u00e3o tecnol\u00f3gica, pronta para dar in\u00edcio a uma nova era de inova\u00e7\u00e3o.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/oracle-brasil/post/certificao-oci-generative-ai-2024",
+            "publish_date": "May 8, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle Blog Brasil"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTA7973D9B56234F6B9C3A22774ED09746/Medium?cb=_cache_c04f&format=jpg&channelToken=d182d4af4c7841f48587753eb063fb54"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "El futuro de la IA generativa: lo que las empresas deben saber",
+      "htmlTitle": "El futuro de la IA generativa: lo que las empresas deben saber",
+      "link": "https://blogs.oracle.com/oracle-latinoamerica/post/el-futuro-de-la-ia-generativa-lo-que-las-empresas-deben-saber",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jan 23, 2024 ... Tambi\u00e9n hemos a\u00f1adido mejoras para facilitar el trabajo con los LLM con funciones como la integraci\u00f3n de LangChain, la gesti\u00f3n de puntos finales y la moderaci\u00f3n\u00a0...",
+      "htmlSnippet": "Jan 23, 2024 <b>...</b> Tambi\u00e9n hemos a\u00f1adido mejoras para facilitar el trabajo con los LLM con funciones como la integraci\u00f3n de <b>LangChain</b>, la gesti\u00f3n de puntos finales y la moderaci\u00f3n&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../el-futuro-de-la-ia-generativa-lo-que-las-empresa...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../el-futuro-de-la-ia-generativa-lo-que-las-empresa...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbSx1uoCTMe92jCANqGr-2D00rOgc2pRRurqqX3UfwcZRYanuwk6fhdOF_&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT460B220BC4024CEDB34878C3216D106E/Medium?cb=_cache_369f&format=jpg&channelToken=1c1bfee24de1450c888eeeb2b75b058a",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "El futuro de la IA generativa: lo que las empresas deben saber",
+            "author": "Greg Pavlik",
+            "og:title": "El futuro de la IA generativa: lo que las empresas deben saber",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/oracle-latinoamerica/",
+            "title": "El futuro de la IA generativa: lo que las empresas deben saber",
+            "og:description": "Lo que las empresas necesitan son capacidades de IA generativa y casos de uso que puedan tener impacto en los resultados empresariales.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT460B220BC4024CEDB34878C3216D106E/Medium?cb=_cache_369f&format=jpg&channelToken=1c1bfee24de1450c888eeeb2b75b058a",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Lo que las empresas necesitan son capacidades de IA generativa y casos de uso que puedan tener impacto en los resultados empresariales.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/oracle-latinoamerica/post/el-futuro-de-la-ia-generativa-lo-que-las-empresas-deben-saber",
+            "publish_date": "January 23, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle Latinoam\u00e9rica Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://i.ytimg.com/vi/pWNAtUwnBS8/maxresdefault.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Oracle Database 23ai\u3067AI Vector Search\u3092\u63d0\u4f9b\u958b\u59cb",
+      "htmlTitle": "Oracle Database 23ai\u3067AI Vector Search\u3092\u63d0\u4f9b\u958b\u59cb",
+      "link": "https://blogs.oracle.com/oracle4engineer/post/ja-general-availability-of-ai-vector-search-in-23ai",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "May 6, 2024 ... \u3053\u306e\u5305\u62ec\u7684\u306a\u30b5\u30dd\u30fc\u30c8\u306b\u3088\u308a\u3001\u8907\u6570\u306e\u958b\u767a\u74b0\u5883\u3067\u30b7\u30fc\u30e0\u30ec\u30b9\u306a\u30d9\u30af\u30c8\u30eb\u691c\u7d22\u6a5f\u80fd\u304c\u63d0\u4f9b\u3055\u308c\u307e\u3059\u3002 Oracle AI Vector Search\u306f\u3001LangChain\u306a\u3069\u306e\u4e00\u822c\u7684\u306a\u30b5\u30fc\u30c9\u30fb\u30d1\u30fc\u30c6\u30a3\u00a0...",
+      "htmlSnippet": "May 6, 2024 <b>...</b> \u3053\u306e\u5305\u62ec\u7684\u306a\u30b5\u30dd\u30fc\u30c8\u306b\u3088\u308a\u3001\u8907\u6570\u306e\u958b\u767a\u74b0\u5883\u3067\u30b7\u30fc\u30e0\u30ec\u30b9\u306a\u30d9\u30af\u30c8\u30eb\u691c\u7d22\u6a5f\u80fd\u304c\u63d0\u4f9b\u3055\u308c\u307e\u3059\u3002 Oracle AI Vector Search\u306f\u3001<b>LangChain</b>\u306a\u3069\u306e\u4e00\u822c\u7684\u306a\u30b5\u30fc\u30c9\u30fb\u30d1\u30fc\u30c6\u30a3&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../ja-general-availability-of-ai-vector-search-in-23...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../ja-general-availability-of-ai-vector-search-in-23...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT0419295F1E1741309C237F7E51510E17/Medium?cb=_cache_2aec&format=jpg&channelToken=ac762360c5154a66bebe1ebca4a3b6dc",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Oracle Database 23ai\u3067AI Vector Search\u3092\u63d0\u4f9b\u958b\u59cb",
+            "author": "Hiroyuki Yoshino",
+            "og:title": "Oracle Database 23ai\u3067AI Vector Search\u3092\u63d0\u4f9b\u958b\u59cb",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/oracle4engineer/",
+            "title": "Oracle Database 23ai\u3067AI Vector Search\u3092\u63d0\u4f9b\u958b\u59cb",
+            "og:description": "\u30d9\u30af\u30c8\u30eb\u30fb\u30c7\u30fc\u30bf\u3092\u683c\u7d0d\u3059\u308bOracle Database\u306e\u6a5f\u80fd\u306f\u3001\u30a8\u30f3\u30bf\u30fc\u30d7\u30e9\u30a4\u30ba\u30fb\u30d3\u30b8\u30cd\u30b9\u30fb\u30c7\u30fc\u30bf\u3092AI\u30c7\u30fc\u30bf\u3068\u7d71\u5408\u3059\u308b\u3053\u3068\u3067\u3001\u30c7\u30fc\u30bf\u30d9\u30fc\u30b9\u30fb\u30c6\u30af\u30ce\u30ed\u30b8\u306e\u9032\u5316\u306b\u304a\u3044\u3066\u91cd\u8981\u306a\u30de\u30a4\u30eb\u30b9\u30c8\u30fc\u30f3\u3068\u306a\u308a\u307e\u3059\u3002AI Vector Search\u306f\u3001\u30bb\u30de\u30f3\u30c6\u30a3\u30c3\u30af\u691c\u7d22\u3067\u5f93\u6765\u306e\u30d3\u30b8\u30cd\u30b9\u691c\u7d22\u3092\u5f37\u5316\u3059\u308b\u3053\u3068\u3067\u3001\u65b0\u3057\u3044\u30af\u30e9\u30b9\u306e\u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u3092\u53ef\u80fd\u306b\u3057\u307e\u3059\u3002\u3053\u306e\u6a5f\u80fd\u3092\u4f7f\u7528\u3059\u308b\u3068\u3001SQL\u306e\u30d5\u30eb\u30d1\u30ef\u30fc\u3092\u4f7f\u7528\u3057\u3066\u3001\u4ed6\u306e\u30d3\u30b8\u30cd\u30b9\u30fb\u30c7\u30fc\u30bf\u3068\u3068\u3082\u306b\u30d9\u30af\u30c8\u30eb\u57cb\u8fbc\u307f\u3092\u751f\u6210\u3001\u683c\u7d0d\u3001\u7d22\u5f15\u4ed8\u3051\u304a\u3088\u3073\u554f\u5408\u305b\u3067\u304d\u307e\u3059\u3002",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT0419295F1E1741309C237F7E51510E17/Medium?cb=_cache_2aec&format=jpg&channelToken=ac762360c5154a66bebe1ebca4a3b6dc",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "\u30d9\u30af\u30c8\u30eb\u30fb\u30c7\u30fc\u30bf\u3092\u683c\u7d0d\u3059\u308bOracle Database\u306e\u6a5f\u80fd\u306f\u3001\u30a8\u30f3\u30bf\u30fc\u30d7\u30e9\u30a4\u30ba\u30fb\u30d3\u30b8\u30cd\u30b9\u30fb\u30c7\u30fc\u30bf\u3092AI\u30c7\u30fc\u30bf\u3068\u7d71\u5408\u3059\u308b\u3053\u3068\u3067\u3001\u30c7\u30fc\u30bf\u30d9\u30fc\u30b9\u30fb\u30c6\u30af\u30ce\u30ed\u30b8\u306e\u9032\u5316\u306b\u304a\u3044\u3066\u91cd\u8981\u306a\u30de\u30a4\u30eb\u30b9\u30c8\u30fc\u30f3\u3068\u306a\u308a\u307e\u3059\u3002AI Vector Search\u306f\u3001\u30bb\u30de\u30f3\u30c6\u30a3\u30c3\u30af\u691c\u7d22\u3067\u5f93\u6765\u306e\u30d3\u30b8\u30cd\u30b9\u691c\u7d22\u3092\u5f37\u5316\u3059\u308b\u3053\u3068\u3067\u3001\u65b0\u3057\u3044\u30af\u30e9\u30b9\u306e\u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u3092\u53ef\u80fd\u306b\u3057\u307e\u3059\u3002\u3053\u306e\u6a5f\u80fd\u3092\u4f7f\u7528\u3059\u308b\u3068\u3001SQL\u306e\u30d5\u30eb\u30d1\u30ef\u30fc\u3092\u4f7f\u7528\u3057\u3066\u3001\u4ed6\u306e\u30d3\u30b8\u30cd\u30b9\u30fb\u30c7\u30fc\u30bf\u3068\u3068\u3082\u306b\u30d9\u30af\u30c8\u30eb\u57cb\u8fbc\u307f\u3092\u751f\u6210\u3001\u683c\u7d0d\u3001\u7d22\u5f15\u4ed8\u3051\u304a\u3088\u3073\u554f\u5408\u305b\u3067\u304d\u307e\u3059\u3002",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/oracle4engineer/post/ja-general-availability-of-ai-vector-search-in-23ai",
+            "category": "Oracle Database",
+            "publish_date": "May 6, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "\u30aa\u30e9\u30af\u30eb\u30a8\u30f3\u30b8\u30cb\u30a2\u901a\u4fe1 - \u6280\u8853\u8cc7\u6599\u3001\u30de\u30cb\u30e5\u30a2\u30eb\u3001\u30bb\u30df\u30ca\u30fc"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT0419295F1E1741309C237F7E51510E17/Medium?cb=_cache_2aec&format=jpg&channelToken=ac762360c5154a66bebe1ebca4a3b6dc"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "\uc0dd\uc131\ud615 AI\uc758 \ubbf8\ub798: \uae30\uc5c5\uc774 \ubc18\ub4dc\uc2dc \uc54c\uc544\uc57c \ud558\ub294 \uac83\ub4e4",
+      "htmlTitle": "\uc0dd\uc131\ud615 AI\uc758 \ubbf8\ub798: \uae30\uc5c5\uc774 \ubc18\ub4dc\uc2dc \uc54c\uc544\uc57c \ud558\ub294 \uac83\ub4e4",
+      "link": "https://blogs.oracle.com/korea/post/future-generative-ai-what-enterprises-need-to-know-kr",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Mar 12, 2024 ... \ub610\ud55c LLM\uc744 \ub354 \uac04\ub2e8\ud788 \uc0ac\uc6a9\ud560 \uc218 \uc788\ub3c4\ub85d \ub9cc\ub4e4\uc5b4 \uc8fc\ub294 LangChain \ud1b5\ud569, \uc5d4\ub4dc\ud3ec\uc778\ud2b8 \uad00\ub9ac, \ucf58\ud150\uce20 \uc870\uc815 \ub4f1\uc758 \uc2e0\uae30\ub2a5\uc744 \ucd94\uac00\ud588\uc2b5\ub2c8\ub2e4. \ub610\ud55c \ud074\ub7ec\uc2a4\ud130\ub97c \ud638\uc2a4\ud2b8\ud558\uae30 \uc704\ud55c\u00a0...",
+      "htmlSnippet": "Mar 12, 2024 <b>...</b> \ub610\ud55c LLM\uc744 \ub354 \uac04\ub2e8\ud788 \uc0ac\uc6a9\ud560 \uc218 \uc788\ub3c4\ub85d \ub9cc\ub4e4\uc5b4 \uc8fc\ub294 <b>LangChain</b> \ud1b5\ud569, \uc5d4\ub4dc\ud3ec\uc778\ud2b8 \uad00\ub9ac, \ucf58\ud150\uce20 \uc870\uc815 \ub4f1\uc758 \uc2e0\uae30\ub2a5\uc744 \ucd94\uac00\ud588\uc2b5\ub2c8\ub2e4. \ub610\ud55c \ud074\ub7ec\uc2a4\ud130\ub97c \ud638\uc2a4\ud2b8\ud558\uae30 \uc704\ud55c&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../future-generative-ai-what-enterprises-need-to-kn...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../future-generative-ai-what-enterprises-need-to-kn...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST9UKi431NDIKbRbDotd5FzKKM56QQgfHbnfjlFYlX1h6ixwGIRBT3WGU&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "metatags": [
+          {
+            "country": "KR",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTB6B23751A9DF48EA830D555EBBCF8758/Medium?cb=_cache_cd22&format=jpg&channelToken=30014c1135c0431aa151d41c56eb68b7",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "\uc0dd\uc131\ud615 AI\uc758 \ubbf8\ub798: \uae30\uc5c5\uc774 \ubc18\ub4dc\uc2dc \uc54c\uc544\uc57c \ud558\ub294 \uac83\ub4e4",
+            "author": "Greg Pavlik",
+            "og:title": "\uc0dd\uc131\ud615 AI\uc758 \ubbf8\ub798: \uae30\uc5c5\uc774 \ubc18\ub4dc\uc2dc \uc54c\uc544\uc57c \ud558\ub294 \uac83\ub4e4",
+            "language": "KO",
+            "prerender-site-prefix": "/site/korea/",
+            "title": "\uc0dd\uc131\ud615 AI\uc758 \ubbf8\ub798: \uae30\uc5c5\uc774 \ubc18\ub4dc\uc2dc \uc54c\uc544\uc57c \ud558\ub294 \uac83\ub4e4",
+            "og:description": "\uc774\uc81c \uc0dd\uc131\ud615 AI\ub294 \ud14d\uc2a4\ud2b8 \uc791\uc131, SQL \ucffc\ub9ac \uc0dd\uc131, \ucf54\ub4dc \uc791\uc131, \uc608\uc220 \uc791\ud488 \uc81c\uc791, \uc81c\ud488 \uc9c0\uc6d0 \ub4f1 \ub2e4\uc591\ud55c \uc791\uc5c5\uc5d0 \uc0ac\uc6a9\ub418\uace0 \uc788\uc2b5\ub2c8\ub2e4. \ubd88\uacfc \uba87 \ub144 \uc804\ub9cc \ud574\ub3c4 \ubd88\uac00\ub2a5\ud574 \ubcf4\uc600\ub358 \uc77c\uc785\ub2c8\ub2e4. \uc0dd\uc131\ud615 AI\uc5d0 \uae30\uc5c5\uc758 \uc0dd\uc0b0\uc131\uacfc \uc218\uc775\uc744 \uac1c\uc120\ud560 \uc218 \uc788\ub294 \uc5c4\uccad\ub09c \uc7a0\uc7ac\ub825\uc774 \uc788\ub2e4\uace0 \ud310\ub2e8\ud55c \uae30\uc5c5\uc758 \uacbd\uc601\uc9c4\ub4e4\uc740 \uc0dd\uc131\ud615 AI\uc758 \ub2e4\uc591\ud55c \ud65c\uc6a9 \ubc29\uc2dd\uc744 \uc5f0\uad6c\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTB6B23751A9DF48EA830D555EBBCF8758/Medium?cb=_cache_cd22&format=jpg&channelToken=30014c1135c0431aa151d41c56eb68b7",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "\uc774\uc81c \uc0dd\uc131\ud615 AI\ub294 \ud14d\uc2a4\ud2b8 \uc791\uc131, SQL \ucffc\ub9ac \uc0dd\uc131, \ucf54\ub4dc \uc791\uc131, \uc608\uc220 \uc791\ud488 \uc81c\uc791, \uc81c\ud488 \uc9c0\uc6d0 \ub4f1 \ub2e4\uc591\ud55c \uc791\uc5c5\uc5d0 \uc0ac\uc6a9\ub418\uace0 \uc788\uc2b5\ub2c8\ub2e4. \ubd88\uacfc \uba87 \ub144 \uc804\ub9cc \ud574\ub3c4 \ubd88\uac00\ub2a5\ud574 \ubcf4\uc600\ub358 \uc77c\uc785\ub2c8\ub2e4. \uc0dd\uc131\ud615 AI\uc5d0 \uae30\uc5c5\uc758 \uc0dd\uc0b0\uc131\uacfc \uc218\uc775\uc744 \uac1c\uc120\ud560 \uc218 \uc788\ub294 \uc5c4\uccad\ub09c \uc7a0\uc7ac\ub825\uc774 \uc788\ub2e4\uace0 \ud310\ub2e8\ud55c \uae30\uc5c5\uc758 \uacbd\uc601\uc9c4\ub4e4\uc740 \uc0dd\uc131\ud615 AI\uc758 \ub2e4\uc591\ud55c \ud65c\uc6a9 \ubc29\uc2dd\uc744 \uc5f0\uad6c\ud558\uace0 \uc788\uc2b5\ub2c8\ub2e4.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/korea/post/future-generative-ai-what-enterprises-need-to-know-kr",
+            "publish_date": "March 12, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle Korea Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "x-raw-image:///9dc3e57af6392c662bd9dd1afbbf3328b7c9a18ceda3a462ec0fb9b08b86a854"
+          }
+        ]
+      }
+    }
+  ]
+}

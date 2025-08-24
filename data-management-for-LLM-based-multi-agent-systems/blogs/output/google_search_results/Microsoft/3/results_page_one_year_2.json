@@ -1,0 +1,151 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://techcommunity.microsoft.com/t5/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "13",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://techcommunity.microsoft.com/t5/ after:2023-08-10 before:2024-08-10",
+        "count": 3,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://techcommunity.microsoft.com/t5/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "13",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://techcommunity.microsoft.com/t5/ after:2023-08-10 before:2024-08-10",
+        "count": 3,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.145611,
+    "formattedSearchTime": "0.15",
+    "totalResults": "13",
+    "formattedTotalResults": "13"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "General availability of vector search and semantic ranker in Azure AI ...",
+      "htmlTitle": "General availability of vector search and semantic ranker in Azure AI ...",
+      "link": "https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/announcing-general-availability-of-vector-search-and-semantic/ba-p/3978525",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "Nov 15, 2023 ... Finally, we are broadening our LLM community footprint with integrations with OpenAI Cookbook, LangChain, LlamaIndex, Semantic Kernel and more. We remain\u00a0...",
+      "htmlSnippet": "Nov 15, 2023 <b>...</b> Finally, we are broadening our LLM community footprint with integrations with OpenAI Cookbook, <b>LangChain</b>, LlamaIndex, Semantic Kernel and more. We remain&nbsp;...",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/ai-azure-ai...of.../3978525",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/ai-azure-ai...of.../3978525",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS0zOTc4NTI1LTUyNzA5NmlERjdFMzJGMDMxNDE3RkRB?revision=7",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:width": "536",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "og:title": "General availability of vector search and semantic ranker in Azure AI Search, formerly Azure Cognitive Search",
+            "og:image:height": "303",
+            "og:description": "Explore the new features and capabilities of Azure AI Search, formerly Azure Cognitive Search, with the general availability of vector search and semantic...",
+            "og:video:width": "600",
+            "next-head-count": "31",
+            "article:modified_time": "2023-11-16T11:05:23.656-08:00",
+            "og:video": "https://www.youtube.com/watch?feature=shared&v=Xwx1DJ0OqCk",
+            "viewport": "width=device-width",
+            "og:video:height": "338",
+            "og:url": "https://techcommunity.microsoft.com/t5/azure-ai-services-blog/announcing-general-availability-vector-search/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS0zOTc4NTI1LTUyNzA5NmlERjdFMzJGMDMxNDE3RkRB?revision=7"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Azure Functions: Support for HTTP Streams in Node.js is Generally ...",
+      "htmlTitle": "Azure Functions: Support for HTTP Streams in Node.js is Generally ...",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-functions-support-for-http-streams-in-node-js-is-generally/ba-p/4140209",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "May 21, 2024 ... Check out this GitHub repo to discover the journey of building a generative AI application using LangChain.js and Azure. This demo explores the development\u00a0...",
+      "htmlSnippet": "May 21, 2024 <b>...</b> Check out this GitHub repo to discover the journey of building a generative AI application using <b>LangChain</b>.js and Azure. This demo explores the development&nbsp;...",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/apps-on...for.../4140209",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/apps-on...for.../4140209",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTQwMjA5LTU1NjAxMWk4QkNCMTk4M0YyODIxNTE4?revision=10",
+            "next-head-count": "28",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:width": "367",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "article:modified_time": "2024-05-23T11:26:09.098-07:00",
+            "viewport": "width=device-width",
+            "og:title": "Azure Functions: Support for HTTP Streams in Node.js is Generally Available | Microsoft Community Hub",
+            "og:image:height": "206",
+            "og:url": "https://techcommunity.microsoft.com/blog/appsonazureblog/azure-functions-support-for-http-streams-in-node-js-is-generally-available/4140209",
+            "og:description": "Azure Functions support for HTTP streams in Node.js is now generally available.\u202fWith this feature, customers can stream HTTP requests to and responses from..."
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MTQwMjA5LTU1NjAxMWk4QkNCMTk4M0YyODIxNTE4?revision=10"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Announcing the Winners of the First AI Chat App Hack | Microsoft ...",
+      "htmlTitle": "Announcing the Winners of the First AI Chat App Hack | Microsoft ...",
+      "link": "https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/announcing-the-winners-of-the-first-ai-chat-app-hack/ba-p/4067840",
+      "displayLink": "techcommunity.microsoft.com",
+      "snippet": "Feb 27, 2024 ... The app orchestrates the calls using Langchain agents and multiple \"tools\" that know how to look up regions, find VM types, and get prices, so that it can\u00a0...",
+      "htmlSnippet": "Feb 27, 2024 <b>...</b> The app orchestrates the calls using <b>Langchain</b> agents and multiple &quot;tools&quot; that know how to look up regions, find VM types, and get prices, so that it can&nbsp;...",
+      "formattedUrl": "https://techcommunity.microsoft.com/t5/ai-azure-ai.../4067840",
+      "htmlFormattedUrl": "https://techcommunity.microsoft.com/t5/ai-azure-ai.../4067840",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MDY3ODQwLTU1NTI2MmlCNTk2REIwNkUxREEyQkI0?revision=1",
+            "next-head-count": "24",
+            "twitter:card": "summary_large_image",
+            "og:type": "article",
+            "og:image:width": "1340",
+            "og:site_name": "TECHCOMMUNITY.MICROSOFT.COM",
+            "article:modified_time": "2024-02-27T11:35:04.402-08:00",
+            "viewport": "width=device-width",
+            "og:title": "Announcing the Winners of the First AI Chat App Hack | Microsoft Community Hub",
+            "og:image:height": "450",
+            "og:url": "https://techcommunity.microsoft.com/blog/azure-ai-services-blog/announcing-the-winners-of-the-first-ai-chat-app-hack/4067840",
+            "og:description": "Discover the the winners of our 2024 Microsoft AI Chat App Hack, where developers combined Azure OpenAI with Azure AI Search, CosmosDB, and other Azurre..."
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MDY3ODQwLTU1NTI2MmlCNTk2REIwNkUxREEyQkI0?revision=1"
+          }
+        ]
+      }
+    }
+  ]
+}

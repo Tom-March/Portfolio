@@ -1,0 +1,337 @@
+id,category,confidence,activities,activities_confidence
+1,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[8, 7]"
+2,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+3,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+4,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '5.1. Model Deployment on Cloud']","[6, 5]"
+5,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant', '5.1. Model Deployment on Cloud']","[7, 6]"
+6,2.6. RAG for FM/LLM/GenAI,9,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[7]
+7,2.6. RAG for FM/LLM/GenAI,9,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[8]
+8,2.6. RAG for FM/LLM/GenAI,8,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+9,2.6. RAG for FM/LLM/GenAI,8,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[6, 5]"
+10,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.6. RAG for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+11,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '5.4. Model Serving and Scaling']","[7, 6]"
+12,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.6. RAG for FM/LLM/GenAI', '5.3. Model Monitoring']","[7, 6]"
+13,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.6. RAG for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+14,5.1. Model Deployment on Cloud,8,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '4.1. Model Evaluation']","[7, 6]"
+15,6.1. Model and Prompt Chaining,8,"['5.1. Model Deployment on Cloud', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[7, 6]"
+16,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.6. RAG for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[9, 7]"
+17,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.2. Prompt Engineering Techniques']","[7, 6]"
+19,5.1. Model Deployment on Cloud,8,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+20,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[6, 5]"
+21,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[8, 7]"
+22,5.1. Model Deployment on Cloud,8,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '4.1. Model Evaluation']","[7, 6]"
+24,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+25,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+26,5.1. Model Deployment on Cloud,9,['5.3. Model Monitoring'],[7]
+27,5.1. Model Deployment on Cloud,8,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '4.1. Model Evaluation']","[7, 6]"
+28,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[7, 8]"
+29,2.1. Dataset Collection,8,"['2.2. Dataset Cleaning and Preparation', '4.1. Model Evaluation']","[7, 7]"
+30,7.2. Prompt Engineering Techniques,8,['5.1. Model Deployment on Cloud'],[7]
+31,5.1. Model Deployment on Cloud,8,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[7, 6]"
+33,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[8, 7]"
+35,5.1. Model Deployment on Cloud,8,"['5.3. Model Monitoring', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+36,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[7, 6]"
+37,5.1. Model Deployment on Cloud,8,"['5.3. Model Monitoring', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+38,5.1. Model Deployment on Cloud,8,"['5.3. Model Monitoring', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+39,6.1. Model and Prompt Chaining,8,"['5.1. Model Deployment on Cloud', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[7, 6]"
+42,3.1. Full Parameter Fine-Tuning of a Pre-Trained Model,9,"['5.4. Model Serving and Scaling', '5.1. Model Deployment on Cloud']","[7, 6]"
+44,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+48,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[8, 7]"
+49,5.1. Model Deployment on Cloud,8,"['5.3. Model Monitoring', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+58,5.1. Model Deployment on Cloud,8,"['5.3. Model Monitoring', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+60,2.1. Dataset Collection,8,"['2.2. Dataset Cleaning and Preparation', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+61,5.1. Model Deployment on Cloud,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant', '5.3. Model Monitoring']","[7, 6]"
+62,5.1. Model Deployment on Cloud,8,"['5.3. Model Monitoring', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+64,2.6. RAG for FM/LLM/GenAI,9,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+65,3.1. Full Parameter Fine-Tuning of a Pre-Trained Model,8,"['7.1. Automated Prompt Generation', '6.3. FM/LLM/GenAI Agent, Copilot, or Assistant']","[6, 5]"
+66,5.1. Model Deployment on Cloud,8,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '2.6. RAG for FM/LLM/GenAI']","[7, 9]"
+68,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[7, 6]"
+70,5.1. Model Deployment on Cloud,8,"['5.3. Model Monitoring', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+71,5.1. Model Deployment on Cloud,8,"['5.3. Model Monitoring', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+73,2.1. Dataset Collection,8,"['2.2. Dataset Cleaning and Preparation', '2.3. Dataset Labeling and Annotation']","[7, 6]"
+74,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+75,5.1. Model Deployment on Cloud,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+76,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[7, 8]"
+77,5.1. Model Deployment on Cloud,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+78,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[8, 7]"
+80,5.1. Model Deployment on Cloud,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+81,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[8, 7]"
+83,5.1. Model Deployment on Cloud,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+85,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+86,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '2.6. RAG for FM/LLM/GenAI']","[7, 9]"
+87,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.5. Specialized Databases for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 7]"
+88,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[6, 6]"
+89,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+90,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant', '5.1. Model Deployment on Cloud']","[7, 6]"
+91,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.6. RAG for FM/LLM/GenAI', '5.3. Model Monitoring']","[9, 6]"
+92,2.6. RAG for FM/LLM/GenAI,9,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[8]
+93,4.5. Model Safety and Compliance,8,['4.6. Model Risk and Trust'],[7]
+94,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['3.1. Full Parameter Fine-Tuning of a Pre-Trained Model', '5.1. Model Deployment on Cloud']","[7, 7]"
+96,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+98,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+99,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[7, 6]"
+102,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,9,"['5.1. Model Deployment on Cloud', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[8, 6]"
+103,"6.3. FM/LLM/GenAI Agent, Copilot, or Assistant",8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+104,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+105,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '5.1. Model Deployment on Cloud']","[6, 7]"
+106,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.6. RAG for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[9, 7]"
+107,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+108,2.5. Specialized Databases for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[7, 6]"
+109,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['2.6. RAG for FM/LLM/GenAI'],[9]
+111,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[7, 8]"
+114,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.1. Model and Prompt Chaining', '5.1. Model Deployment on Cloud']","[7, 6]"
+115,6.1. Model and Prompt Chaining,8,"['5.1. Model Deployment on Cloud', '4.1. Model Evaluation']","[7, 6]"
+117,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+118,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+119,2.1. Dataset Collection,8,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[7]
+120,2.6. RAG for FM/LLM/GenAI,9,['2.1. Dataset Collection'],[7]
+121,2.6. RAG for FM/LLM/GenAI,9,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[7, 6]"
+122,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '4.5. Model Safety and Compliance']","[7, 6]"
+123,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant']",[7]
+125,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['3.1. Full Parameter Fine-Tuning of a Pre-Trained Model', '5.1. Model Deployment on Cloud']","[6, 7]"
+126,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+129,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['3.3. Reinforcement Learning from Human Feedback', '5.1. Model Deployment on Cloud']","[7, 6]"
+131,2.5. Specialized Databases for FM/LLM/GenAI,8,"['1.1. Model Requirements Specification', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[6, 7]"
+132,4.1. Model Evaluation,9,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.3. Model Monitoring']","[7, 6]"
+133,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['5.1. Model Deployment on Cloud'],[7]
+134,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+135,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+136,3.1. Full Parameter Fine-Tuning of a Pre-Trained Model,8,"['6.1. Model and Prompt Chaining', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 7]"
+137,2.1. Dataset Collection,8,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[7]
+138,4.1. Model Evaluation,9,"['4.3. Model Fairness and Bias', '4.5. Model Safety and Compliance']","[8, 7]"
+139,2.1. Dataset Collection,8,"['2.2. Dataset Cleaning and Preparation', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 7]"
+140,2.6. RAG for FM/LLM/GenAI,9,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+141,2.6. RAG for FM/LLM/GenAI,9,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[7, 6]"
+142,7.1. Automated Prompt Generation,8,['6.1. Model and Prompt Chaining'],[7]
+144,5.3. Model Monitoring,9,"['4.1. Model Evaluation', '5.1. Model Deployment on Cloud']","[7, 6]"
+146,2.5. Specialized Databases for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+147,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[7, 6]"
+152,2.6. RAG for FM/LLM/GenAI,9,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[7, 7]"
+153,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+154,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+155,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.6. RAG for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[9, 7]"
+156,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+158,6.2. Workflow Orchestration for FM/LLM/GenAI,9,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[8]
+159,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[7, 6]"
+160,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+163,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.6. RAG for FM/LLM/GenAI', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[9, 6]"
+164,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '2.4. Feature Engineering']","[6, 5]"
+165,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '5.3. Model Monitoring']","[7, 6]"
+166,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.6. RAG for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+168,6.1. Model and Prompt Chaining,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant', '5.1. Model Deployment on Cloud']","[7, 6]"
+170,5.1. Model Deployment on Cloud,8,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[7, 6]"
+171,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+172,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.3. FM/LLM/GenAI Agent, Copilot, or Assistant']","[7, 8]"
+173,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.3. FM/LLM/GenAI Agent, Copilot, or Assistant']","[7, 6]"
+177,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+182,6.1. Model and Prompt Chaining,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+183,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+185,4.5. Model Safety and Compliance,8,['4.6. Model Risk and Trust'],[7]
+197,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[7, 6]"
+201,2.6. RAG for FM/LLM/GenAI,8,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[7]
+202,2.5. Specialized Databases for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+203,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.6. RAG for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[9, 7]"
+204,5.1. Model Deployment on Cloud,9,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+205,6.1. Model and Prompt Chaining,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 7]"
+206,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+207,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '5.1. Model Deployment on Cloud']","[6, 7]"
+208,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+210,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['2.5. Specialized Databases for FM/LLM/GenAI', '6.1. Model and Prompt Chaining']","[7, 6]"
+221,2.6. RAG for FM/LLM/GenAI,9,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+223,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '5.1. Model Deployment on Cloud']","[6, 7]"
+225,2.1. Dataset Collection,8,"['5.1. Model Deployment on Cloud', '2.2. Dataset Cleaning and Preparation']","[7, 6]"
+227,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+228,5.1. Model Deployment on Cloud,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+229,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '2.6. RAG for FM/LLM/GenAI']","[6, 7]"
+231,2.1. Dataset Collection,8,['2.5. Specialized Databases for FM/LLM/GenAI'],[7]
+233,2.6. RAG for FM/LLM/GenAI,8,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+234,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant', '5.1. Model Deployment on Cloud']","[7, 6]"
+235,2.5. Specialized Databases for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+237,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+238,2.5. Specialized Databases for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+239,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+241,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+242,2.6. RAG for FM/LLM/GenAI,9,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[7, 6]"
+243,2.5. Specialized Databases for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+244,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+245,2.5. Specialized Databases for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+247,2.6. RAG for FM/LLM/GenAI,9,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[7, 6]"
+248,5.1. Model Deployment on Cloud,9,['5.3. Model Monitoring'],[7]
+249,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '5.1. Model Deployment on Cloud']","[7, 7]"
+253,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '5.1. Model Deployment on Cloud']","[6, 7]"
+255,2.6. RAG for FM/LLM/GenAI,9,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[7, 6]"
+256,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['3.1. Full Parameter Fine-Tuning of a Pre-Trained Model', '5.1. Model Deployment on Cloud']","[7, 6]"
+258,None,1,[],[1]
+264,5.1. Model Deployment on Cloud,9,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[8, 7]"
+266,"6.3. FM/LLM/GenAI Agent, Copilot, or Assistant",8,"['6.1. Model and Prompt Chaining', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+268,2.5. Specialized Databases for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '2.4. Feature Engineering']","[7, 6]"
+269,None,1,[],[1]
+271,2.5. Specialized Databases for FM/LLM/GenAI,9,['2.1. Dataset Collection'],[5]
+283,None,1,[],[1]
+299,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.5. Specialized Databases for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 7]"
+302,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '7.1. Automated Prompt Generation']","[7, 6]"
+303,6.2. Workflow Orchestration for FM/LLM/GenAI,9,['6.1. Model and Prompt Chaining'],[8]
+304,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['7.1. Automated Prompt Generation', '2.1. Dataset Collection']","[7, 6]"
+305,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.1. Model and Prompt Chaining', '5.1. Model Deployment on Cloud']","[7, 6]"
+306,None,1,[],[1]
+307,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant', '5.1. Model Deployment on Cloud']","[7, 6]"
+308,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['5.1. Model Deployment on Cloud'],[7]
+309,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+310,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.5. Specialized Databases for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+311,6.2. Workflow Orchestration for FM/LLM/GenAI,9,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant']",[8]
+312,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.1. Model and Prompt Chaining', '6.3. FM/LLM/GenAI Agent, Copilot, or Assistant']","[7, 7]"
+313,2.6. RAG for FM/LLM/GenAI,9,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+314,6.1. Model and Prompt Chaining,8,"['7.1. Automated Prompt Generation', '5.1. Model Deployment on Cloud']","[7, 6]"
+315,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+316,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 7]"
+319,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+320,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['7.2. Prompt Engineering Techniques'],[7]
+322,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.1. Model and Prompt Chaining', '5.1. Model Deployment on Cloud']","[7, 6]"
+323,"6.3. FM/LLM/GenAI Agent, Copilot, or Assistant",9,"['6.1. Model and Prompt Chaining', '5.1. Model Deployment on Cloud']","[7, 6]"
+325,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[6, 5]"
+326,5.1. Model Deployment on Cloud,8,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '5.3. Model Monitoring']","[7, 6]"
+327,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '7.1. Automated Prompt Generation']","[7, 6]"
+328,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.1. Model and Prompt Chaining', '7.2. Prompt Engineering Techniques']","[7, 6]"
+329,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+330,6.1. Model and Prompt Chaining,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+332,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+333,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+334,None,1,[],[1]
+335,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+337,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+338,6. FM/LLM/GenAI-Based System Architecture or Orchestration,8,['5. FM/LLM/GenAI Model Deployment and Operation'],[6]
+339,2.6. RAG for FM/LLM/GenAI,9,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[7]
+340,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+341,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant']",[7]
+342,6.2. Workflow Orchestration for FM/LLM/GenAI,9,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[8]
+343,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+344,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+345,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+346,7.1. Automated Prompt Generation,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant', '4.4. Model Explainability and Interpretability']","[7, 6]"
+347,7.2. Prompt Engineering Techniques,9,['6.4. Guardrails for FM/LLM/GenAI'],[7]
+348,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+349,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+350,"6.3. FM/LLM/GenAI Agent, Copilot, or Assistant",9,"['6.1. Model and Prompt Chaining', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+351,6.1. Model and Prompt Chaining,8,"['7.1. Automated Prompt Generation', '5.1. Model Deployment on Cloud']","[7, 6]"
+353,6. FM/LLM/GenAI-Based System Architecture or Orchestration,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+354,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[7]
+355,4.2. Testing Strategies for FM/LLM/GenAI Models,9,['4.1. Model Evaluation'],[6]
+356,6.2. Workflow Orchestration for FM/LLM/GenAI,9,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+358,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+359,2.5. Specialized Databases for FM/LLM/GenAI,8,['2.1. Dataset Collection'],[6]
+360,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+362,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+363,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '7.1. Automated Prompt Generation']","[7, 6]"
+364,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+365,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.1. Model and Prompt Chaining', '5.1. Model Deployment on Cloud']","[7, 6]"
+366,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['7.1. Automated Prompt Generation', '7.2. Prompt Engineering Techniques']","[7, 6]"
+367,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+369,6.2. Workflow Orchestration for FM/LLM/GenAI,9,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant']",[7]
+372,6.1. Model and Prompt Chaining,8,"['7.1. Automated Prompt Generation', '5.1. Model Deployment on Cloud']","[7, 6]"
+376,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+377,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+378,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['6.1. Model and Prompt Chaining', '7.1. Automated Prompt Generation']","[6, 5]"
+379,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[7]
+380,2.5. Specialized Databases for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[6, 5]"
+381,6.2. Workflow Orchestration for FM/LLM/GenAI,9,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[8]
+382,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+383,5.3. Model Monitoring,8,['5.4. Model Serving and Scaling'],[7]
+385,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['7.1. Automated Prompt Generation', '7.2. Prompt Engineering Techniques']","[6, 6]"
+386,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.1. Model and Prompt Chaining'],[7]
+387,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+388,5.2. Model Deployment on Device,8,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[7]
+389,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.1. Model and Prompt Chaining'],[7]
+393,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+394,5.2. Model Deployment on Device,8,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[7]
+395,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant']",[7]
+396,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.1. Model and Prompt Chaining'],[7]
+397,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '5.3. Model Monitoring']","[7, 6]"
+398,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+399,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+400,2.5. Specialized Databases for FM/LLM/GenAI,9,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+403,6.2. Workflow Orchestration for FM/LLM/GenAI,9,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[8]
+404,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant', '5.1. Model Deployment on Cloud']","[7, 6]"
+405,2.6. RAG for FM/LLM/GenAI,8,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[7]
+406,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.1. Model and Prompt Chaining', '5.1. Model Deployment on Cloud']","[7, 6]"
+410,7.2. Prompt Engineering Techniques,8,['6.2. Workflow Orchestration for FM/LLM/GenAI'],[7]
+417,6.1. Model and Prompt Chaining,8,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '7.1. Automated Prompt Generation']","[7, 6]"
+420,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+421,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '5.3. Model Monitoring']","[7, 6]"
+422,2.6. RAG for FM/LLM/GenAI,9,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+423,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.1. Model and Prompt Chaining', '5.1. Model Deployment on Cloud']","[7, 6]"
+424,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+425,5.1. Model Deployment on Cloud,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+426,2.6. RAG for FM/LLM/GenAI,8,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.3. Model Monitoring']","[7, 6]"
+427,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '5.3. Model Monitoring']","[7, 6]"
+429,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+430,2.5. Specialized Databases for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+433,2.6. RAG for FM/LLM/GenAI,9,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+434,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant', '5.1. Model Deployment on Cloud']","[7, 6]"
+435,2.6. RAG for FM/LLM/GenAI,9,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[7, 7]"
+436,6.4. Guardrails for FM/LLM/GenAI,9,"['6.1. Model and Prompt Chaining', '5.3. Model Monitoring']","[7, 6]"
+437,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.1. Model and Prompt Chaining', '7.1. Automated Prompt Generation']","[7, 6]"
+438,2.6. RAG for FM/LLM/GenAI,9,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[7, 6]"
+439,"6.3. FM/LLM/GenAI Agent, Copilot, or Assistant",9,"['6.1. Model and Prompt Chaining', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+440,5.1. Model Deployment on Cloud,9,['5.3. Model Monitoring'],[8]
+442,2.6. RAG for FM/LLM/GenAI,9,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.3. Model Monitoring']","[7, 6]"
+443,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.6. RAG for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[9, 7]"
+445,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '2.6. RAG for FM/LLM/GenAI']","[7, 9]"
+446,2.6. RAG for FM/LLM/GenAI,9,"['5.1. Model Deployment on Cloud', '5.3. Model Monitoring']","[8, 7]"
+447,5.1. Model Deployment on Cloud,8,"['5.2. Model Deployment on Device', '5.3. Model Monitoring']","[9, 7]"
+448,6.1. Model and Prompt Chaining,8,['7.2. Prompt Engineering Techniques'],[7]
+449,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.3. FM/LLM/GenAI Agent, Copilot, or Assistant', '5.1. Model Deployment on Cloud']","[7, 6]"
+450,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '2.6. RAG for FM/LLM/GenAI']","[7, 9]"
+452,5.1. Model Deployment on Cloud,8,"['5.3. Model Monitoring', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+453,5.1. Model Deployment on Cloud,8,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[7, 6]"
+454,4.1. Model Evaluation,9,['4.2. Testing Strategies for FM/LLM/GenAI Models'],[7]
+455,5.1. Model Deployment on Cloud,8,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.3. Model Monitoring']","[7, 6]"
+457,6.4. Guardrails for FM/LLM/GenAI,9,"['5.1. Model Deployment on Cloud', '5.3. Model Monitoring']","[7, 6]"
+458,5.1. Model Deployment on Cloud,8,['5.4. Model Serving and Scaling'],[7]
+459,2.6. RAG for FM/LLM/GenAI,9,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.3. Model Monitoring']","[7, 6]"
+461,6.1. Model and Prompt Chaining,8,"['5.1. Model Deployment on Cloud', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[7, 6]"
+462,3.1. Full Parameter Fine-Tuning of a Pre-Trained Model,9,"['4.1. Model Evaluation', '4.2. Testing Strategies for FM/LLM/GenAI Models']","[7, 6]"
+464,3.1. Full Parameter Fine-Tuning of a Pre-Trained Model,8,"['6.1. Model and Prompt Chaining', '5.1. Model Deployment on Cloud']","[7, 6]"
+465,2.1. Dataset Collection,8,"['5.1. Model Deployment on Cloud', '2.2. Dataset Cleaning and Preparation']","[7, 6]"
+466,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[7, 6]"
+467,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['3.1. Full Parameter Fine-Tuning of a Pre-Trained Model', '5.1. Model Deployment on Cloud']","[7, 6]"
+469,2.6. RAG for FM/LLM/GenAI,9,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[7, 7]"
+471,Model Deployment on Cloud,8,['Model Monitoring'],[7]
+473,3.1. Full Parameter Fine-Tuning of a Pre-Trained Model,8,"['2.2. Dataset Cleaning and Preparation', '5.1. Model Deployment on Cloud']","[7, 7]"
+474,2.6. RAG for FM/LLM/GenAI,9,"['5.1. Model Deployment on Cloud', '2.1. Dataset Collection']","[7, 6]"
+475,3.1. Full Parameter Fine-Tuning of a Pre-Trained Model,9,['4.1. Model Evaluation'],[7]
+476,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[7, 8]"
+477,FM/LLM/GenAI-Based System Architecture or Orchestration,8,['FM/LLM/GenAI Model Deployment and Operation'],[7]
+478,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.1. Model and Prompt Chaining']","[7, 6]"
+479,5.1. Model Deployment on Cloud,8,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '3.1. Full Parameter Fine-Tuning of a Pre-Trained Model']","[7, 6]"
+481,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+482,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['6.1. Model and Prompt Chaining', '5.1. Model Deployment on Cloud']","[7, 6]"
+483,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+484,5.1. Model Deployment on Cloud,8,"['6.1. Model and Prompt Chaining', '6.2. Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+485,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+486,6.1. Model and Prompt Chaining,8,"['7.1. Automated Prompt Generation', '7.2. Prompt Engineering Techniques']","[7, 7]"
+487,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '5.1. Model Deployment on Cloud']","[6, 7]"
+490,6.1. Model and Prompt Chaining,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+491,6.1. Model and Prompt Chaining,8,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+492,2.6. RAG for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '5.3. Model Monitoring']","[6, 5]"
+496,2.6. RAG for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[7, 6]"
+497,Dataset Collection,8,"['Model Deployment on Cloud', 'Workflow Orchestration for FM/LLM/GenAI']","[7, 6]"
+498,5.1. Model Deployment on Cloud,8,"['5.3. Model Monitoring', '5.4. Model Serving and Scaling']","[7, 7]"
+508,7.1. Automated Prompt Generation,8,['7.2. Prompt Engineering Techniques'],[7]
+512,Model Deployment on Cloud,8,['Model Monitoring'],[7]
+517,5.1. Model Deployment on Cloud,9,"['5.3. Model Monitoring', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+518,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+527,2.5. Specialized Databases for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+530,2.6. RAG for FM/LLM/GenAI,9,['2.1. Dataset Collection'],[6]
+531,4.5. Model Safety and Compliance,8,['4.6. Model Risk and Trust'],[7]
+532,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+534,4.1. Model Evaluation,9,['4.3. Model Fairness and Bias'],[6]
+535,2.5. Specialized Databases for FM/LLM/GenAI,8,"['6.5. Platforms/Tools/Studios for FM/LLM/GenAI', '1.2. Data Requirements Specification']","[7, 6]"
+537,2.5. Specialized Databases for FM/LLM/GenAI,9,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[6, 6]"
+539,2.6. RAG for FM/LLM/GenAI,9,"['5.1. Model Deployment on Cloud', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"
+540,5.1. Model Deployment on Cloud,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+541,6.5. Platforms/Tools/Studios for FM/LLM/GenAI,8,"['2.5. Specialized Databases for FM/LLM/GenAI', '5.1. Model Deployment on Cloud']","[7, 6]"
+542,6.2. Workflow Orchestration for FM/LLM/GenAI,8,"['5.1. Model Deployment on Cloud', '7.1. Automated Prompt Generation']","[7, 6]"
+545,6.2. Workflow Orchestration for FM/LLM/GenAI,9,['6.1. Model and Prompt Chaining'],[7]
+546,6.2. Workflow Orchestration for FM/LLM/GenAI,8,['6.5. Platforms/Tools/Studios for FM/LLM/GenAI'],[7]
+547,2.6. RAG for FM/LLM/GenAI,8,"['2.1. Dataset Collection', '2.2. Dataset Cleaning and Preparation']","[6, 6]"
+550,5.1. Model Deployment on Cloud,8,"['6.2. Workflow Orchestration for FM/LLM/GenAI', '6.5. Platforms/Tools/Studios for FM/LLM/GenAI']","[7, 6]"

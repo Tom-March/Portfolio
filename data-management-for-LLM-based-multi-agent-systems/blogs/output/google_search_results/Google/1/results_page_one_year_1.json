@@ -1,0 +1,454 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blog.google/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "9",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blog.google/ after:2023-08-10 before:2024-08-10",
+        "count": 9,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.215634,
+    "formattedSearchTime": "0.22",
+    "totalResults": "9",
+    "formattedTotalResults": "9"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Go Bananas with Illumination's Despicable Me 4 on Waze",
+      "htmlTitle": "Go Bananas with Illumination&#39;s Despicable Me 4 on Waze",
+      "link": "https://blog.google/waze/go-bananas-with-illuminations-despicable-me-4-on-waze/",
+      "displayLink": "blog.google",
+      "snippet": "Jun 26, 2024 ... Starting today, you can check out Waze's latest driving experience celebrating the release of Illumination's Despicable Me 4 in theaters on July 3. The Minions\u00a0...",
+      "htmlSnippet": "Jun 26, 2024 <b>...</b> Starting today, you can check out Waze&#39;s latest driving experience celebrating the release of Illumination&#39;s Despicable Me 4 in theaters on July 3. The <b>Minions</b>&nbsp;...",
+      "formattedUrl": "https://blog.google/.../go-bananas-with-illuminations-despicable-me-4-on-w...",
+      "htmlFormattedUrl": "https://blog.google/.../go-bananas-with-illuminations-despicable-me-4-on-w...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyc4BvW8e2IcnOW5D4zVejkp4xYnk_5q5Ssj7l6oK5DjyRfr2QmEXdzPw&s",
+            "width": "299",
+            "height": "168"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Minions-KeyVisual-Blog_1_1_pJ3dfUh.width-1300.png",
+            "og:type": "article",
+            "article:published_time": "2024-06-26",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Go Bananas with Illumination\u2019s Despicable Me 4 on Waze",
+            "og:site_name": "Google",
+            "twitter:url": "https://blog.google/waze/go-bananas-with-illuminations-despicable-me-4-on-waze/",
+            "og:title": "Go Bananas with Illumination\u2019s Despicable Me 4 on Waze",
+            "gtm-tag": "GTM-TRV24V",
+            "optimize_experiments": "[]",
+            "og:description": "Check out Waze\u2019s latest driving experience with Despicable Me 4.",
+            "article:publisher": "https://www.facebook.com/Google/",
+            "twitter:image:src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Minions-KeyVisual-Blog_1_1_pJ3dfUh.width-1300.png",
+            "article-author": "Waze",
+            "twitter:site": "@google",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0",
+            "twitter:description": "Check out Waze\u2019s latest driving experience with Despicable Me 4.",
+            "og:url": "https://blog.google/waze/go-bananas-with-illuminations-despicable-me-4-on-waze/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Minions-KeyVisual-Blog_1_1_pJ3dfUh.width-1300.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Introducing Gemini 1.5, Google's next-generation AI model",
+      "htmlTitle": "Introducing Gemini 1.5, Google&#39;s next-generation AI model",
+      "link": "https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/",
+      "displayLink": "blog.google",
+      "snippet": "Feb 15, 2024 ... Gemini 1.5 Pro maintains high levels of performance even as its context window increases. In the Needle In A Haystack (NIAH) evaluation, where a small piece of\u00a0...",
+      "htmlSnippet": "Feb 15, 2024 <b>...</b> Gemini 1.5 Pro maintains high levels of performance even as its context window increases. In the Needle In A <b>Haystack</b> (NIAH) evaluation, where a small piece of&nbsp;...",
+      "formattedUrl": "https://blog.google/.../google-gemini-next-generation-model-february-202...",
+      "htmlFormattedUrl": "https://blog.google/.../google-gemini-next-generation-model-february-202...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg7ss3Xk6umi8KGQPnXHG9mtHr7n-wEwf52UaUnzzaaQ1ab-_R4566MZXP&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/final_gemini_1.5_blog_social_share_800x418.width-1300.png",
+            "og:type": "article",
+            "article:published_time": "2024-02-15",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Our next-generation model: Gemini 1.5",
+            "og:site_name": "Google",
+            "twitter:url": "https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/",
+            "og:title": "Our next-generation model: Gemini 1.5",
+            "gtm-tag": "GTM-TRV24V",
+            "optimize_experiments": "[]",
+            "og:description": "Gemini 1.5 delivers dramatically enhanced performance, with a breakthrough in long-context understanding across modalities.",
+            "article:publisher": "https://www.facebook.com/Google/",
+            "twitter:image:src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/final_gemini_1.5_blog_social_share_800x418.width-1300.png",
+            "article-author": "Sundar Pichai, Demis Hassabis",
+            "twitter:site": "@google",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0",
+            "twitter:description": "Gemini 1.5 delivers dramatically enhanced performance, with a breakthrough in long-context understanding across modalities.",
+            "og:url": "https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/final_gemini_1.5_blog_social_share_800x418.width-1300.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Un importante traguardo per BigQuery e AlloyDB con gli ...",
+      "htmlTitle": "Un importante traguardo per BigQuery e AlloyDB con gli ...",
+      "link": "https://blog.google/intl/it-it/prodotti/cloud/un-importante-traguardo-per-bigquery-e-alloydb-con-gli-aggiornamenti-abilitati-dallia/",
+      "displayLink": "blog.google",
+      "snippet": "Feb 29, 2024 ... ... LangChain, un framework per lo sviluppo di applicazioni basate su modelli di linguaggio.Tutte queste funzionalit\u00e0 di database si uniscono alle nostre\u00a0...",
+      "htmlSnippet": "Feb 29, 2024 <b>...</b> ... <b>LangChain</b>, un framework per lo sviluppo di applicazioni basate su modelli di linguaggio.Tutte queste funzionalit\u00e0 di database si uniscono alle nostre&nbsp;...",
+      "formattedUrl": "https://blog.google/.../un-importante-traguardo-per-bigquery-e-alloydb-con...",
+      "htmlFormattedUrl": "https://blog.google/.../un-importante-traguardo-per-bigquery-e-alloydb-con...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrHXoDDBbOvS_n3R95-WSrg7o0I3hFb0O-P13Y51vZ0-vHUrHjrQ-zzyg&s",
+            "width": "225",
+            "height": "225"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20250319-1634",
+            "og:type": "article",
+            "article:published_time": "2024-02-29",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Un importante traguardo per BigQuery e AlloyDB con gli aggiornamenti abilitati dall\u2019IA",
+            "og:site_name": "Google",
+            "twitter:url": "https://blog.google/intl/it-it/prodotti/cloud/un-importante-traguardo-per-bigquery-e-alloydb-con-gli-aggiornamenti-abilitati-dallia/",
+            "og:title": "Un importante traguardo per BigQuery e AlloyDB con gli aggiornamenti abilitati dall\u2019IA",
+            "gtm-tag": "GTM-TRV24V",
+            "optimize_experiments": "[]",
+            "og:description": "Sebbene l&#x27;IA generativa sia una tecnologia rivoluzionaria che sta trasformando i comparti industriali e le operazioni aziendali, il suo successo dipende dai dati. I\u2026",
+            "article:publisher": "https://www.facebook.com/Google/",
+            "twitter:image:src": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20250319-1634",
+            "article-author": "Brad Calder",
+            "twitter:site": "@google",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0",
+            "og:url": "https://blog.google/intl/it-it/prodotti/cloud/un-importante-traguardo-per-bigquery-e-alloydb-con-gli-aggiornamenti-abilitati-dallia/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20250319-1634"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Nosso modelo de pr\u00f3xima gera\u00e7\u00e3o: Gemini 1.5",
+      "htmlTitle": "Nosso modelo de pr\u00f3xima gera\u00e7\u00e3o: Gemini 1.5",
+      "link": "https://blog.google/intl/pt-br/novidades/nosso-modelo-de-proxima-geracao-gemini-15/",
+      "displayLink": "blog.google",
+      "snippet": "Feb 15, 2024 ... O Gemini 1.5 Pro mant\u00e9m altos n\u00edveis de desempenho mesmo quando sua janela de contexto aumenta. Na avalia\u00e7\u00e3o Needle In A Haystack (NIAH), onde um pequeno peda\u00e7o\u00a0...",
+      "htmlSnippet": "Feb 15, 2024 <b>...</b> O Gemini 1.5 Pro mant\u00e9m altos n\u00edveis de desempenho mesmo quando sua janela de contexto aumenta. Na avalia\u00e7\u00e3o Needle In A <b>Haystack</b> (NIAH), onde um pequeno peda\u00e7o&nbsp;...",
+      "formattedUrl": "https://blog.google/intl/pt.../nosso-modelo-de-proxima-geracao-gemini-15/",
+      "htmlFormattedUrl": "https://blog.google/intl/pt.../nosso-modelo-de-proxima-geracao-gemini-15/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8aA0_KQcNl8AgXXm9_O4PcZE-P1nKBEmgO86zda9mJuQKwR0lQZhsadQ&s",
+            "width": "299",
+            "height": "169"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini1.5_20240216_Hero.width-1300.png",
+            "og:type": "article",
+            "article:published_time": "2024-02-15",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Nosso modelo de pr\u00f3xima gera\u00e7\u00e3o: Gemini 1.5",
+            "og:site_name": "Google",
+            "twitter:url": "https://blog.google/intl/pt-br/novidades/nosso-modelo-de-proxima-geracao-gemini-15/",
+            "og:title": "Nosso modelo de pr\u00f3xima gera\u00e7\u00e3o: Gemini 1.5",
+            "gtm-tag": "GTM-TRV24V",
+            "optimize_experiments": "[]",
+            "og:description": "O modelo oferece desempenho radicalmente aprimorado, com um avan\u00e7o na compreens\u00e3o de contextos longos e entre modalidades.",
+            "article:publisher": "https://www.facebook.com/Google/",
+            "twitter:image:src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini1.5_20240216_Hero.width-1300.png",
+            "article-author": "Sundar Pichai, Demis Hassabis",
+            "twitter:site": "@google",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0",
+            "twitter:description": "O modelo oferece desempenho radicalmente aprimorado, com um avan\u00e7o na compreens\u00e3o de contextos longos e entre modalidades.",
+            "og:url": "https://blog.google/intl/pt-br/novidades/nosso-modelo-de-proxima-geracao-gemini-15/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini1.5_20240216_Hero.width-1300.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "\uad6c\uae00\uc758 \ucc28\uc138\ub300 \ubaa8\ub378: \uc81c\ubbf8\ub098\uc774 1.5",
+      "htmlTitle": "\uad6c\uae00\uc758 \ucc28\uc138\ub300 \ubaa8\ub378: \uc81c\ubbf8\ub098\uc774 1.5",
+      "link": "https://blog.google/intl/ko-kr/products/explore-get-answers/google-gemini-next-generation-model-february-2024-kr/",
+      "displayLink": "blog.google",
+      "snippet": "Feb 16, 2024 ... \ud2b9\uc815 \uc0ac\uc2e4\uc774\ub098 \uc9c4\uc220\uc774 \ud3ec\ud568\ub41c \uc791\uc740 \ud14d\uc2a4\ud2b8 \uc870\uac01\uc744 \uae34 \ud14d\uc2a4\ud2b8 \ube14\ub85d \uc548\uc5d0 \uc758\ub3c4\uc801\uc73c\ub85c \ubc30\uce58\ud558\ub294 NIAH(Needle In A Haystack) \ud3c9\uac00\uc5d0\uc11c \uc81c\ubbf8\ub098\uc774 1.5 \ud504\ub85c\ub294 100\ub9cc \ud1a0\ud070\u00a0...",
+      "htmlSnippet": "Feb 16, 2024 <b>...</b> \ud2b9\uc815 \uc0ac\uc2e4\uc774\ub098 \uc9c4\uc220\uc774 \ud3ec\ud568\ub41c \uc791\uc740 \ud14d\uc2a4\ud2b8 \uc870\uac01\uc744 \uae34 \ud14d\uc2a4\ud2b8 \ube14\ub85d \uc548\uc5d0 \uc758\ub3c4\uc801\uc73c\ub85c \ubc30\uce58\ud558\ub294 NIAH(Needle In A <b>Haystack</b>) \ud3c9\uac00\uc5d0\uc11c \uc81c\ubbf8\ub098\uc774 1.5 \ud504\ub85c\ub294 100\ub9cc \ud1a0\ud070&nbsp;...",
+      "formattedUrl": "https://blog.google/.../google-gemini-next-generation-model-february-202...",
+      "htmlFormattedUrl": "https://blog.google/.../google-gemini-next-generation-model-february-202...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8aA0_KQcNl8AgXXm9_O4PcZE-P1nKBEmgO86zda9mJuQKwR0lQZhsadQ&s",
+            "width": "299",
+            "height": "169"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini1.5_20240216_Hero.width-1300.png",
+            "og:type": "article",
+            "article:published_time": "2024-02-16",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "\uad6c\uae00\uc758 \ucc28\uc138\ub300 \ubaa8\ub378: \uc81c\ubbf8\ub098\uc774 1.5",
+            "og:site_name": "Google",
+            "twitter:url": "https://blog.google/intl/ko-kr/products/explore-get-answers/google-gemini-next-generation-model-february-2024-kr/",
+            "og:title": "\uad6c\uae00\uc758 \ucc28\uc138\ub300 \ubaa8\ub378: \uc81c\ubbf8\ub098\uc774 1.5",
+            "gtm-tag": "GTM-TRV24V",
+            "optimize_experiments": "[]",
+            "og:description": "\uc81c\ubbf8\ub098\uc774\uc5d0 \uad00\ud55c \uc774\uc57c\uae30\ub97c \uc774\uc5b4\uac00\ub294 \ubaa8\ub378 \ube14\ub85c\uadf8\uc785\ub2c8\ub2e4. \uc81c\ubbf8\ub098\uc774 1.5 \ud504\ub85c\uc640 MoE(Mixture-of-Experts)\uc758 \ubc1c\uc804, \uc81c\ubbf8\ub098\uc774 \uc6b8\ud2b8\ub77c \ucd9c\uc2dc, \ucd5c\uadfc \uad6c\uae00\uc758 \ucc45\uc784\uac10 \ubc0f \uc548\uc804\uc131 \uad00\ub828 \uc0ac\ud56d\uc5d0 \ub300\ud574\uc11c\ub3c4 \uc54c\ub824\ub4dc\ub9bd\ub2c8\ub2e4.",
+            "article:publisher": "https://www.facebook.com/Google/",
+            "twitter:image:src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini1.5_20240216_Hero.width-1300.png",
+            "article-author": "\ub370\ubbf8\uc2a4 \ud558\uc0ac\ube44\uc2a4(Demis Hassabis)",
+            "twitter:site": "@google",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0",
+            "twitter:description": "\uc81c\ubbf8\ub098\uc774\uc5d0 \uad00\ud55c \uc774\uc57c\uae30\ub97c \uc774\uc5b4\uac00\ub294 \ubaa8\ub378 \ube14\ub85c\uadf8\uc785\ub2c8\ub2e4. \uc81c\ubbf8\ub098\uc774 1.5 \ud504\ub85c\uc640 MoE(Mixture-of-Experts)\uc758 \ubc1c\uc804, \uc81c\ubbf8\ub098\uc774 \uc6b8\ud2b8\ub77c \ucd9c\uc2dc, \ucd5c\uadfc \uad6c\uae00\uc758 \ucc45\uc784\uac10 \ubc0f \uc548\uc804\uc131 \uad00\ub828 \uc0ac\ud56d\uc5d0 \ub300\ud574\uc11c\ub3c4 \uc54c\ub824\ub4dc\ub9bd\ub2c8\ub2e4.",
+            "og:url": "https://blog.google/intl/ko-kr/products/explore-get-answers/google-gemini-next-generation-model-february-2024-kr/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini1.5_20240216_Hero.width-1300.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Google Cloud \u6b63\u5f0f\u63a8\u51faDuet AI for Developer \u8207Duet AI in Security ...",
+      "htmlTitle": "Google Cloud \u6b63\u5f0f\u63a8\u51faDuet AI for Developer \u8207Duet AI in Security ...",
+      "link": "https://blog.google/intl/zh-tw/products/cloud/2023_12_duet-ai-for-developers-and-in-security-operations_07514920/",
+      "displayLink": "blog.google",
+      "snippet": "Dec 14, 2023 ... \u85c9\u7531\u77e5\u8b58\u5eab\u5408\u4f5c\u5925\u4f34Datadog\u3001JetBrains \u548cLangchain \u7684\u5354\u52a9\uff0cDuet AI for Developers \u80fd\u5920\u8f15\u9b06\u64f7\u53d6\u5408\u4f5c\u5925\u4f34\u7684\u8cc7\u8a0a\uff0c\u5305\u62ec\u5982\u4f55\u59a5\u5584\u89e3\u6c7a\u5e38\u898b\u751f\u7522\u554f\u984c\u548c\u6f0f\u6d1e\uff0c\u6216\u662f\u5982\u4f55\u81ea\u52d5\u5316\u8edf\u9ad4\u00a0...",
+      "htmlSnippet": "Dec 14, 2023 <b>...</b> \u85c9\u7531\u77e5\u8b58\u5eab\u5408\u4f5c\u5925\u4f34Datadog\u3001JetBrains \u548c<b>Langchain</b> \u7684\u5354\u52a9\uff0cDuet AI for Developers \u80fd\u5920\u8f15\u9b06\u64f7\u53d6\u5408\u4f5c\u5925\u4f34\u7684\u8cc7\u8a0a\uff0c\u5305\u62ec\u5982\u4f55\u59a5\u5584\u89e3\u6c7a\u5e38\u898b\u751f\u7522\u554f\u984c\u548c\u6f0f\u6d1e\uff0c\u6216\u662f\u5982\u4f55\u81ea\u52d5\u5316\u8edf\u9ad4&nbsp;...",
+      "formattedUrl": "https://blog.google/.../2023_12_duet-ai-for-developers-and-in-security-ope...",
+      "htmlFormattedUrl": "https://blog.google/.../2023_12_duet-ai-for-developers-and-in-security-ope...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrHXoDDBbOvS_n3R95-WSrg7o0I3hFb0O-P13Y51vZ0-vHUrHjrQ-zzyg&s",
+            "width": "225",
+            "height": "225"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20250319-1634",
+            "og:type": "article",
+            "article:published_time": "2023-12-14",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Google Cloud \u6b63\u5f0f\u63a8\u51fa Duet AI for Developer \u8207 Duet AI in Security Operations",
+            "og:site_name": "Google",
+            "twitter:url": "https://blog.google/intl/zh-tw/products/cloud/2023_12_duet-ai-for-developers-and-in-security-operations_07514920/",
+            "og:title": "Google Cloud \u6b63\u5f0f\u63a8\u51fa Duet AI for Developer \u8207 Duet AI in Security Operations",
+            "gtm-tag": "GTM-TRV24V",
+            "optimize_experiments": "[]",
+            "og:description": "Google Cloud \u63a8\u51fa Duet AI\uff0c\u70ba\u958b\u767c\u8005\u548c\u5b89\u5168\u5718\u968a\u63d0\u4f9b AI \u8f14\u52a9\u5de5\u5177\uff0c\u63d0\u5347\u5de5\u4f5c\u6548\u7387\u3002Duet AI for Developers \u53ef\u5354\u52a9\u958b\u767c\u4eba\u54e1\u52a0\u901f\u7de8\u5beb\u7a0b\u5f0f\u78bc\u3001\u9032\u884c\u6545\u969c\u6392\u9664\uff0c\u800c Duet AI in Security Operations \u5247\u80fd\u5e6b\u52a9\u5b89\u5168\u5718\u968a\u66f4\u5feb\u5075\u6e2c\u4e26\u61c9\u5c0d\u5a01\u8105\u3002",
+            "article:publisher": "https://www.facebook.com/Google/",
+            "twitter:image:src": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20250319-1634",
+            "article-author": "Brad Calder",
+            "twitter:site": "@google",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0",
+            "twitter:description": "Google Cloud \u63a8\u51fa Duet AI\uff0c\u70ba\u958b\u767c\u8005\u548c\u5b89\u5168\u5718\u968a\u63d0\u4f9b AI \u8f14\u52a9\u5de5\u5177\uff0c\u63d0\u5347\u5de5\u4f5c\u6548\u7387\u3002Duet AI for Developers \u53ef\u5354\u52a9\u958b\u767c\u4eba\u54e1\u52a0\u901f\u7de8\u5beb\u7a0b\u5f0f\u78bc\u3001\u9032\u884c\u6545\u969c\u6392\u9664\uff0c\u800c Duet AI in Security Operations \u5247\u80fd\u5e6b\u52a9\u5b89\u5168\u5718\u968a\u66f4\u5feb\u5075\u6e2c\u4e26\u61c9\u5c0d\u5a01\u8105\u3002",
+            "og:url": "https://blog.google/intl/zh-tw/products/cloud/2023_12_duet-ai-for-developers-and-in-security-operations_07514920/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20250319-1634"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "\u6b21\u4e16\u4ee3\u30e2\u30c7\u30eb\u3001 Gemini 1.5 \u3092\u767a\u8868",
+      "htmlTitle": "\u6b21\u4e16\u4ee3\u30e2\u30c7\u30eb\u3001 Gemini 1.5 \u3092\u767a\u8868",
+      "link": "https://blog.google/intl/ja-jp/company-news/technology/gemini-model-february-2024-jp/",
+      "displayLink": "blog.google",
+      "snippet": "Feb 15, 2024 ... \u7279\u5b9a\u306e\u4e8b\u5b9f\u3084\u767a\u8a00\u3092\u542b\u3080\u5c0f\u3055\u306a\u30c6\u30ad\u30b9\u30c8\u304c\u9577\u3044\u30c6\u30ad\u30b9\u30c8 \u30d6\u30ed\u30c3\u30af\u5185\u306b\u610f\u56f3\u7684\u306b\u914d\u7f6e\u3055\u308c\u308b Needle In A Haystack (NIAH) \u8a55\u4fa1\u3067\u306f\u30011.5 Pro \u306f 99% \u306e\u78ba\u7387\u3067\u3001\u6700\u5927 100 \u4e07\u00a0...",
+      "htmlSnippet": "Feb 15, 2024 <b>...</b> \u7279\u5b9a\u306e\u4e8b\u5b9f\u3084\u767a\u8a00\u3092\u542b\u3080\u5c0f\u3055\u306a\u30c6\u30ad\u30b9\u30c8\u304c\u9577\u3044\u30c6\u30ad\u30b9\u30c8 \u30d6\u30ed\u30c3\u30af\u5185\u306b\u610f\u56f3\u7684\u306b\u914d\u7f6e\u3055\u308c\u308b Needle In A <b>Haystack</b> (NIAH) \u8a55\u4fa1\u3067\u306f\u30011.5 Pro \u306f 99% \u306e\u78ba\u7387\u3067\u3001\u6700\u5927 100 \u4e07&nbsp;...",
+      "formattedUrl": "https://blog.google/intl/ja-jp/company.../gemini-model-february-2024-jp/",
+      "htmlFormattedUrl": "https://blog.google/intl/ja-jp/company.../gemini-model-february-2024-jp/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg7ss3Xk6umi8KGQPnXHG9mtHr7n-wEwf52UaUnzzaaQ1ab-_R4566MZXP&s",
+            "width": "311",
+            "height": "162"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/final_gemini_1.5_blog_social_share_800x418.width-1300.png",
+            "og:type": "article",
+            "article:published_time": "2024-02-15",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "\u6b21\u4e16\u4ee3\u30e2\u30c7\u30eb\u3001 Gemini 1.5 \u3092\u767a\u8868",
+            "og:site_name": "Google",
+            "twitter:url": "https://blog.google/intl/ja-jp/company-news/technology/gemini-model-february-2024-jp/",
+            "og:title": "\u6b21\u4e16\u4ee3\u30e2\u30c7\u30eb\u3001 Gemini 1.5 \u3092\u767a\u8868",
+            "gtm-tag": "GTM-TRV24V",
+            "optimize_experiments": "[]",
+            "og:description": "\u81a8\u5927\u306a\u91cf\u306e\u60c5\u5831\u3068\u30e2\u30c0\u30ea\u30c6\u30a3\u306e\u9ad8\u5ea6\u306a\u7406\u89e3\u304c\u3067\u304d\u308b\u3001\u6700\u65b0\u30e2\u30c7\u30eb\u306e Gemini 1.5 \u304c\u767b\u5834\u3002",
+            "article:publisher": "https://www.facebook.com/Google/",
+            "twitter:image:src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/final_gemini_1.5_blog_social_share_800x418.width-1300.png",
+            "article-author": "Sundar Pichai, Demis Hassabis",
+            "twitter:site": "@google",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0",
+            "twitter:description": "\u81a8\u5927\u306a\u91cf\u306e\u60c5\u5831\u3068\u30e2\u30c0\u30ea\u30c6\u30a3\u306e\u9ad8\u5ea6\u306a\u7406\u89e3\u304c\u3067\u304d\u308b\u3001\u6700\u65b0\u30e2\u30c7\u30eb\u306e Gemini 1.5 \u304c\u767b\u5834\u3002",
+            "og:url": "https://blog.google/intl/ja-jp/company-news/technology/gemini-model-february-2024-jp/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/final_gemini_1.5_blog_social_share_800x418.width-1300.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Nasz model AI nowej generacji: Gemini 1.5",
+      "htmlTitle": "Nasz model AI nowej generacji: Gemini 1.5",
+      "link": "https://blog.google/intl/pl-pl/nowosci-produktowe/nasz-model-ai-nowej-generacji-gemini-15/",
+      "displayLink": "blog.google",
+      "snippet": "Feb 16, 2024 ... Gemini 1.5 Pro utrzymuje wysoki poziom wydajno\u015bci nawet w miar\u0119 zwi\u0119kszania pojemno\u015bci okna kontekstowego. W badaniu Needle In A Haystack (NIAH), w kt\u00f3rym ma\u0142y\u00a0...",
+      "htmlSnippet": "Feb 16, 2024 <b>...</b> Gemini 1.5 Pro utrzymuje wysoki poziom wydajno\u015bci nawet w miar\u0119 zwi\u0119kszania pojemno\u015bci okna kontekstowego. W badaniu Needle In A <b>Haystack</b> (NIAH), w kt\u00f3rym ma\u0142y&nbsp;...",
+      "formattedUrl": "https://blog.google/intl/pl-pl/.../nasz-model-ai-nowej-generacji-gemini-15/",
+      "htmlFormattedUrl": "https://blog.google/intl/pl-pl/.../nasz-model-ai-nowej-generacji-gemini-15/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8aA0_KQcNl8AgXXm9_O4PcZE-P1nKBEmgO86zda9mJuQKwR0lQZhsadQ&s",
+            "width": "299",
+            "height": "169"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini1.5_20240216_Hero.width-1300.png",
+            "og:type": "article",
+            "article:published_time": "2024-02-16",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Nasz model AI nowej generacji: Gemini 1.5",
+            "og:site_name": "Google",
+            "twitter:url": "https://blog.google/intl/pl-pl/nowosci-produktowe/nasz-model-ai-nowej-generacji-gemini-15/",
+            "og:title": "Nasz model AI nowej generacji: Gemini 1.5",
+            "gtm-tag": "GTM-TRV24V",
+            "optimize_experiments": "[]",
+            "og:description": "Jest znacznie bardziej wydajny i multimodalny \u2013 z \u0142atwo\u015bci\u0105 \u0142\u0105czy i rozumie r\u00f3\u017cne rodzaje informacji.",
+            "article:publisher": "https://www.facebook.com/Google/",
+            "twitter:image:src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini1.5_20240216_Hero.width-1300.png",
+            "article-author": "Demis Hassabis, Sundar Pichai",
+            "twitter:site": "@google",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0",
+            "twitter:description": "Jest znacznie bardziej wydajny i multimodalny \u2013 z \u0142atwo\u015bci\u0105 \u0142\u0105czy i rozumie r\u00f3\u017cne rodzaje informacji.",
+            "og:url": "https://blog.google/intl/pl-pl/nowosci-produktowe/nasz-model-ai-nowej-generacji-gemini-15/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini1.5_20240216_Hero.width-1300.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Nuestro modelo de pr\u00f3xima generaci\u00f3n: Gemini 1.5",
+      "htmlTitle": "Nuestro modelo de pr\u00f3xima generaci\u00f3n: Gemini 1.5",
+      "link": "https://blog.google/intl/es-419/noticias-de-la-empresa/tecnologia/nuestro-modelo-de-proxima-generacion-gemini-15/",
+      "displayLink": "blog.google",
+      "snippet": "Feb 15, 2024 ... Gemini 1.5 Pro mantiene altos niveles de rendimiento incluso cuando aumenta su ventana de contexto. En la evaluaci\u00f3n Needle In A Haystack (NIAH), donde un\u00a0...",
+      "htmlSnippet": "Feb 15, 2024 <b>...</b> Gemini 1.5 Pro mantiene altos niveles de rendimiento incluso cuando aumenta su ventana de contexto. En la evaluaci\u00f3n Needle In A <b>Haystack</b> (NIAH), donde un&nbsp;...",
+      "formattedUrl": "https://blog.google/.../nuestro-modelo-de-proxima-generacion-gemini-15/",
+      "htmlFormattedUrl": "https://blog.google/.../nuestro-modelo-de-proxima-generacion-gemini-15/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8aA0_KQcNl8AgXXm9_O4PcZE-P1nKBEmgO86zda9mJuQKwR0lQZhsadQ&s",
+            "width": "299",
+            "height": "169"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini1.5_20240216_Hero.width-1300.png",
+            "og:type": "article",
+            "article:published_time": "2024-02-15",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Nuestro modelo de pr\u00f3xima generaci\u00f3n: Gemini 1.5",
+            "og:site_name": "Google",
+            "twitter:url": "https://blog.google/intl/es-419/noticias-de-la-empresa/tecnologia/nuestro-modelo-de-proxima-generacion-gemini-15/",
+            "og:title": "Nuestro modelo de pr\u00f3xima generaci\u00f3n: Gemini 1.5",
+            "gtm-tag": "GTM-TRV24V",
+            "optimize_experiments": "[]",
+            "og:description": "Una nota del director ejecutivo de Google y Alphabet, Sundar PichaiLa semana pasada lanzamos nuestro modelo m\u00e1s capaz, Gemini 1.0 Ultra, y dimos un importante paso adela\u2026",
+            "article:publisher": "https://www.facebook.com/Google/",
+            "twitter:image:src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini1.5_20240216_Hero.width-1300.png",
+            "article-author": "Sundar Pichai, Demis Hassabis",
+            "twitter:site": "@google",
+            "viewport": "width=device-width, initial-scale=1.0, user-scalable=1.0, minimum-scale=1.0",
+            "og:url": "https://blog.google/intl/es-419/noticias-de-la-empresa/tecnologia/nuestro-modelo-de-proxima-generacion-gemini-15/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini1.5_20240216_Hero.width-1300.png"
+          }
+        ]
+      }
+    }
+  ]
+}

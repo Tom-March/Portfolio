@@ -1,0 +1,637 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1a16f3bd-148f-4670-9f12-e2f664e41fa0" name="Changes" comment="Fin des commentaires &#10;dans le fichier restrictions.py">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/genieLogiciel/polls/tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/genieLogiciel/polls/tests.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/genieLogiciel/polls/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/genieLogiciel/polls/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/genieLogiciel/polls/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/genieLogiciel/polls/views.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dockerfile" />
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="HARD" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Eragon6080&quot;
+  }
+}</component>
+  <component name="GitToolBoxStore">
+    <option name="projectConfigVersion" value="5" />
+  </component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Eragon6080/projetGenie2024.git&quot;,
+    &quot;accountId&quot;: &quot;e361725f-9e7c-40c8-ae5a-d6968be35760&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="2diZv72htXHLnVospbJc7GWzGmR" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Python.manage.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/matth/Desktop/genieproj/genieLogiciel&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\matth\Desktop\genieproj\genieLogiciel" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\matth\Desktop\genieproj\genieLogiciel\polls\templatetags" />
+      <recent name="C:\Users\matth\Desktop\genieproj\genieLogiciel\polls" />
+      <recent name="C:\Users\matth\Desktop\genieproj\genieLogiciel" />
+      <recent name="C:\Users\matth\Desktop\genieproj\genieLogiciel\genieLogiciel" />
+      <recent name="C:\Users\matth\Desktop\genieproj\genieLogiciel\polls\templates\polls\html\otherRole" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.main">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="projetGenie2024" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="manage" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="projetGenie2024" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/genieLogiciel" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/genieLogiciel/manage.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="dockerfile" temporary="true">
+      <deployment type="dockerfile">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.manage" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-1d06a55b98c1-91d5c284f522-JavaScript-PY-241.15989.155" />
+        <option value="bundled-python-sdk-babbdf50b680-7c6932dee5e4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-241.15989.155" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1a16f3bd-148f-4670-9f12-e2f664e41fa0" name="Changes" comment="" />
+      <created>1710493088428</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1710493088428</updated>
+      <workItem from="1710493091167" duration="102000" />
+      <workItem from="1714475646390" duration="315000" />
+      <workItem from="1714487322562" duration="2332000" />
+      <workItem from="1714491787591" duration="499000" />
+      <workItem from="1714633321682" duration="93000" />
+      <workItem from="1714633698916" duration="549000" />
+      <workItem from="1714636013323" duration="14283000" />
+      <workItem from="1714651774938" duration="4705000" />
+      <workItem from="1714657402758" duration="1005000" />
+      <workItem from="1714660806418" duration="1096000" />
+      <workItem from="1714665345079" duration="3512000" />
+      <workItem from="1714721692191" duration="1360000" />
+      <workItem from="1714724689869" duration="9990000" />
+      <workItem from="1714740449443" duration="56000" />
+      <workItem from="1714740525572" duration="5506000" />
+      <workItem from="1714824696630" duration="1697000" />
+      <workItem from="1714826813355" duration="2420000" />
+      <workItem from="1714830294017" duration="5426000" />
+      <workItem from="1714839837293" duration="5904000" />
+      <workItem from="1714918554958" duration="2296000" />
+      <workItem from="1714921323550" duration="14000" />
+      <workItem from="1714982617821" duration="661000" />
+      <workItem from="1714983879068" duration="2560000" />
+      <workItem from="1715004004245" duration="4304000" />
+      <workItem from="1715073389278" duration="10526000" />
+      <workItem from="1715087547455" duration="10386000" />
+      <workItem from="1715113245799" duration="4336000" />
+      <workItem from="1715164849314" duration="212000" />
+      <workItem from="1715410737947" duration="4652000" />
+      <workItem from="1715431311936" duration="823000" />
+      <workItem from="1715434660008" duration="5796000" />
+      <workItem from="1715589943193" duration="3656000" />
+    </task>
+    <task id="LOCAL-00011" summary="Modification du .env">
+      <option name="closed" value="true" />
+      <created>1714648639855</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1714648639855</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Modification du .sh">
+      <option name="closed" value="true" />
+      <created>1714653925347</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1714653925347</updated>
+    </task>
+    <task id="LOCAL-00013" summary="Ajout de la modif de rosny">
+      <option name="closed" value="true" />
+      <created>1714661066210</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1714661066210</updated>
+    </task>
+    <task id="LOCAL-00014" summary="Ajout de la modif de de yassine&#10;L'historique pour un prof fonctionne. Il a accès à l'histoirique de l'ue">
+      <option name="closed" value="true" />
+      <created>1714666832763</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1714666832763</updated>
+    </task>
+    <task id="LOCAL-00015" summary="Ajout d'un fichier zip">
+      <option name="closed" value="true" />
+      <created>1714683216973</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1714683216973</updated>
+    </task>
+    <task id="LOCAL-00016" summary="Voilà mtnt même les nouveaux étudiants nouvellement inscrits à un cours peuvent rejoindre la timeline">
+      <option name="closed" value="true" />
+      <created>1714684566120</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1714684566120</updated>
+    </task>
+    <task id="LOCAL-00017" summary="Suppression des print dans le file restrictions.py et queries.py">
+      <option name="closed" value="true" />
+      <created>1714684613857</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1714684613857</updated>
+    </task>
+    <task id="LOCAL-00018" summary="Suppression des print dans le file restrictions.py et queries.py">
+      <option name="closed" value="true" />
+      <created>1714684896359</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1714684896359</updated>
+    </task>
+    <task id="LOCAL-00019" summary="Suppression des print dans le file restrictions.py et queries.py">
+      <option name="closed" value="true" />
+      <created>1714684909793</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1714684909793</updated>
+    </task>
+    <task id="LOCAL-00020" summary="Réécriture des queries.py pour le typage + suppression de l'échéance dans la sidebar de l'étudiant">
+      <option name="closed" value="true" />
+      <created>1714722875490</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1714722875491</updated>
+    </task>
+    <task id="LOCAL-00021" summary="Ajout d'un tag python pour l'ajout d'une étape">
+      <option name="closed" value="true" />
+      <created>1714726839142</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1714726839142</updated>
+    </task>
+    <task id="LOCAL-00022" summary="Suppression du token gestion_etape">
+      <option name="closed" value="true" />
+      <created>1714727200972</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1714727200972</updated>
+    </task>
+    <task id="LOCAL-00023" summary="Rajout du token etapes">
+      <option name="closed" value="true" />
+      <created>1714727667580</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1714727667580</updated>
+    </task>
+    <task id="LOCAL-00024" summary="La desincription des étudiants n'entrainent plus l'effacement des sujets mais seulement des colonnes correspondantes dans selectionSujet + si le nombre de selection pour un sujet revient à faux">
+      <option name="closed" value="true" />
+      <created>1714731518030</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1714731518030</updated>
+    </task>
+    <task id="LOCAL-00025" summary="estprise est devenu est pris dans desincription validation">
+      <option name="closed" value="true" />
+      <created>1714731598632</created>
+      <option name="number" value="00025" />
+      <option name="presentableId" value="LOCAL-00025" />
+      <option name="project" value="LOCAL" />
+      <updated>1714731598632</updated>
+    </task>
+    <task id="LOCAL-00026" summary="estprise est devenu est pris dans desincription validation">
+      <option name="closed" value="true" />
+      <created>1714731657700</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1714731657700</updated>
+    </task>
+    <task id="LOCAL-00027" summary="Modification du formumlaire d'ajout d'une étape">
+      <option name="closed" value="true" />
+      <created>1714732686965</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1714732686965</updated>
+    </task>
+    <task id="LOCAL-00028" summary="Mise à jour du formulaire des modalités pour un prof ou un admin">
+      <option name="closed" value="true" />
+      <created>1714733791723</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1714733791723</updated>
+    </task>
+    <task id="LOCAL-00029" summary="Modification de la protection du formulaire d'ajout d'étape">
+      <option name="closed" value="true" />
+      <created>1714734404796</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1714734404796</updated>
+    </task>
+    <task id="LOCAL-00030" summary="Correction de l'erreur syntaxique">
+      <option name="closed" value="true" />
+      <created>1714734519652</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1714734519652</updated>
+    </task>
+    <task id="LOCAL-00031" summary="La réservation d'un sujet par un prof fonctionne">
+      <option name="closed" value="true" />
+      <created>1714745513826</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1714745513826</updated>
+    </task>
+    <task id="LOCAL-00032" summary="Ajout des modifs de rosny sur le dépôt d'un devoir">
+      <option name="closed" value="true" />
+      <created>1714835401854</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1714835401854</updated>
+    </task>
+    <task id="LOCAL-00033" summary="Ajout des modifs de rosny sur le dépôt d'un devoir">
+      <option name="closed" value="true" />
+      <created>1714846449348</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1714846449348</updated>
+    </task>
+    <task id="LOCAL-00034" summary="Mise à jour du models sujet pour correspondre au besoin de Yassine">
+      <option name="closed" value="true" />
+      <created>1714918871105</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1714918871105</updated>
+    </task>
+    <task id="LOCAL-00035" summary="Ajout de la fonction pour voir si les attributions pour un prof">
+      <option name="closed" value="true" />
+      <created>1715007756852</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1715007756852</updated>
+    </task>
+    <task id="LOCAL-00036" summary="Historique fonctionne correctement">
+      <option name="closed" value="true" />
+      <created>1715073922980</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1715073922980</updated>
+    </task>
+    <task id="LOCAL-00037" summary="L'archivage fonctionne correctement">
+      <option name="closed" value="true" />
+      <created>1715083575055</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1715083575055</updated>
+    </task>
+    <task id="LOCAL-00038" summary="L'archivage fonctionne correctement">
+      <option name="closed" value="true" />
+      <created>1715090219780</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1715090219780</updated>
+    </task>
+    <task id="LOCAL-00039" summary="Francisation des derniers termes restantes">
+      <option name="closed" value="true" />
+      <created>1715090968128</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1715090968128</updated>
+    </task>
+    <task id="LOCAL-00040" summary="Francisation des derniers termes restantes&#10;Dernières rectification">
+      <option name="closed" value="true" />
+      <created>1715091039236</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1715091039236</updated>
+    </task>
+    <task id="LOCAL-00041" summary="La fonction reattribution d'un sujet d'une année précédente refonctionne correct">
+      <option name="closed" value="true" />
+      <created>1715094291231</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1715094291231</updated>
+    </task>
+    <task id="LOCAL-00042" summary="La notation d'un sujet fonctionne">
+      <option name="closed" value="true" />
+      <created>1715095844884</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1715095844884</updated>
+    </task>
+    <task id="LOCAL-00043" summary="La notation d'un sujet fonctionne">
+      <option name="closed" value="true" />
+      <created>1715096229907</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1715096229907</updated>
+    </task>
+    <task id="LOCAL-00044" summary="La notation d'un sujet fonctionne">
+      <option name="closed" value="true" />
+      <created>1715096567587</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1715096567587</updated>
+    </task>
+    <task id="LOCAL-00045" summary="L'attribution de l'enregistrement des dates fonctionnent correctement">
+      <option name="closed" value="true" />
+      <created>1715097335200</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1715097335200</updated>
+    </task>
+    <task id="LOCAL-00046" summary="La vue dezs sujets d'un cours ne concernent qaue les sujets de cette année">
+      <option name="closed" value="true" />
+      <created>1715097659481</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1715097659481</updated>
+    </task>
+    <task id="LOCAL-00047" summary="Si un prof est superviseur , les 2 sont affichéss pour les sujets">
+      <option name="closed" value="true" />
+      <created>1715098487067</created>
+      <option name="number" value="00047" />
+      <option name="presentableId" value="LOCAL-00047" />
+      <option name="project" value="LOCAL" />
+      <updated>1715098487067</updated>
+    </task>
+    <task id="LOCAL-00048" summary="Mise en ligne de la dernière version du site">
+      <option name="closed" value="true" />
+      <created>1715115055837</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1715115055837</updated>
+    </task>
+    <task id="LOCAL-00049" summary="rectification de différents éléments graphiques">
+      <option name="closed" value="true" />
+      <created>1715116249356</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1715116249356</updated>
+    </task>
+    <task id="LOCAL-00050" summary="Rectification sur l'attribution de personnes. Elle est totalement supprimée">
+      <option name="closed" value="true" />
+      <created>1715116986992</created>
+      <option name="number" value="00050" />
+      <option name="presentableId" value="LOCAL-00050" />
+      <option name="project" value="LOCAL" />
+      <updated>1715116986992</updated>
+    </task>
+    <task id="LOCAL-00051" summary="Début des commentaires">
+      <option name="closed" value="true" />
+      <created>1715415409248</created>
+      <option name="number" value="00051" />
+      <option name="presentableId" value="LOCAL-00051" />
+      <option name="project" value="LOCAL" />
+      <updated>1715415409249</updated>
+    </task>
+    <task id="LOCAL-00052" summary="Suite des commentaires de courseViews.py">
+      <option name="closed" value="true" />
+      <created>1715432044870</created>
+      <option name="number" value="00052" />
+      <option name="presentableId" value="LOCAL-00052" />
+      <option name="project" value="LOCAL" />
+      <updated>1715432044871</updated>
+    </task>
+    <task id="LOCAL-00053" summary="Suite des commentaires de courseViews.py">
+      <option name="closed" value="true" />
+      <created>1715432125680</created>
+      <option name="number" value="00053" />
+      <option name="presentableId" value="LOCAL-00053" />
+      <option name="project" value="LOCAL" />
+      <updated>1715432125680</updated>
+    </task>
+    <task id="LOCAL-00054" summary="Fin des commentaires dans la partie courseViews.py">
+      <option name="closed" value="true" />
+      <created>1715524336103</created>
+      <option name="number" value="00054" />
+      <option name="presentableId" value="LOCAL-00054" />
+      <option name="project" value="LOCAL" />
+      <updated>1715524336104</updated>
+    </task>
+    <task id="LOCAL-00055" summary="Début des commentaires pour le fichier forms.py">
+      <option name="closed" value="true" />
+      <created>1715525110530</created>
+      <option name="number" value="00055" />
+      <option name="presentableId" value="LOCAL-00055" />
+      <option name="project" value="LOCAL" />
+      <updated>1715525110530</updated>
+    </task>
+    <task id="LOCAL-00056" summary="Fin des commentaires dans la partie email">
+      <option name="closed" value="true" />
+      <created>1715525267155</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1715525267155</updated>
+    </task>
+    <task id="LOCAL-00057" summary="Début des commentaires&#10;pour les models.py">
+      <option name="closed" value="true" />
+      <created>1715527275316</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1715527275316</updated>
+    </task>
+    <task id="LOCAL-00058" summary="Fin des commentaires &#10;dans le fichier models.py">
+      <option name="closed" value="true" />
+      <created>1715590415216</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1715590415218</updated>
+    </task>
+    <task id="LOCAL-00059" summary="Fin des commentaires &#10;dans le fichier restrictions.py">
+      <option name="closed" value="true" />
+      <created>1715590854483</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1715590854483</updated>
+    </task>
+    <option name="localTasksCounter" value="60" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Correction de l'erreur syntaxique" />
+    <MESSAGE value="La réservation d'un sujet par un prof fonctionne" />
+    <MESSAGE value="Ajout des modifs de rosny sur le dépôt d'un devoir" />
+    <MESSAGE value="Mise à jour du models sujet pour correspondre au besoin de Yassine" />
+    <MESSAGE value="Ajout de la fonction pour voir si les attributions pour un prof" />
+    <MESSAGE value="Historique fonctionne correctement" />
+    <MESSAGE value="L'archivage fonctionne correctement" />
+    <MESSAGE value="Francisation des derniers termes restantes" />
+    <MESSAGE value="Francisation des derniers termes restantes&#10;Dernières rectification" />
+    <MESSAGE value="La fonction reattribution d'un sujet d'une année précédente refonctionne correct" />
+    <MESSAGE value="La notation d'un sujet fonctionne" />
+    <MESSAGE value="L'attribution de l'enregistrement des dates fonctionnent correctement" />
+    <MESSAGE value="La vue dezs sujets d'un cours ne concernent qaue les sujets de cette année" />
+    <MESSAGE value="Si un prof est superviseur , les 2 sont affichéss pour les sujets" />
+    <MESSAGE value="Mise en ligne de la dernière version du site" />
+    <MESSAGE value="rectification de différents éléments graphiques" />
+    <MESSAGE value="Rectification sur l'attribution de personnes. Elle est totalement supprimée" />
+    <MESSAGE value="Début des commentaires" />
+    <MESSAGE value="Suite des commentaires de courseViews.py" />
+    <MESSAGE value="Fin des commentaires dans la partie courseViews.py" />
+    <MESSAGE value="Début des commentaires pour le fichier forms.py" />
+    <MESSAGE value="Fin des commentaires dans la partie email" />
+    <MESSAGE value="Début des commentaires&#10;pour les models.py" />
+    <MESSAGE value="Fin des commentaires &#10;dans le fichier models.py" />
+    <MESSAGE value="Fin des commentaires &#10;dans le fichier restrictions.py" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fin des commentaires &#10;dans le fichier restrictions.py" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/genieproj$manage.coverage" NAME="manage Coverage Results" MODIFIED="1714633982340" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/genieLogiciel" />
+  </component>
+</project>

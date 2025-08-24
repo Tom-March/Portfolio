@@ -1,0 +1,242 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "45",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 5,
+        "startIndex": 31,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "45",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://developer.nvidia.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 5,
+        "startIndex": 41,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.244224,
+    "formattedSearchTime": "0.24",
+    "totalResults": "45",
+    "formattedTotalResults": "45"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Develop Custom Enterprise Generative AI with NVIDIA NeMo ...",
+      "htmlTitle": "Develop Custom Enterprise Generative AI with NVIDIA NeMo ...",
+      "link": "https://developer.nvidia.com/blog/develop-custom-enterprise-generative-ai-with-nvidia-nemo/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Mar 27, 2024 ... Its integration capabilities with enterprise-ready solutions, including Langchain and other third-party applications, bolster the security of LLM systems\u00a0...",
+      "htmlSnippet": "Mar 27, 2024 <b>...</b> Its integration capabilities with enterprise-ready solutions, including <b>Langchain</b> and other third-party applications, bolster the security of LLM systems&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../develop-custom-enterprise-generative-ai-wi...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../develop-custom-enterprise-generative-ai-wi...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/03/custom-generative-ai-icons.jpg",
+            "og:type": "article",
+            "og:image:width": "1920",
+            "article:published_time": "2024-03-27T20:00+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Develop Custom Enterprise Generative AI with NVIDIA NeMo | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Develop Custom Enterprise Generative AI with NVIDIA NeMo | NVIDIA Technical Blog",
+            "og:image:height": "1080",
+            "estimated-read-time": "14 MIN",
+            "og:description": "Generative AI is transforming computing, paving new avenues for humans to interact with computers in natural, intuitive ways. For enterprises, the prospect of generative AI is vast.",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/03/custom-generative-ai-icons.jpg",
+            "article:modified_time": "2025-02-17T05:27+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Conversational AI",
+            "twitter:description": "Generative AI is transforming computing, paving new avenues for humans to interact with computers in natural, intuitive ways. For enterprises, the prospect of generative AI is vast.",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/develop-custom-enterprise-generative-ai-with-nvidia-nemo/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Optimize AI Model Performance and Maintain Data Privacy with ...",
+      "htmlTitle": "Optimize AI Model Performance and Maintain Data Privacy with ...",
+      "link": "https://developer.nvidia.com/blog/optimize-ai-model-performance-and-maintain-data-privacy-with-hybrid-rag/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Jul 11, 2024 ... While this approach may sound appealing, it's not easy to build a hybrid RAG application yourself. You need to know the basics of LangChain, data storage and\u00a0...",
+      "htmlSnippet": "Jul 11, 2024 <b>...</b> While this approach may sound appealing, it&#39;s not easy to build a hybrid RAG application yourself. You need to know the basics of <b>LangChain</b>, data storage and&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../optimize-ai-model-performance-and-mainta...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../optimize-ai-model-performance-and-mainta...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/rag-representation.jpg",
+            "og:type": "article",
+            "og:image:width": "1000",
+            "article:published_time": "2024-07-11T18:00+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Optimize AI Model Performance and Maintain Data Privacy with Hybrid RAG | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Optimize AI Model Performance and Maintain Data Privacy with Hybrid RAG | NVIDIA Technical Blog",
+            "og:image:height": "562",
+            "estimated-read-time": "7 MIN",
+            "og:description": "The rapidly evolving field of generative AI is focused on building neural networks that can create realistic content such as text, images, audio, and synthetic data. Generative AI is revolutionizing\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/rag-representation.jpg",
+            "article:modified_time": "2024-07-25T18:19+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Data Science",
+            "twitter:description": "The rapidly evolving field of generative AI is focused on building neural networks that can create realistic content such as text, images, audio, and synthetic data. Generative AI is revolutionizing\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/optimize-ai-model-performance-and-maintain-data-privacy-with-hybrid-rag/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "NVIDIA NeMo Accelerates LLM Innovation with Hybrid State Space ...",
+      "htmlTitle": "NVIDIA NeMo Accelerates LLM Innovation with Hybrid State Space ...",
+      "link": "https://developer.nvidia.com/blog/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Jul 17, 2024 ... However, pure SSMs are not without limitations. For example, they have been shown to struggle in \u201cneedle-in-a-haystack\u201d type scenarios that require precise\u00a0...",
+      "htmlSnippet": "Jul 17, 2024 <b>...</b> However, pure SSMs are not without limitations. For example, they have been shown to struggle in \u201cneedle-in-a-<b>haystack</b>\u201d type scenarios that require precise&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../nvidia-nemo-accelerates-llm-innovation-wit...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../nvidia-nemo-accelerates-llm-innovation-wit...",
+      "pagemap": {
+        "hcard": [
+          {
+            "url_text": "christopher.ormerod",
+            "fn": "christopher.ormerod",
+            "photo": "https://sea2.discourse-cdn.com/nvidia/user_avatar/forums.developer.nvidia.com/christopher.ormerod/64/79635_2.png",
+            "url": "https://forums.developer.nvidia.com/t/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/300169"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/llm-megatron-core-blog-2967200-1920x1080-1.jpg",
+            "og:type": "article",
+            "og:image:width": "1920",
+            "og:image:alt": "Illustration showing models and NeMo.",
+            "article:published_time": "2024-07-17T17:32+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "NVIDIA NeMo Accelerates LLM Innovation with Hybrid State Space Model Support | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "NVIDIA NeMo Accelerates LLM Innovation with Hybrid State Space Model Support | NVIDIA Technical Blog",
+            "og:image:height": "1080",
+            "estimated-read-time": "7 MIN",
+            "og:description": "Today\u2019s large language models (LLMs) are based on the transformer model architecture introduced in 2017. Since then, rapid advances in AI compute performance have enabled the creation of even larger\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/07/llm-megatron-core-blog-2967200-1920x1080-1.jpg",
+            "twitter:image:alt": "Illustration showing models and NeMo.",
+            "article:modified_time": "2024-08-08T18:48+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Generative AI",
+            "twitter:description": "Today\u2019s large language models (LLMs) are based on the transformer model architecture introduced in 2017. Since then, rapid advances in AI compute performance have enabled the creation of even larger\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/nvidia-nemo-accelerates-llm-innovation-with-hybrid-state-space-model-support/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Demystifying AI Inference Deployments for Trillion Parameter Large ...",
+      "htmlTitle": "Demystifying AI Inference Deployments for Trillion Parameter Large ...",
+      "link": "https://developer.nvidia.com/blog/demystifying-ai-inference-deployments-for-trillion-parameter-large-language-models/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Jun 12, 2024 ... In this post, we discuss different deployment considerations, such as batching, parallelization, and chunking.",
+      "htmlSnippet": "Jun 12, 2024 <b>...</b> In this post, we discuss different deployment considerations, such as batching, parallelization, and chunking.",
+      "formattedUrl": "https://developer.nvidia.com/.../demystifying-ai-inference-deployments-for...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../demystifying-ai-inference-deployments-for...",
+      "pagemap": {
+        "hcard": [
+          {
+            "url_text": "chujingjun",
+            "fn": "chujingjun",
+            "nickname": "chujingjun",
+            "photo": "https://developer.download.nvidia.com/images/forums/profile-default-devtalk-84.png",
+            "url": "https://forums.developer.nvidia.com/t/demystifying-ai-inference-deployments-for-trillion-parameter-large-language-models/296134"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/05/inference-tech-blog-amazon-tensorrt-llm-featured.jpg",
+            "og:type": "article",
+            "og:image:width": "1919",
+            "og:image:alt": "Decorative image.",
+            "article:published_time": "2024-06-12T16:00+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Demystifying AI Inference Deployments for Trillion Parameter Large Language Models | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Demystifying AI Inference Deployments for Trillion Parameter Large Language Models | NVIDIA Technical Blog",
+            "og:image:height": "1079",
+            "estimated-read-time": "14 MIN",
+            "og:description": "AI is transforming every industry, addressing grand human scientific challenges such as precision drug discovery and the development of autonomous vehicles, as well as solving commercial problems such\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/05/inference-tech-blog-amazon-tensorrt-llm-featured.jpg",
+            "twitter:image:alt": "Decorative image.",
+            "article:modified_time": "2025-03-18T18:27+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Data Center / Cloud",
+            "twitter:description": "AI is transforming every industry, addressing grand human scientific challenges such as precision drug discovery and the development of autonomous vehicles, as well as solving commercial problems such\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/demystifying-ai-inference-deployments-for-trillion-parameter-large-language-models/"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Streamline Development of AI-Powered Apps with NVIDIA RTX AI ...",
+      "htmlTitle": "Streamline Development of AI-Powered Apps with NVIDIA RTX AI ...",
+      "link": "https://developer.nvidia.com/blog/streamline-ai-powered-app-development-with-nvidia-rtx-ai-toolkit-for-windows-rtx-pcs/",
+      "displayLink": "developer.nvidia.com",
+      "snippet": "Jun 2, 2024 ... ... LangChain and LlamaIndex. In addition, popular ecosystem tools (such as Automatic1111, Comfy.UI, Jan.AI, OobaBooga, and Sanctum.AI) are now accelerated with\u00a0...",
+      "htmlSnippet": "Jun 2, 2024 <b>...</b> ... <b>LangChain</b> and LlamaIndex. In addition, popular ecosystem tools (such as Automatic1111, Comfy.UI, Jan.AI, OobaBooga, and Sanctum.AI) are now accelerated with&nbsp;...",
+      "formattedUrl": "https://developer.nvidia.com/.../streamline-ai-powered-app-development-wi...",
+      "htmlFormattedUrl": "https://developer.nvidia.com/.../streamline-ai-powered-app-development-wi...",
+      "pagemap": {
+        "metatags": [
+          {
+            "og:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/05/ai-model-development-graphic-1.jpg",
+            "og:type": "article",
+            "og:image:width": "1209",
+            "article:published_time": "2024-06-02T12:30+00:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Streamline Development of AI-Powered Apps with NVIDIA RTX AI Toolkit for Windows RTX PCs | NVIDIA Technical Blog",
+            "og:site_name": "NVIDIA Technical Blog",
+            "og:title": "Streamline Development of AI-Powered Apps with NVIDIA RTX AI Toolkit for Windows RTX PCs | NVIDIA Technical Blog",
+            "og:image:height": "680",
+            "estimated-read-time": "8 MIN",
+            "og:description": "NVIDIA today launched the NVIDIA RTX AI Toolkit, a collection of tools and SDKs for Windows application developers to customize, optimize, and deploy AI models for Windows applications. It\u2019s free to\u2026",
+            "twitter:image": "https://developer-blogs.nvidia.com/wp-content/uploads/2024/05/ai-model-development-graphic-1.jpg",
+            "article:modified_time": "2024-11-14T16:10+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "interest": "Conversational AI",
+            "twitter:description": "NVIDIA today launched the NVIDIA RTX AI Toolkit, a collection of tools and SDKs for Windows application developers to customize, optimize, and deploy AI models for Windows applications. It\u2019s free to\u2026",
+            "og:locale": "en_US",
+            "og:url": "https://developer.nvidia.com/blog/streamline-ai-powered-app-development-with-nvidia-rtx-ai-toolkit-for-windows-rtx-pcs/"
+          }
+        ]
+      }
+    }
+  ]
+}

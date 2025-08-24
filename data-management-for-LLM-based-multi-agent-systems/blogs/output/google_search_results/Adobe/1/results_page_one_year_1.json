@@ -1,0 +1,93 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blog.developer.adobe.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blog.developer.adobe.com/ after:2023-08-10 before:2024-08-10",
+        "count": 1,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.205067,
+    "formattedSearchTime": "0.21",
+    "totalResults": "1",
+    "formattedTotalResults": "1"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Designing Effective Data Security Schemas | by Renae Kang ...",
+      "htmlTitle": "Designing Effective Data Security Schemas | by Renae Kang ...",
+      "link": "https://blog.developer.adobe.com/designing-effective-data-security-schemas-d33af7b205e0",
+      "displayLink": "blog.developer.adobe.com",
+      "snippet": "Jan 22, 2024 ... In short, it helps us pinpoint the actionable \u201cneedles in our logging haystack.\u201d Though analyzing individual datasets is relatively straightforward\u00a0...",
+      "htmlSnippet": "Jan 22, 2024 <b>...</b> In short, it helps us pinpoint the actionable \u201cneedles in our logging <b>haystack</b>.\u201d Though analyzing individual datasets is relatively straightforward&nbsp;...",
+      "formattedUrl": "https://blog.developer.adobe.com/designing-effective-data-security-schema...",
+      "htmlFormattedUrl": "https://blog.developer.adobe.com/designing-effective-data-security-schema...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4DMD8AljvUGYVH3BznKknGtaDw8av4qJh2dceit1ZVq4f4jHYvOo8eHmW&s",
+            "width": "275",
+            "height": "183"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://miro.medium.com/v2/resize:fit:1200/1*nimiEMPSVnUk7ANar1Zxog.jpeg",
+            "twitter:app:url:iphone": "medium://p/d33af7b205e0",
+            "theme-color": "#000000",
+            "article:published_time": "2024-01-23T20:02:09.518Z",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Medium",
+            "al:android:package": "com.medium.reader",
+            "twitter:label1": "Reading time",
+            "twitter:app:id:iphone": "828256236",
+            "title": "Designing Effective Data Security Schemas | by Renae Kang | Adobe Tech Blog",
+            "al:ios:url": "medium://p/d33af7b205e0",
+            "og:description": "By Sai Kiran Uppu, Cloud Security Researcher",
+            "al:ios:app_store_id": "828256236",
+            "twitter:data1": "6 min read",
+            "twitter:site": "@adobedevs",
+            "og:type": "article",
+            "twitter:title": "Designing Effective Data Security Schemas",
+            "al:ios:app_name": "Medium",
+            "author": "Renae Kang",
+            "og:title": "Designing Effective Data Security Schemas",
+            "al:web:url": "https://blog.developer.adobe.com/designing-effective-data-security-schemas-d33af7b205e0",
+            "article:author": "https://medium.com/@renaekang97",
+            "twitter:image:src": "https://miro.medium.com/v2/resize:fit:1200/1*nimiEMPSVnUk7ANar1Zxog.jpeg",
+            "al:android:url": "medium://p/d33af7b205e0",
+            "referrer": "unsafe-url",
+            "fb:app_id": "542599432471018",
+            "viewport": "width=device-width,minimum-scale=1,initial-scale=1,maximum-scale=1",
+            "twitter:description": "By Sai Kiran Uppu, Cloud Security Researcher",
+            "og:url": "https://blog.developer.adobe.com/designing-effective-data-security-schemas-d33af7b205e0",
+            "twitter:app:name:iphone": "Medium",
+            "al:android:app_name": "Medium"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://miro.medium.com/v2/resize:fit:1200/1*nimiEMPSVnUk7ANar1Zxog.jpeg"
+          }
+        ]
+      }
+    }
+  ]
+}

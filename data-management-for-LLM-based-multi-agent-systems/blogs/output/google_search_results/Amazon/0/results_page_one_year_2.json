@@ -1,0 +1,755 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 21,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.250067,
+    "formattedSearchTime": "0.25",
+    "totalResults": "160",
+    "formattedTotalResults": "160"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Harnessing the power of enterprise data with generative AI: Insights ...",
+      "htmlTitle": "Harnessing the power of enterprise data with generative AI: Insights ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/harnessing-the-power-of-enterprise-data-with-generative-ai-insights-from-amazon-kendra-langchain-and-large-language-models/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 7, 2023 ... Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models. by Jin Tan Ruan, Arjun\u00a0...",
+      "htmlSnippet": "Nov 7, 2023 <b>...</b> Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, <b>LangChain</b>, and large language models. by Jin Tan Ruan, Arjun&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../harnessing-the-power-of-enterprise-data-with-ge...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../harnessing-the-power-of-enterprise-data-with-ge...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBTl0pp38gVc6peTsahqAngzZabgsuj0k81MuA2UEt3FXBdX-TaBgyKT91&s",
+            "width": "285",
+            "height": "177"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-07T09:31:33-08:00",
+            "noopener": "generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15684-00-1-1017x630.png",
+            "articleBody": "Large language models (LLMs) with their broad knowledge, can generate human-like text on almost any topic. However, their training on massive datasets also limits their usefulness for specialized...",
+            "name": "Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models",
+            "inLanguage": "en-US",
+            "headline": "Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/harnessing-the-power-of-enterprise-data-with-generative-ai-insights-from-amazon-kendra-langchain-and-large-language-models/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15684-00-1-1017x630.png",
+            "og:image:width": "1017",
+            "article:published_time": "2023-11-07T09:31:33-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Large language models (LLMs) with their broad knowledge, can generate human-like text on almost any topic. However, their training on massive datasets also limits their usefulness for specialized tasks. Without continued learning, these models remain oblivious to new data and trends that emerge after their initial training. Furthermore, the cost to train new LLMs can [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15684-00-1-1017x630.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-08-29T20:53:24-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15684-00-1-1017x630.png",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-08-29T20:53:24-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Large language models (LLMs) with their broad knowledge, can generate human-like text on almost any topic. However, their training on massive datasets also limits their usefulness for specialized tasks. Without continued learning, these models remain oblivious to new data and trends that emerge after their initial training. Furthermore, the cost to train new LLMs can [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/harnessing-the-power-of-enterprise-data-with-generative-ai-insights-from-amazon-kendra-langchain-and-large-language-models/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15684-00-1-1017x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Create a multimodal assistant with advanced RAG and Amazon ...",
+      "htmlTitle": "Create a multimodal assistant with advanced RAG and Amazon ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/create-a-multimodal-assistant-with-advanced-rag-and-amazon-bedrock/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "May 21, 2024 ... Solution architecture \u00b7 Configure Amazon Bedrock with LangChain \u00b7 Parse content from data sources and embed both text and image data \u00b7 Embedding and vectorizing\u00a0...",
+      "htmlSnippet": "May 21, 2024 <b>...</b> Solution architecture &middot; Configure Amazon Bedrock with <b>LangChain</b> &middot; Parse content from data sources and embed both text and image data &middot; Embedding and vectorizing&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../create-a-multimodal-assistant-with-advanced-rag...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../create-a-multimodal-assistant-with-advanced-rag...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_jNVXcO9n309piGpw3LJbEvCFVLEDnBnEKOKnJ9o8RJq_jDnaYvR12A&s",
+            "width": "407",
+            "height": "124"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-05-21T08:28:09-08:00",
+            "noopener": "generative artificial intelligence (AI)",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/14/mmrag-query-ranking-1260x384.png",
+            "keywords": "AI/ML, Amazon Machine Learning",
+            "articleBody": "Retrieval Augmented Generation (RAG) models have emerged as a promising approach to enhance the capabilities of language models by incorporating external knowledge from large text corpora....",
+            "name": "Create a multimodal assistant with advanced RAG and Amazon Bedrock",
+            "inLanguage": "en-US",
+            "tag": "AI/ML",
+            "headline": "Create a multimodal assistant with advanced RAG and Amazon Bedrock",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/create-a-multimodal-assistant-with-advanced-rag-and-amazon-bedrock/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/14/mmrag-query-ranking-1260x384.png",
+            "og:image:width": "1260",
+            "article:published_time": "2024-05-21T08:28:09-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In this post, we present a new approach named multimodal RAG (mmRAG) to tackle those existing limitations in greater detail. The solution intends to address these limitations for practical generative artificial intelligence (AI) assistant use cases. Additionally, we examine potential solutions to enhance the capabilities of large language models (LLMs) and visual language models (VLMs) with advanced LangChain capabilities, enabling them to generate more comprehensive, coherent, and accurate outputs while effectively handling multimodal data",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/14/mmrag-query-ranking-1260x384.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-10-02T07:59:14-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/14/mmrag-query-ranking-1260x384.png",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "Create a multimodal assistant with advanced RAG and Amazon Bedrock | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Create a multimodal assistant with advanced RAG and Amazon Bedrock | Amazon Web Services",
+            "og:image:height": "384",
+            "og:updated_time": "2024-10-02T07:59:14-08:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In this post, we present a new approach named multimodal RAG (mmRAG) to tackle those existing limitations in greater detail. The solution intends to address these limitations for practical generative artificial intelligence (AI) assistant use cases. Additionally, we examine potential solutions to enhance the capabilities of large language models (LLMs) and visual language models (VLMs) with advanced LangChain capabilities, enabling them to generate more comprehensive, coherent, and accurate outputs while effectively handling multimodal data",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/create-a-multimodal-assistant-with-advanced-rag-and-amazon-bedrock/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/14/mmrag-query-ranking-1260x384.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Enhance conversational AI with advanced routing techniques with ...",
+      "htmlTitle": "Enhance conversational AI with advanced routing techniques with ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/enhance-conversational-ai-with-advanced-routing-techniques-with-amazon-bedrock/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Apr 24, 2024 ... 1 on Amazon Bedrock as our LLM. The web application interacts with the model using LangChain libraries. It also interacts with variety of other AWS services,\u00a0...",
+      "htmlSnippet": "Apr 24, 2024 <b>...</b> 1 on Amazon Bedrock as our LLM. The web application interacts with the model using <b>LangChain</b> libraries. It also interacts with variety of other AWS services,&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../enhance-conversational-ai-with-advanced-routin...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../enhance-conversational-ai-with-advanced-routin...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEnKmUF9ES1oynpVuU0USyKAcUDd2yr9Ifigiy3tXKmPPwZvi8srfTiyu4&s",
+            "width": "322",
+            "height": "157"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-04-24T08:30:05-08:00",
+            "noopener": "Amazon Bedrock",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/11/ML-15870-tech-diag-agent.png",
+            "articleBody": "Conversational artificial intelligence (AI) assistants are engineered to provide precise, real-time responses through intelligent routing of queries to the most suitable AI functions. With...",
+            "name": "Enhance conversational AI with advanced routing techniques with Amazon Bedrock",
+            "inLanguage": "en-US",
+            "headline": "Enhance conversational AI with advanced routing techniques with Amazon Bedrock",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/enhance-conversational-ai-with-advanced-routing-techniques-with-amazon-bedrock/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/11/ML-15870-tech-diag-agent.png",
+            "og:image:width": "977",
+            "article:published_time": "2024-04-24T08:30:05-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Conversational artificial intelligence (AI) assistants are engineered to provide precise, real-time responses through intelligent routing of queries to the most suitable AI functions. With AWS generative AI services like Amazon Bedrock, developers can create systems that expertly manage and respond to user requests. Amazon Bedrock is a fully managed service that offers a choice of [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/11/ML-15870-tech-diag-agent.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-09-17T09:11:18-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/11/ML-15870-tech-diag-agent.png",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "Enhance conversational AI with advanced routing techniques with Amazon Bedrock | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Enhance conversational AI with advanced routing techniques with Amazon Bedrock | Amazon Web Services",
+            "og:image:height": "477",
+            "og:updated_time": "2024-09-17T09:11:18-08:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Conversational artificial intelligence (AI) assistants are engineered to provide precise, real-time responses through intelligent routing of queries to the most suitable AI functions. With AWS generative AI services like Amazon Bedrock, developers can create systems that expertly manage and respond to user requests. Amazon Bedrock is a fully managed service that offers a choice of [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/enhance-conversational-ai-with-advanced-routing-techniques-with-amazon-bedrock/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/11/ML-15870-tech-diag-agent.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Getting started with Amazon Titan Text Embeddings in Amazon ...",
+      "htmlTitle": "Getting started with Amazon Titan Text Embeddings in Amazon ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/getting-started-with-amazon-titan-text-embeddings/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Jan 31, 2024 ... Using Amazon Titan Text Embeddings with LangChain ... You can also use LangChain's BedrockEmbeddings client alongside the Amazon Bedrock LLM client to simplify\u00a0...",
+      "htmlSnippet": "Jan 31, 2024 <b>...</b> Using Amazon Titan Text Embeddings with <b>LangChain</b> ... You can also use <b>LangChain&#39;s</b> BedrockEmbeddings client alongside the Amazon Bedrock LLM client to simplify&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../getting-started-with-amazon-titan-text-embeddin...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../getting-started-with-amazon-titan-text-embeddin...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfV9I93uBsXyg2GUyZuM3gLJPC-VikpUa5R7nZD5I6kVlMhIYeODZm4Nc&s",
+            "width": "323",
+            "height": "156"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-01-31T17:06:31-08:00",
+            "noopener": "Amazon Bedrock",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/01/30/ml-15931-image001.png",
+            "articleBody": "Embeddings play a key role in natural language processing (NLP) and machine learning (ML). Text embedding refers to the process of transforming text into numerical representations that reside...",
+            "name": "Getting started with Amazon Titan Text Embeddings in Amazon Bedrock",
+            "inLanguage": "en-US",
+            "headline": "Getting started with Amazon Titan Text Embeddings in Amazon Bedrock",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/getting-started-with-amazon-titan-text-embeddings/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/01/30/ml-15931-image001.png",
+            "og:image:width": "721",
+            "article:published_time": "2024-01-31T17:06:31-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Embeddings play a key role in natural language processing (NLP) and machine learning (ML). Text embedding refers to the process of transforming text into numerical representations that reside in a high-dimensional vector space. This technique is achieved through the use of ML algorithms that enable the understanding of the meaning and context of data (semantic [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/01/30/ml-15931-image001.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-10-07T13:37:40-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/01/30/ml-15931-image001.png",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Getting started with Amazon Titan Text Embeddings in Amazon Bedrock | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Getting started with Amazon Titan Text Embeddings in Amazon Bedrock | Amazon Web Services",
+            "og:image:height": "348",
+            "og:updated_time": "2024-10-07T13:37:40-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Embeddings play a key role in natural language processing (NLP) and machine learning (ML). Text embedding refers to the process of transforming text into numerical representations that reside in a high-dimensional vector space. This technique is achieved through the use of ML algorithms that enable the understanding of the meaning and context of data (semantic [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/getting-started-with-amazon-titan-text-embeddings/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/01/30/ml-15931-image001.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Improve LLM responses in RAG use cases by interacting with the ...",
+      "htmlTitle": "Improve LLM responses in RAG use cases by interacting with the ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/improve-llm-responses-in-rag-use-cases-by-interacting-with-the-user/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 13, 2023 ... Clone the GitHub repository and follow the steps explained in the README. \u00b7 Deploy an Amazon Kendra index in your AWS account. \u00b7 The LangChain agent relies on FMs\u00a0...",
+      "htmlSnippet": "Nov 13, 2023 <b>...</b> Clone the GitHub repository and follow the steps explained in the README. &middot; Deploy an Amazon Kendra index in your AWS account. &middot; The <b>LangChain</b> agent relies on FMs&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../improve-llm-responses-in-rag-use-cases-by-inter...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../improve-llm-responses-in-rag-use-cases-by-inter...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5YM1xuJ6Noc4DsH6Z8LOcbz10EBKkels6ZBsOHuVFqlU9v0MQEjYAn43c&s",
+            "width": "271",
+            "height": "186"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-13T11:19:35-08:00",
+            "noopener": "Build a powerful question answering bot with Amazon SageMaker, Amazon OpenSearch Service, Streamlit, and LangChain",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/01/ML-15201-architecture.jpg",
+            "articleBody": "One of the most common applications of generative AI and large language models (LLMs) is answering questions based on a specific external knowledge corpus. Retrieval-Augmented Generation (RAG)...",
+            "name": "Improve LLM responses in RAG use cases by interacting with the user",
+            "inLanguage": "en-US",
+            "headline": "Improve LLM responses in RAG use cases by interacting with the user",
+            "articleSection": "Amazon Kendra",
+            "url": "https://aws.amazon.com/blogs/machine-learning/improve-llm-responses-in-rag-use-cases-by-interacting-with-the-user/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/01/ML-15201-architecture.jpg",
+            "og:image:width": "514",
+            "article:published_time": "2023-11-13T11:19:35-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "One of the most common applications of generative AI and large language models (LLMs) is answering questions based on a specific external knowledge corpus. Retrieval-Augmented Generation (RAG) is a popular technique for building question answering systems that use an external knowledge base. To learn more, refer to Build a powerful question answering bot with Amazon [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/01/ML-15201-architecture.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-02-05T09:48:01-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/01/ML-15201-architecture.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Kendra",
+            "twitter:title": "Improve LLM responses in RAG use cases by interacting with the user | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Improve LLM responses in RAG use cases by interacting with the user | Amazon Web Services",
+            "og:image:height": "354",
+            "og:updated_time": "2024-02-05T09:48:01-08:00",
+            "article:tag": "Amazon Kendra",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "One of the most common applications of generative AI and large language models (LLMs) is answering questions based on a specific external knowledge corpus. Retrieval-Augmented Generation (RAG) is a popular technique for building question answering systems that use an external knowledge base. To learn more, refer to Build a powerful question answering bot with Amazon [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/improve-llm-responses-in-rag-use-cases-by-interacting-with-the-user/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/01/ML-15201-architecture.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Drive hyper-personalized customer experiences with Amazon ...",
+      "htmlTitle": "Drive hyper-personalized customer experiences with Amazon ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/drive-hyper-personalized-customer-experiences-with-amazon-personalize-and-generative-ai/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 26, 2023 ... We look forward to exploring features such as Amazon Personalize Content Generator and Personalize on LangChain to further personalize those collections for our\u00a0...",
+      "htmlSnippet": "Nov 26, 2023 <b>...</b> We look forward to exploring features such as Amazon Personalize Content Generator and Personalize on <b>LangChain</b> to further personalize those collections for our&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../drive-hyper-personalized-customer-experiences-...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../drive-hyper-personalized-customer-experiences-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmrCo-gMz2Jq6ZvVm5k564SIxgVdGpoSEWvZ8nsS0Fh9RM2MB8Muc95QlA&s",
+            "width": "318",
+            "height": "159"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-26T11:41:05-08:00",
+            "noopener": "Amazon Personalize",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/26/drive-hyper-personalized-customer-experiences.jpg",
+            "articleBody": "Today, we are excited to announce three launches that will help you enhance personalized customer experiences using Amazon Personalize and generative AI. Whether you\u2019re looking for a managed...",
+            "name": "Drive hyper-personalized customer experiences with Amazon Personalize and generative AI",
+            "inLanguage": "en-US",
+            "noreferrer": "GitHub",
+            "headline": "Drive hyper-personalized customer experiences with Amazon Personalize and generative AI",
+            "articleSection": "Amazon Personalize",
+            "url": "https://aws.amazon.com/blogs/machine-learning/drive-hyper-personalized-customer-experiences-with-amazon-personalize-and-generative-ai/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/26/drive-hyper-personalized-customer-experiences.jpg",
+            "og:image:width": "961",
+            "article:published_time": "2023-11-26T11:41:05-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Today, we are excited to announce three launches that will help you enhance personalized customer experiences using Amazon Personalize and generative AI. Whether you\u2019re looking for a managed solution or build your own, you can use these new capabilities to power your journey. Amazon Personalize is a fully managed machine learning (ML) service that makes [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/26/drive-hyper-personalized-customer-experiences.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-02-05T09:43:28-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/26/drive-hyper-personalized-customer-experiences.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Personalize",
+            "twitter:title": "Drive hyper-personalized customer experiences with Amazon Personalize and generative AI | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Drive hyper-personalized customer experiences with Amazon Personalize and generative AI | Amazon Web Services",
+            "og:image:height": "480",
+            "og:updated_time": "2024-02-05T09:43:28-08:00",
+            "article:tag": "Amazon Personalize",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Today, we are excited to announce three launches that will help you enhance personalized customer experiences using Amazon Personalize and generative AI. Whether you\u2019re looking for a managed solution or build your own, you can use these new capabilities to power your journey. Amazon Personalize is a fully managed machine learning (ML) service that makes [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/drive-hyper-personalized-customer-experiences-with-amazon-personalize-and-generative-ai/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/26/drive-hyper-personalized-customer-experiences.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Optimize deployment cost of Amazon SageMaker JumpStart ...",
+      "htmlTitle": "Optimize deployment cost of Amazon SageMaker JumpStart ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/optimize-deployment-cost-of-amazon-sagemaker-jumpstart-foundation-models-with-amazon-sagemaker-asynchronous-endpoints/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Sep 5, 2023 ... The notebook queries the endpoint in three ways: the SageMaker Python SDK, the AWS SDK for Python (Boto3), and LangChain. The endpoint is running asynchronously\u00a0...",
+      "htmlSnippet": "Sep 5, 2023 <b>...</b> The notebook queries the endpoint in three ways: the SageMaker Python SDK, the AWS SDK for Python (Boto3), and <b>LangChain</b>. The endpoint is running asynchronously&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../optimize-deployment-cost-of-amazon-sagemake...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../optimize-deployment-cost-of-amazon-sagemake...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwnmXkkLmDG-eRU71RyG1lD4TbLk1qecHaNoXPtpoMosBhpeNlTP_rqaE&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-09-05T09:13:21-08:00",
+            "noopener": "Amazon Bedrock",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/05/featured-images-ML-14973-1120x630.jpg",
+            "articleBody": "The success of generative AI applications across a wide range of industries has attracted the attention and interest of companies worldwide who are looking to reproduce and surpass the achievements...",
+            "name": "Optimize deployment cost of Amazon SageMaker JumpStart foundation models with Amazon SageMaker asynchronous endpoints",
+            "inLanguage": "en-US",
+            "headline": "Optimize deployment cost of Amazon SageMaker JumpStart foundation models with Amazon SageMaker asynchronous endpoints",
+            "articleSection": "Amazon SageMaker",
+            "url": "https://aws.amazon.com/blogs/machine-learning/optimize-deployment-cost-of-amazon-sagemaker-jumpstart-foundation-models-with-amazon-sagemaker-asynchronous-endpoints/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/05/featured-images-ML-14973-1120x630.jpg",
+            "og:image:width": "1120",
+            "article:published_time": "2023-09-05T09:13:21-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In this post, we target these situations and solve the problem of risking high costs by deploying large foundation models to Amazon SageMaker asynchronous endpoints from Amazon SageMaker JumpStart. This can help cut costs of the architecture, allowing the endpoint to run only when requests are in the queue and for a short time-to-live, while scaling down to zero when no requests are waiting to be serviced. This sounds great for a lot of use cases; however, an endpoint that has scaled down to zero will introduce a cold start time before being able to serve inferences.",
+            "twitter:creator": "@dgallitelli",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/05/featured-images-ML-14973-1120x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-09-05T09:16:41-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/05/featured-images-ML-14973-1120x630.jpg",
+            "og:type": "article",
+            "article:section": "Amazon SageMaker",
+            "twitter:title": "Optimize deployment cost of Amazon SageMaker JumpStart foundation models with Amazon SageMaker asynchronous endpoints | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Optimize deployment cost of Amazon SageMaker JumpStart foundation models with Amazon SageMaker asynchronous endpoints | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2023-09-05T09:16:41-08:00",
+            "article:tag": "Amazon SageMaker",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In this post, we target these situations and solve the problem of risking high costs by deploying large foundation models to Amazon SageMaker asynchronous endpoints from Amazon SageMaker JumpStart. This can help cut costs of the architecture, allowing the endpoint to run only when requests are in the queue and for a short time-to-live, while scaling down to zero when no requests are waiting to be serviced. This sounds great for a lot of use cases; however, an endpoint that has scaled down to zero will introduce a cold start time before being able to serve inferences.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/optimize-deployment-cost-of-amazon-sagemaker-jumpstart-foundation-models-with-amazon-sagemaker-asynchronous-endpoints/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/05/featured-images-ML-14973-1120x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Harness large language models in fake news detection | AWS ...",
+      "htmlTitle": "Harness large language models in fake news detection | AWS ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/harness-large-language-models-in-fake-news-detection/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 14, 2023 ... First, we discuss those two prompt engineering techniques, then we show their implementation using LangChain and Amazon Bedrock. The following architecture\u00a0...",
+      "htmlSnippet": "Nov 14, 2023 <b>...</b> First, we discuss those two prompt engineering techniques, then we show their implementation using <b>LangChain</b> and Amazon Bedrock. The following architecture&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../harness-large-language-models-in-fake-news-det...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../harness-large-language-models-in-fake-news-det...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpFeAdjenDRmGa7oaRxRYPK4ZhUj2CUVjaE6ELdXiq77gZQRV0n74UjNur&s",
+            "width": "340",
+            "height": "148"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-14T09:00:29-08:00",
+            "noopener": "generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/09/ml-14799-image001.png",
+            "articleBody": "Fake news, defined as news that conveys or incorporates false, fabricated, or deliberately misleading information, has been around as early as the emergence of the printing press. The rapid...",
+            "name": "Harness large language models in fake news detection",
+            "inLanguage": "en-US",
+            "headline": "Harness large language models in fake news detection",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/harness-large-language-models-in-fake-news-detection/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/09/ml-14799-image001.png",
+            "og:image:width": "722",
+            "article:published_time": "2023-11-14T09:00:29-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Fake news, defined as news that conveys or incorporates false, fabricated, or deliberately misleading information, has been around as early as the emergence of the printing press. The rapid spread of fake news and disinformation online is not only deceiving to the public, but can also have a profound impact on society, politics, economy, and [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/09/ml-14799-image001.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-02-05T09:46:03-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/09/ml-14799-image001.png",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Harness large language models in fake news detection | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Harness large language models in fake news detection | Amazon Web Services",
+            "og:image:height": "315",
+            "og:updated_time": "2024-02-05T09:46:03-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Fake news, defined as news that conveys or incorporates false, fabricated, or deliberately misleading information, has been around as early as the emergence of the printing press. The rapid spread of fake news and disinformation online is not only deceiving to the public, but can also have a profound impact on society, politics, economy, and [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/harness-large-language-models-in-fake-news-detection/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/09/ml-14799-image001.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Generative AI and multi-modal agents in AWS: The key to unlocking ...",
+      "htmlTitle": "Generative AI and multi-modal agents in AWS: The key to unlocking ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/generative-ai-and-multi-modal-agents-in-aws-the-key-to-unlocking-new-value-in-financial-markets/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Sep 19, 2023 ... To generate responses from structured and unstructured data using LLMs and LangChain, you need access to LLMs through either Amazon Bedrock, SageMaker JumpStart\u00a0...",
+      "htmlSnippet": "Sep 19, 2023 <b>...</b> To generate responses from structured and unstructured data using LLMs and <b>LangChain</b>, you need access to LLMs through either Amazon Bedrock, SageMaker JumpStart&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../generative-ai-and-multi-modal-agents-in-aws-th...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../generative-ai-and-multi-modal-agents-in-aws-th...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmobFGKmkV3RRHKoyuqci7LIDXFx7e2ZlRrsv0sM4EX_N2J1HBlT3GJ_A&s",
+            "width": "310",
+            "height": "162"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-09-19T08:23:49-08:00",
+            "noopener": "Amazon Bedrock",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/08/Picture1-6-1203x630.png",
+            "keywords": "AI/ML, Amazon SageMaker, Generative AI",
+            "articleBody": "Multi-modal data is a valuable component of the financial industry, encompassing market, economic, customer, news and social media, and risk data. Financial organizations generate, collect,...",
+            "name": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets",
+            "inLanguage": "en-US",
+            "tag": "AI/ML",
+            "headline": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/generative-ai-and-multi-modal-agents-in-aws-the-key-to-unlocking-new-value-in-financial-markets/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/08/Picture1-6-1203x630.png",
+            "og:image:width": "1203",
+            "article:published_time": "2023-09-19T08:23:49-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Multi-modal data is a valuable component of the financial industry, encompassing market, economic, customer, news and social media, and risk data. Financial organizations generate, collect, and use this data to gain insights into financial operations, make better decisions, and improve performance. However, there are challenges associated with multi-modal data due to the complexity and lack [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/08/Picture1-6-1203x630.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-09-19T08:58:15-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/08/Picture1-6-1203x630.png",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2023-09-19T08:58:15-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Multi-modal data is a valuable component of the financial industry, encompassing market, economic, customer, news and social media, and risk data. Financial organizations generate, collect, and use this data to gain insights into financial operations, make better decisions, and improve performance. However, there are challenges associated with multi-modal data due to the complexity and lack [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/generative-ai-and-multi-modal-agents-in-aws-the-key-to-unlocking-new-value-in-financial-markets/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/08/Picture1-6-1203x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Build a decentralized semantic search engine on heterogeneous ...",
+      "htmlTitle": "Build a decentralized semantic search engine on heterogeneous ...",
+      "link": "https://aws.amazon.com/blogs/big-data/build-a-decentralized-semantic-search-engine-on-heterogeneous-data-stores-using-autonomous-agents/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "May 28, 2024 ... The user asks a question, and LangChain queries the Redshift and OpenSearch Service data stores for relevant information to build the prompt. It sends the\u00a0...",
+      "htmlSnippet": "May 28, 2024 <b>...</b> The user asks a question, and <b>LangChain</b> queries the Redshift and OpenSearch Service data stores for relevant information to build the prompt. It sends the&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../build-a-decentralized-semantic-search-engine-on...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../build-a-decentralized-semantic-search-engine-on...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQObXO9D3YkXWRUF4LW0FxwtIHwiNDzyTo1kZkInwn9Qawa_cYWE6rhNV-l&s",
+            "width": "308",
+            "height": "164"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-05-28T09:56:35-07:00",
+            "noopener": "Amazon Redshift Serverless",
+            "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/BDB-3835_001new-1185x630.png",
+            "articleBody": "Large language models (LLMs) such as Anthropic Claude and Amazon Titan have the potential to drive automation across various business processes by processing both structured and unstructured...",
+            "name": "Build a decentralized semantic search engine on heterogeneous data stores using autonomous agents",
+            "inLanguage": "en-US",
+            "headline": "Build a decentralized semantic search engine on heterogeneous data stores using autonomous agents",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/big-data/build-a-decentralized-semantic-search-engine-on-heterogeneous-data-stores-using-autonomous-agents/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/BDB-3835_001new-1185x630.png",
+            "og:image:width": "1185",
+            "article:published_time": "2024-05-28T09:56:35-07:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In this post, we show how to build a Q&A bot with RAG (Retrieval Augmented Generation). RAG uses data sources like Amazon Redshift and Amazon OpenSearch Service to retrieve documents that augment the LLM prompt. For getting data from Amazon Redshift, we use the Anthropic Claude 2.0 on Amazon Bedrock, summarizing the final response based on pre-defined prompt template libraries from LangChain. To get data from Amazon OpenSearch Service, we chunk, and convert the source data chunks to vectors using Amazon Titan Text Embeddings model.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/BDB-3835_001new-1185x630.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-05-29T07:44:48-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/BDB-3835_001new-1185x630.png",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "Build a decentralized semantic search engine on heterogeneous data stores using autonomous agents | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Build a decentralized semantic search engine on heterogeneous data stores using autonomous agents | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-05-29T07:44:48-07:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In this post, we show how to build a Q&A bot with RAG (Retrieval Augmented Generation). RAG uses data sources like Amazon Redshift and Amazon OpenSearch Service to retrieve documents that augment the LLM prompt. For getting data from Amazon Redshift, we use the Anthropic Claude 2.0 on Amazon Bedrock, summarizing the final response based on pre-defined prompt template libraries from LangChain. To get data from Amazon OpenSearch Service, we chunk, and convert the source data chunks to vectors using Amazon Titan Text Embeddings model.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/big-data/build-a-decentralized-semantic-search-engine-on-heterogeneous-data-stores-using-autonomous-agents/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/BDB-3835_001new-1185x630.png"
+          }
+        ]
+      }
+    }
+  ]
+}

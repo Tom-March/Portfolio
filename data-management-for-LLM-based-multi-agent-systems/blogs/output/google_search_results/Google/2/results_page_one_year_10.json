@@ -1,0 +1,618 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 81,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 91,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 101,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.284226,
+    "formattedSearchTime": "0.28",
+    "totalResults": "210",
+    "formattedTotalResults": "210"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Build and run SSRS reports with Cloud SQL for SQL Server ...",
+      "htmlTitle": "Build and run SSRS reports with Cloud SQL for SQL Server ...",
+      "link": "https://cloud.google.com/blog/products/databases/announcing-sql-server-reporting-services-ssrs-in-google-cloud-sql/",
+      "displayLink": "cloud.google.com",
+      "snippet": "Mar 14, 2024 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read. https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Mar 14, 2024 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read. https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../announcing-sql-server-reporting-services-ssrs-i...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../announcing-sql-server-reporting-services-ssrs-i...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Build and run SSRS reports with Cloud SQL for SQL Server databases",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/announcing-sql-server-reporting-services-ssrs-in-google-cloud-sql",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "With Google Cloud SQL for SQL Server, you can now build and run SSRS reports with databases hosted on Cloud SQL for SQL Server.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Mohamed Kabiruddin",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-03-14 23:03:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Build and run SSRS reports with Cloud SQL for SQL Server databases | Google Cloud Blog",
+            "og:title": "Build and run SSRS reports with Cloud SQL for SQL Server databases | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-03-14 23:03:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "With Google Cloud SQL for SQL Server, you can now build and run SSRS reports with databases hosted on Cloud SQL for SQL Server.",
+            "track-metadata-page_post_author_role": "Senior Product Manager, Google Cloud",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/announcing-sql-server-reporting-services-ssrs-in-google-cloud-sql"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Bayer uses AlloyDB | Google Cloud Blog",
+      "htmlTitle": "Bayer uses AlloyDB | Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/databases/bayer-uses-alloydb",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jul 10, 2024 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read \u00b7 https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Jul 10, 2024 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read &middot; https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/blog/products/databases/bayer-uses-alloydb",
+      "htmlFormattedUrl": "https://cloud.google.com/blog/products/databases/bayer-uses-alloydb",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ5IRjLVoGiwRc9Hop4vwVlxuU59s3ssclI4OO7S9-AP6EpBpYfxW3gh0&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Bayer_x_Google_Cloud.max-2500x2500.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Bayer uses AlloyDB",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/bayer-uses-alloydb",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "To support a new product, Bayer turned to the PostgreSQL-compatible AlloyDB database.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Bayer_x_Google_Cloud.max-2500x2500.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Aaron Joyce",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-07-10 23:07:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Bayer uses AlloyDB | Google Cloud Blog",
+            "og:title": "Bayer uses AlloyDB | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-07-10 23:07:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "To support a new product, Bayer turned to the PostgreSQL-compatible AlloyDB database.",
+            "track-metadata-page_post_author_role": "Engineering Lead, Bayer Crop Science",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/bayer-uses-alloydb"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Bayer_x_Google_Cloud.max-2500x2500.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Moving cloud sql apps from one cloud region to another | Google ...",
+      "htmlTitle": "Moving cloud sql apps from one cloud region to another | Google ...",
+      "link": "https://cloud.google.com/blog/products/databases/cloud-sql-regional-migration/",
+      "displayLink": "cloud.google.com",
+      "snippet": "Sep 7, 2023 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read. https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Sep 7, 2023 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read. https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/blog/products/.../cloud-sql-regional-migration/",
+      "htmlFormattedUrl": "https://cloud.google.com/blog/products/.../cloud-sql-regional-migration/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Moving cloud sql apps from one cloud region to another",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/cloud-sql-regional-migration",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Planning and migrating Cloud SQL database from one region to another, with minimalistic downtime and management overhead.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Nancy Goyal",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2023-09-07 23:09:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Moving cloud sql apps from one cloud region to another | Google Cloud Blog",
+            "og:title": "Moving cloud sql apps from one cloud region to another | Google Cloud Blog",
+            "track-metadata-page_last_published": "2023-09-07 23:09:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Planning and migrating Cloud SQL database from one region to another, with minimalistic downtime and management overhead.",
+            "track-metadata-page_post_author_role": "Strategic Cloud Engineer, Google",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/cloud-sql-regional-migration"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Aggregate with SUM and AVG in Firestore | Google Cloud Blog",
+      "htmlTitle": "Aggregate with SUM and AVG in Firestore | Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/databases/aggregate-with-sum-and-avg-in-firestore",
+      "displayLink": "cloud.google.com",
+      "snippet": "Nov 8, 2023 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read \u00b7 https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Nov 8, 2023 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read &middot; https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/blog/.../aggregate-with-sum-and-avg-in-firestore",
+      "htmlFormattedUrl": "https://cloud.google.com/blog/.../aggregate-with-sum-and-avg-in-firestore",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Aggregate with SUM and AVG in Firestore",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/aggregate-with-sum-and-avg-in-firestore",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Overview of the new SUM/AVG aggregation features introduced into Firestore.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Han Weng",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2023-11-08 01:11:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Aggregate with SUM and AVG in Firestore | Google Cloud Blog",
+            "og:title": "Aggregate with SUM and AVG in Firestore | Google Cloud Blog",
+            "track-metadata-page_last_published": "2023-11-08 01:11:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Overview of the new SUM/AVG aggregation features introduced into Firestore.",
+            "track-metadata-page_post_author_role": "Software Engineer",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/aggregate-with-sum-and-avg-in-firestore"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Google Cloud \u30c7\u30fc\u30bf\u30d9\u30fc\u30b9\u3001\u65b0\u3057\u3044\u6a5f\u80fd\u3067\u751f\u6210 AI \u30a2\u30d7\u30ea\u306e\u5f37\u5316\u306b ...",
+      "htmlTitle": "Google Cloud \u30c7\u30fc\u30bf\u30d9\u30fc\u30b9\u3001\u65b0\u3057\u3044\u6a5f\u80fd\u3067\u751f\u6210 AI \u30a2\u30d7\u30ea\u306e\u5f37\u5316\u306b ...",
+      "link": "https://cloud.google.com/blog/ja/products/databases/discover-new-gen-ai-google-cloud-database-capabilities",
+      "displayLink": "cloud.google.com",
+      "snippet": "Mar 21, 2024 ... \u3055\u3089\u306b\u3001\u8a00\u8a9e\u30e2\u30c7\u30eb\u3092\u6d3b\u7528\u3057\u305f\u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u958b\u767a\u3067\u4eba\u6c17\u306e\u30d5\u30ec\u30fc\u30e0\u30ef\u30fc\u30af\u3067\u3042\u308b LangChain \u3068\u306e\u30a4\u30f3\u30c6\u30b0\u30ec\u30fc\u30b7\u30e7\u30f3\u3082\u8ffd\u52a0\u3055\u308c\u3066\u3044\u307e\u3059\u3002 \u3053\u308c\u3089\u306e\u6a5f\u80fd\u306f\u3059\u3079\u3066\u3001Vertex\u00a0...",
+      "htmlSnippet": "Mar 21, 2024 <b>...</b> \u3055\u3089\u306b\u3001\u8a00\u8a9e\u30e2\u30c7\u30eb\u3092\u6d3b\u7528\u3057\u305f\u30a2\u30d7\u30ea\u30b1\u30fc\u30b7\u30e7\u30f3\u958b\u767a\u3067\u4eba\u6c17\u306e\u30d5\u30ec\u30fc\u30e0\u30ef\u30fc\u30af\u3067\u3042\u308b <b>LangChain</b> \u3068\u306e\u30a4\u30f3\u30c6\u30b0\u30ec\u30fc\u30b7\u30e7\u30f3\u3082\u8ffd\u52a0\u3055\u308c\u3066\u3044\u307e\u3059\u3002 \u3053\u308c\u3089\u306e\u6a5f\u80fd\u306f\u3059\u3079\u3066\u3001Vertex&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../discover-new-gen-ai-google-cloud-database-ca...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../discover-new-gen-ai-google-cloud-database-ca...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud \u516c\u5f0f\u30d6\u30ed\u30b0",
+            "track-metadata-page_post_title": "Google Cloud \u30c7\u30fc\u30bf\u30d9\u30fc\u30b9\u3001\u65b0\u3057\u3044\u6a5f\u80fd\u3067\u751f\u6210 AI \u30a2\u30d7\u30ea\u306e\u5f37\u5316\u306b\u5099\u3048\u308b",
+            "twitter:url": "https://cloud.google.com/blog/ja/products/databases/discover-new-gen-ai-google-cloud-database-capabilities",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "\u3053\u306e\u305f\u3073\u3001\u30a8\u30f3\u30bf\u30fc\u30d7\u30e9\u30a4\u30ba\u5411\u3051\u751f\u6210 AI \u30a2\u30d7\u30ea\u3092\u7c21\u5358\u306b\u69cb\u7bc9\u3059\u308b\u305f\u3081\u306e AlloyDB \u306e\u7d71\u5408\u6a5f\u80fd\u30bb\u30c3\u30c8\u3067\u3042\u308b AlloyDB AI \u306e\u4e00\u822c\u63d0\u4f9b\uff08GA\uff09\u304c\u958b\u59cb\u3055\u308c\u305f\u3053\u3068\u3092\u304a\u77e5\u3089\u305b\u3057\u307e\u3059\u3002",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Google Cloud Japan Team",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-03-21 10:03:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Google Cloud \u30c7\u30fc\u30bf\u30d9\u30fc\u30b9\u3001\u65b0\u3057\u3044\u6a5f\u80fd\u3067\u751f\u6210 AI \u30a2\u30d7\u30ea\u306e\u5f37\u5316\u306b\u5099\u3048\u308b | Google Cloud \u516c\u5f0f\u30d6\u30ed\u30b0",
+            "og:title": "Google Cloud \u30c7\u30fc\u30bf\u30d9\u30fc\u30b9\u3001\u65b0\u3057\u3044\u6a5f\u80fd\u3067\u751f\u6210 AI \u30a2\u30d7\u30ea\u306e\u5f37\u5316\u306b\u5099\u3048\u308b | Google Cloud \u516c\u5f0f\u30d6\u30ed\u30b0",
+            "track-metadata-page_last_published": "2024-03-21 09:03:00",
+            "track-metadata-page_post_labels": "\u30c7\u30fc\u30bf\u30d9\u30fc\u30b9",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "\u3053\u306e\u305f\u3073\u3001\u30a8\u30f3\u30bf\u30fc\u30d7\u30e9\u30a4\u30ba\u5411\u3051\u751f\u6210 AI \u30a2\u30d7\u30ea\u3092\u7c21\u5358\u306b\u69cb\u7bc9\u3059\u308b\u305f\u3081\u306e AlloyDB \u306e\u7d71\u5408\u6a5f\u80fd\u30bb\u30c3\u30c8\u3067\u3042\u308b AlloyDB AI \u306e\u4e00\u822c\u63d0\u4f9b\uff08GA\uff09\u304c\u958b\u59cb\u3055\u308c\u305f\u3053\u3068\u3092\u304a\u77e5\u3089\u305b\u3057\u307e\u3059\u3002",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/ja/products/databases/discover-new-gen-ai-google-cloud-database-capabilities"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Debug and fix session leaks in Spanner | Google Cloud Blog",
+      "htmlTitle": "Debug and fix session leaks in Spanner | Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/databases/debug-and-fix-session-leaks-in-spanner",
+      "displayLink": "cloud.google.com",
+      "snippet": "Nov 28, 2023 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read. https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Nov 28, 2023 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read. https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/blog/.../debug-and-fix-session-leaks-in-spanner",
+      "htmlFormattedUrl": "https://cloud.google.com/blog/.../debug-and-fix-session-leaks-in-spanner",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Debug and fix session leaks in Spanner",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/debug-and-fix-session-leaks-in-spanner",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Determine root cause of session leaks in Spanner, identify them, and prevent them in the future.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Astha Mohta",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2023-11-28 01:11:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Debug and fix session leaks in Spanner | Google Cloud Blog",
+            "og:title": "Debug and fix session leaks in Spanner | Google Cloud Blog",
+            "track-metadata-page_last_published": "2023-11-28 01:11:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Determine root cause of session leaks in Spanner, identify them, and prevent them in the future.",
+            "track-metadata-page_post_author_role": "Software Engineer, Google Cloud",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/debug-and-fix-session-leaks-in-spanner"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "How Pinecone leverages Spanner to store metadata for its free tier ...",
+      "htmlTitle": "How Pinecone leverages Spanner to store metadata for its free tier ...",
+      "link": "https://cloud.google.com/blog/products/databases/how-pinecone-leverages-spanner-to-store-metadata-for-its-free-tier",
+      "displayLink": "cloud.google.com",
+      "snippet": "Dec 12, 2023 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read \u00b7 https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Dec 12, 2023 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read &middot; https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../how-pinecone-leverages-spanner-to-store-meta...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../how-pinecone-leverages-spanner-to-store-meta...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnIIeBrIEh40XCD5c8pk5EA9W_mGlklfFJEjpjLCf7LlnhbrW6ShAIYdQ&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Pinecone_x_Spanner_Blog_2436_x_1200.max-2500x2500.png",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "How Pinecone leverages Spanner to store metadata for its free tier on Google Cloud",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/how-pinecone-leverages-spanner-to-store-metadata-for-its-free-tier",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Spanner\u2019s scalability, reliability and performance made it a great platform to store metadata for Pinecone's free tier.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Pinecone_x_Spanner_Blog_2436_x_1200.max-2500x2500.png",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Ram Sriharsha",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2023-12-12 01:12:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "How Pinecone leverages Spanner to store metadata for its free tier on Google Cloud | Google Cloud Blog",
+            "og:title": "How Pinecone leverages Spanner to store metadata for its free tier on Google Cloud | Google Cloud Blog",
+            "track-metadata-page_last_published": "2023-12-12 01:12:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Spanner\u2019s scalability, reliability and performance made it a great platform to store metadata for Pinecone's free tier.",
+            "track-metadata-page_post_author_role": "VP of Engineering, Pinecone",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/how-pinecone-leverages-spanner-to-store-metadata-for-its-free-tier"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Pinecone_x_Spanner_Blog_2436_x_1200.max-2500x2500.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Announcing Spanner editions | Google Cloud Blog",
+      "htmlTitle": "Announcing Spanner editions | Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/databases/announcing-spanner-editions",
+      "displayLink": "cloud.google.com",
+      "snippet": "Aug 1, 2024 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read. https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Aug 1, 2024 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read. https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/blog/products/.../announcing-spanner-editions",
+      "htmlFormattedUrl": "https://cloud.google.com/blog/products/.../announcing-spanner-editions",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Announcing Spanner editions",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/announcing-spanner-editions",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "A new tiered pricing model and Spanner Standard, Enterprise and Enterprise Plus editions offer greater flexibility, cost transparency, and efficiency.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Wenzhe Cao",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-08-01 22:08:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Announcing Spanner editions | Google Cloud Blog",
+            "og:title": "Announcing Spanner editions | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-08-01 20:08:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "A new tiered pricing model and Spanner Standard, Enterprise and Enterprise Plus editions offer greater flexibility, cost transparency, and efficiency.",
+            "track-metadata-page_post_author_role": "Group Product Manager",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/announcing-spanner-editions"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Product workflow tool Linear uses Google Cloud databases | Google ...",
+      "htmlTitle": "Product workflow tool Linear uses Google Cloud databases | Google ...",
+      "link": "https://cloud.google.com/blog/products/databases/product-workflow-tool-linear-uses-google-cloud-databases",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jan 17, 2024 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read. https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Jan 17, 2024 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read. https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../product-workflow-tool-linear-uses-google-clou...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../product-workflow-tool-linear-uses-google-clou...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Product workflow tool Linear uses Google Cloud databases",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/product-workflow-tool-linear-uses-google-cloud-databases",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Linear uses Cloud SQL for PostgreSQL for real-time sync and vector search support.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Tom Moor",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-01-17 01:01:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Product workflow tool Linear uses Google Cloud databases | Google Cloud Blog",
+            "og:title": "Product workflow tool Linear uses Google Cloud databases | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-01-17 01:01:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Linear uses Cloud SQL for PostgreSQL for real-time sync and vector search support.",
+            "track-metadata-page_post_author_role": "Head of US Engineering, Linear",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/product-workflow-tool-linear-uses-google-cloud-databases"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Writer.com wins generative AI success with Google Cloud databases",
+      "htmlTitle": "Writer.com wins generative AI success with Google Cloud databases",
+      "link": "https://cloud.google.com/blog/products/databases/writer-wins-generative-ai-success-with-google-cloud-databases",
+      "displayLink": "cloud.google.com",
+      "snippet": "Mar 18, 2024 ... Build GraphRAG applications using Spanner Graph and LangChain. By Amarnath Mullick \u2022 8-minute read \u00b7 https://storage.googleapis.com/gweb-cloudblog-publish\u00a0...",
+      "htmlSnippet": "Mar 18, 2024 <b>...</b> Build GraphRAG applications using Spanner Graph and <b>LangChain</b>. By Amarnath Mullick \u2022 8-minute read &middot; https://storage.googleapis.com/gweb-cloudblog-publish&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../writer-wins-generative-ai-success-with-google-...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../writer-wins-generative-ai-success-with-google-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Writer.com wins generative AI success with Google Cloud databases",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/writer-wins-generative-ai-success-with-google-cloud-databases",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Writer.com \u2014 a multi-function, artificial intelligence enterprise platform \u2014 rides the generative AI crest with support from Google Cloud databases.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "JR Robinson",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-03-18 23:03:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Writer.com wins generative AI success with Google Cloud databases | Google Cloud Blog",
+            "og:title": "Writer.com wins generative AI success with Google Cloud databases | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-03-18 23:03:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Writer.com \u2014 a multi-function, artificial intelligence enterprise platform \u2014 rides the generative AI crest with support from Google Cloud databases.",
+            "track-metadata-page_post_author_role": "Senior Director Infrastructure, Platform and Compliance, Writer.com",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/writer-wins-generative-ai-success-with-google-cloud-databases"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

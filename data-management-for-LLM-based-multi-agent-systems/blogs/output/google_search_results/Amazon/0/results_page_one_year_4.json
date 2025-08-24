@@ -1,0 +1,749 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 21,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 31,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 41,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.237564,
+    "formattedSearchTime": "0.24",
+    "totalResults": "160",
+    "formattedTotalResults": "160"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Enhance Amazon Connect and Lex with generative AI capabilities ...",
+      "htmlTitle": "Enhance Amazon Connect and Lex with generative AI capabilities ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/enhance-amazon-connect-and-lex-with-generative-ai-capabilities/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Feb 14, 2024 ... In the following sections, we look at the key components of the solution in more detail. Lambda functions and the LangChain Framework. When the Amazon Lex bot\u00a0...",
+      "htmlSnippet": "Feb 14, 2024 <b>...</b> In the following sections, we look at the key components of the solution in more detail. Lambda functions and the <b>LangChain</b> Framework. When the Amazon Lex bot&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../enhance-amazon-connect-and-lex-with-generati...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../enhance-amazon-connect-and-lex-with-generati...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLjVKV16wMEbM6tTa6MFWLeDa5RhLpohJPpVcruix1TZd9-jKuGzRikpFL&s",
+            "width": "376",
+            "height": "134"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-02-14T08:43:38-08:00",
+            "noopener": "Amazon Lex",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/02/01/ML-15687_1_image1-2-1260x451.png",
+            "articleBody": "Effective self-service options are becoming increasingly critical for contact centers, but implementing them well presents unique challenges. Amazon Lex provides your Amazon Connect contact...",
+            "name": "Enhance Amazon Connect and Lex with generative AI capabilities",
+            "inLanguage": "en-US",
+            "headline": "Enhance Amazon Connect and Lex with generative AI capabilities",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/enhance-amazon-connect-and-lex-with-generative-ai-capabilities/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/02/01/ML-15687_1_image1-2-1260x451.png",
+            "og:image:width": "1260",
+            "article:published_time": "2024-02-14T08:43:38-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Effective self-service options are becoming increasingly critical for contact centers, but implementing them well presents unique challenges. Amazon Lex provides your Amazon Connect contact center with chatbot functionalities such as automatic speech recognition (ASR) and natural language understanding (NLU) capabilities through voice and text channels. The bot takes natural language speech or text input, recognizes [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/02/01/ML-15687_1_image1-2-1260x451.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-05-31T08:43:48-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/02/01/ML-15687_1_image1-2-1260x451.png",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Enhance Amazon Connect and Lex with generative AI capabilities | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Enhance Amazon Connect and Lex with generative AI capabilities | Amazon Web Services",
+            "og:image:height": "451",
+            "og:updated_time": "2024-05-31T08:43:48-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Effective self-service options are becoming increasingly critical for contact centers, but implementing them well presents unique challenges. Amazon Lex provides your Amazon Connect contact center with chatbot functionalities such as automatic speech recognition (ASR) and natural language understanding (NLU) capabilities through voice and text channels. The bot takes natural language speech or text input, recognizes [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/enhance-amazon-connect-and-lex-with-generative-ai-capabilities/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/02/01/ML-15687_1_image1-2-1260x451.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Build a contextual chatbot for financial services using Amazon ...",
+      "htmlTitle": "Build a contextual chatbot for financial services using Amazon ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-a-contextual-chatbot-for-financial-services-using-amazon-sagemaker-jumpstart-llama-2-and-amazon-opensearch-serverless-with-vector-engine/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 22, 2023 ... Forward this to the SageMaker LLM for response generation. We employ LangChain, a popular framework, to orchestrate this process. LangChain is specifically\u00a0...",
+      "htmlSnippet": "Nov 22, 2023 <b>...</b> Forward this to the SageMaker LLM for response generation. We employ <b>LangChain</b>, a popular framework, to orchestrate this process. <b>LangChain</b> is specifically&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../build-a-contextual-chatbot-for-financial-services...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../build-a-contextual-chatbot-for-financial-services...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3iv12JgdEPc7Wl3sVqReygHpWRVQ_xh2EGCZN0vcGouiAt6OiYndSOkuK&s",
+            "width": "297",
+            "height": "169"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-22T06:45:17-08:00",
+            "noopener": "generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/20/rag-arch-1105x630.png",
+            "articleBody": "The financial service (FinServ) industry has unique generative AI requirements related to domain-specific data, data security, regulatory controls, and industry compliance standards. In addition,...",
+            "name": "Build a contextual chatbot for financial services using Amazon SageMaker JumpStart, Llama 2 and Amazon OpenSearch Serverless with Vector Engine",
+            "inLanguage": "en-US",
+            "headline": "Build a contextual chatbot for financial services using Amazon SageMaker JumpStart, Llama 2 and Amazon OpenSearch Serverless with Vector Engine",
+            "articleSection": "Amazon Machine Learning",
+            "url": "https://aws.amazon.com/blogs/machine-learning/build-a-contextual-chatbot-for-financial-services-using-amazon-sagemaker-jumpstart-llama-2-and-amazon-opensearch-serverless-with-vector-engine/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/20/rag-arch-1105x630.png",
+            "og:image:width": "1105",
+            "article:published_time": "2023-11-22T06:45:17-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "The financial service (FinServ) industry has unique generative AI requirements related to domain-specific data, data security, regulatory controls, and industry compliance standards. In addition, customers are looking for choices to select the most performant and cost-effective machine learning (ML) model and the ability to perform necessary customization (fine-tuning) to fit their business use cases. Amazon [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/20/rag-arch-1105x630.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-02-05T09:44:20-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/20/rag-arch-1105x630.png",
+            "og:type": "article",
+            "article:section": "Amazon Machine Learning",
+            "twitter:title": "Build a contextual chatbot for financial services using Amazon SageMaker JumpStart, Llama 2 and Amazon OpenSearch Serverless with Vector Engine | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Build a contextual chatbot for financial services using Amazon SageMaker JumpStart, Llama 2 and Amazon OpenSearch Serverless with Vector Engine | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-02-05T09:44:20-08:00",
+            "article:tag": "Amazon Machine Learning",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "The financial service (FinServ) industry has unique generative AI requirements related to domain-specific data, data security, regulatory controls, and industry compliance standards. In addition, customers are looking for choices to select the most performant and cost-effective machine learning (ML) model and the ability to perform necessary customization (fine-tuning) to fit their business use cases. Amazon [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/build-a-contextual-chatbot-for-financial-services-using-amazon-sagemaker-jumpstart-llama-2-and-amazon-opensearch-serverless-with-vector-engine/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/20/rag-arch-1105x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "AI-powered assistants for investment research with multi-modal data ...",
+      "htmlTitle": "AI-powered assistants for investment research with multi-modal data ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/ai-powered-assistants-for-investment-research-with-multi-modal-data-an-application-of-amazon-bedrock-agents/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Jun 26, 2024 ... Amazon Bedrock Agents and LangChain agents both use an LLM to interpret user input and prompts in their orchestration processes. The LLM acts as a reasoning\u00a0...",
+      "htmlSnippet": "Jun 26, 2024 <b>...</b> Amazon Bedrock Agents and <b>LangChain</b> agents both use an LLM to interpret user input and prompts in their orchestration processes. The LLM acts as a reasoning&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../ai-powered-assistants-for-investment-research-wi...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../ai-powered-assistants-for-investment-research-wi...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqODIgLLdWeXjoiF46Ja1KrfZKEXpf9uqUZ8rDVi7_4Z_U_o8Lj3ziB7Mg&s",
+            "width": "328",
+            "height": "154"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-06-26T08:15:05-08:00",
+            "noopener": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/26/Picture1-5.jpg",
+            "articleBody": "This post is a follow-up to Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets. This blog is part of the series, Generative AI and AI/ML in Capital...",
+            "name": "AI-powered assistants for investment research with multi-modal data: An application of Amazon Bedrock Agents",
+            "inLanguage": "en-US",
+            "headline": "AI-powered assistants for investment research with multi-modal data: An application of Amazon Bedrock Agents",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/ai-powered-assistants-for-investment-research-with-multi-modal-data-an-application-of-amazon-bedrock-agents/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/26/Picture1-5.jpg",
+            "og:image:width": "1080",
+            "article:published_time": "2024-06-26T08:15:05-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "This post is a follow-up to Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets. This blog is part of the series, Generative AI and AI/ML in Capital Markets and Financial Services. Financial analysts and research analysts in capital markets distill business insights from financial and non-financial data, [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/26/Picture1-5.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-10-07T13:20:13-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/26/Picture1-5.jpg",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "AI-powered assistants for investment research with multi-modal data: An application of Amazon Bedrock Agents | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "AI-powered assistants for investment research with multi-modal data: An application of Amazon Bedrock Agents | Amazon Web Services",
+            "og:image:height": "508",
+            "og:updated_time": "2024-10-07T13:20:13-08:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "This post is a follow-up to Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets. This blog is part of the series, Generative AI and AI/ML in Capital Markets and Financial Services. Financial analysts and research analysts in capital markets distill business insights from financial and non-financial data, [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/ai-powered-assistants-for-investment-research-with-multi-modal-data-an-application-of-amazon-bedrock-agents/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/26/Picture1-5.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Power real-time vector search capabilities with Amazon MemoryDB ...",
+      "htmlTitle": "Power real-time vector search capabilities with Amazon MemoryDB ...",
+      "link": "https://aws.amazon.com/blogs/database/power-real-time-vector-search-capabilities-with-amazon-memorydb/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Aug 7, 2024 ... To get started, visit our GitHub repository to find the code in this post as well as additional examples with LangChain. Vector search for MemoryDB is\u00a0...",
+      "htmlSnippet": "Aug 7, 2024 <b>...</b> To get started, visit our GitHub repository to find the code in this post as well as additional examples with <b>LangChain</b>. Vector search for MemoryDB is&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../power-real-time-vector-search-capabilities-with-...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../power-real-time-vector-search-capabilities-with-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL4d4mENkqqre8gPC8jvPKJRjczQAOVFXFvAsG3gpFFJGqxU_K6hfESlo8&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-08-07T08:19:44-07:00",
+            "noopener": "Amazon MemoryDB",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/08/07/DBBLOG-4185-featured-images-1120x630.jpg",
+            "articleBody": "In today\u2019s rapidly advancing world of generative artificial intelligence (AI), businesses across diverse industries are transforming customer experiences through the power of real-time search....",
+            "name": "Power real-time vector search capabilities with Amazon MemoryDB",
+            "inLanguage": "en-US",
+            "headline": "Power real-time vector search capabilities with Amazon MemoryDB",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/database/power-real-time-vector-search-capabilities-with-amazon-memorydb/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/08/07/DBBLOG-4185-featured-images-1120x630.jpg",
+            "og:image:width": "1120",
+            "article:published_time": "2024-08-07T08:19:44-07:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In today\u2019s rapidly advancing world of generative artificial intelligence (AI), businesses across diverse industries are transforming customer experiences through the power of real-time search. By harnessing the untapped potential of unstructured data ranging from text to images and videos, organizations are able to redefine the standards of engagement and personalization. A key component of this [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/08/07/DBBLOG-4185-featured-images-1120x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-11-18T10:37:55-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/08/07/DBBLOG-4185-featured-images-1120x630.jpg",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "Power real-time vector search capabilities with Amazon MemoryDB | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Power real-time vector search capabilities with Amazon MemoryDB | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-11-18T10:37:55-07:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In today\u2019s rapidly advancing world of generative artificial intelligence (AI), businesses across diverse industries are transforming customer experiences through the power of real-time search. By harnessing the untapped potential of unstructured data ranging from text to images and videos, organizations are able to redefine the standards of engagement and personalization. A key component of this [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/database/power-real-time-vector-search-capabilities-with-amazon-memorydb/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/08/07/DBBLOG-4185-featured-images-1120x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Incorporate offline and online human \u2013 machine workflows into your ...",
+      "htmlTitle": "Incorporate offline and online human \u2013 machine workflows into your ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/incorporate-offline-and-online-human-machine-workflows-into-your-generative-ai-applications-on-aws/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "May 14, 2024 ... We used this feedback to finetune the model deployed on Amazon Bedrock to power the chat-bot. We provide LangChain and AWS SDK code-snippets, architecture and\u00a0...",
+      "htmlSnippet": "May 14, 2024 <b>...</b> We used this feedback to finetune the model deployed on Amazon Bedrock to power the chat-bot. We provide <b>LangChain</b> and AWS SDK code-snippets, architecture and&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../incorporate-offline-and-online-human-machine-...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../incorporate-offline-and-online-human-machine-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_gWyuEgY4v6h_amWAtRAXIqjIZkWmm0SKWM1XspWXVNmEbJGp7EiQXf8&s",
+            "width": "316",
+            "height": "159"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-05-14T09:52:46-08:00",
+            "noopener": "generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/30/ML-15996_image002-1247x630.png",
+            "articleBody": "Recent advances in artificial intelligence have led to the emergence of generative AI that can produce human-like novel content such as images, text, and audio. These models are pre-trained...",
+            "name": "Incorporate offline and online human \u2013 machine workflows into your generative AI applications on AWS",
+            "inLanguage": "en-US",
+            "headline": "Incorporate offline and online human \u2013 machine workflows into your generative AI applications on AWS",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/incorporate-offline-and-online-human-machine-workflows-into-your-generative-ai-applications-on-aws/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/30/ML-15996_image002-1247x630.png",
+            "og:image:width": "1247",
+            "article:published_time": "2024-05-14T09:52:46-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Recent advances in artificial intelligence have led to the emergence of generative AI that can produce human-like novel content such as images, text, and audio. These models are pre-trained on massive datasets and, to sometimes fine-tuned with smaller sets of more task specific data. An important aspect of developing effective generative AI application is Reinforcement [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/30/ML-15996_image002-1247x630.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-05-14T09:52:46-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/30/ML-15996_image002-1247x630.png",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "Incorporate offline and online human \u2013 machine workflows into your generative AI applications on AWS | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Incorporate offline and online human \u2013 machine workflows into your generative AI applications on AWS | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-05-14T09:52:46-08:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Recent advances in artificial intelligence have led to the emergence of generative AI that can produce human-like novel content such as images, text, and audio. These models are pre-trained on massive datasets and, to sometimes fine-tuned with smaller sets of more task specific data. An important aspect of developing effective generative AI application is Reinforcement [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/incorporate-offline-and-online-human-machine-workflows-into-your-generative-ai-applications-on-aws/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/30/ML-15996_image002-1247x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Uncover social media insights in real time using Amazon Managed ...",
+      "htmlTitle": "Uncover social media insights in real time using Amazon Managed ...",
+      "link": "https://aws.amazon.com/blogs/big-data/uncover-social-media-insights-in-real-time-using-amazon-managed-service-for-apache-flink-and-amazon-bedrock/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Jun 25, 2024 ... The Lambda function uses LangChain to orchestrate the RAG process. As a first step, the function invokes the Amazon Titan Embeddings model on Amazon Bedrock to\u00a0...",
+      "htmlSnippet": "Jun 25, 2024 <b>...</b> The Lambda function uses <b>LangChain</b> to orchestrate the RAG process. As a first step, the function invokes the Amazon Titan Embeddings model on Amazon Bedrock to&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../uncover-social-media-insights-in-real-time-using...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../uncover-social-media-insights-in-real-time-using...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxOyikfZ6eEE6VK7jZ8DqCtOyT4pEWVm5NAWr9IGdRFlDr0x19ams2yUMb&s",
+            "width": "314",
+            "height": "161"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-06-25T09:09:28-07:00",
+            "noopener": "X",
+            "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/06/13/BDB-4053-insights-retrieval-1229x630.png",
+            "articleBody": "With over 550 million active users, X (formerly known as Twitter) has become a useful tool for understanding public opinion, identifying sentiment, and spotting emerging trends. In an environment...",
+            "name": "Uncover social media insights in real time using Amazon Managed Service for Apache Flink and Amazon Bedrock",
+            "inLanguage": "en-US",
+            "noreferrer": "LinkedIn",
+            "headline": "Uncover social media insights in real time using Amazon Managed Service for Apache Flink and Amazon Bedrock",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/big-data/uncover-social-media-insights-in-real-time-using-amazon-managed-service-for-apache-flink-and-amazon-bedrock/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/06/13/BDB-4053-insights-retrieval-1229x630.png",
+            "og:image:width": "1229",
+            "article:published_time": "2024-06-25T09:09:28-07:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "This post takes a step-by-step approach to showcase how you can use Retrieval Augmented Generation (RAG) to reference real-time tweets as a context for large language models (LLMs). RAG is the process of optimizing the output of an LLM so it references an authoritative knowledge base outside of its training data sources before generating a response. LLMs are trained on vast volumes of data and use billions of parameters to generate original output for tasks such as answering questions, translating languages, and completing sentences.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/06/13/BDB-4053-insights-retrieval-1229x630.png",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-06-25T13:31:22-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/06/13/BDB-4053-insights-retrieval-1229x630.png",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Uncover social media insights in real time using Amazon Managed Service for Apache Flink and Amazon Bedrock | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Uncover social media insights in real time using Amazon Managed Service for Apache Flink and Amazon Bedrock | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-06-25T13:31:22-07:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "This post takes a step-by-step approach to showcase how you can use Retrieval Augmented Generation (RAG) to reference real-time tweets as a context for large language models (LLMs). RAG is the process of optimizing the output of an LLM so it references an authoritative knowledge base outside of its training data sources before generating a response. LLMs are trained on vast volumes of data and use billions of parameters to generate original output for tasks such as answering questions, translating languages, and completing sentences.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/big-data/uncover-social-media-insights-in-real-time-using-amazon-managed-service-for-apache-flink-and-amazon-bedrock/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/06/13/BDB-4053-insights-retrieval-1229x630.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Get started with Amazon Titan Text Embeddings V2: A new state-of ...",
+      "htmlTitle": "Get started with Amazon Titan Text Embeddings V2: A new state-of ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/get-started-with-amazon-titan-text-embeddings-v2-a-new-state-of-the-art-embeddings-model-on-amazon-bedrock/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "May 2, 2024 ... We published a follow-up post on January 31, 2024, and provided code examples using AWS SDKs and LangChain, showcasing a Streamlit semantic search app.",
+      "htmlSnippet": "May 2, 2024 <b>...</b> We published a follow-up post on January 31, 2024, and provided code examples using AWS SDKs and <b>LangChain</b>, showcasing a Streamlit semantic search app.",
+      "formattedUrl": "https://aws.amazon.com/.../get-started-with-amazon-titan-text-embeddings-...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../get-started-with-amazon-titan-text-embeddings-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7JR5ZY7CHU0NDPdf0sI23fQRS-csDSwixTAu4FpfviPXdvlOIkgwBfgJ7&s",
+            "width": "299",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-05-02T06:41:00-08:00",
+            "noopener": "Amazon Titan Text Embeddings",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/02/get-started-titan-embedding.jpg",
+            "articleBody": "Embeddings are integral to various natural language processing (NLP) applications, and their quality is crucial for optimal performance. They are commonly used in knowledge bases to represent...",
+            "name": "Get started with Amazon Titan Text Embeddings V2: A new state-of-the-art embeddings model on Amazon Bedrock",
+            "inLanguage": "en-US",
+            "headline": "Get started with Amazon Titan Text Embeddings V2: A new state-of-the-art embeddings model on Amazon Bedrock",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/machine-learning/get-started-with-amazon-titan-text-embeddings-v2-a-new-state-of-the-art-embeddings-model-on-amazon-bedrock/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/02/get-started-titan-embedding.jpg",
+            "og:image:width": "890",
+            "article:published_time": "2024-05-02T06:41:00-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Embeddings are integral to various natural language processing (NLP) applications, and their quality is crucial for optimal performance. They are commonly used in knowledge bases to represent textual data as dense vectors, enabling efficient similarity search and retrieval. In Retrieval Augmented Generation (RAG), embeddings are used to retrieve relevant passages from a corpus to provide [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/02/get-started-titan-embedding.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-10-07T13:21:14-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/02/get-started-titan-embedding.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Bedrock",
+            "twitter:title": "Get started with Amazon Titan Text Embeddings V2: A new state-of-the-art embeddings model on Amazon Bedrock | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Get started with Amazon Titan Text Embeddings V2: A new state-of-the-art embeddings model on Amazon Bedrock | Amazon Web Services",
+            "og:image:height": "501",
+            "og:updated_time": "2024-10-07T13:21:14-08:00",
+            "article:tag": "Amazon Bedrock",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Embeddings are integral to various natural language processing (NLP) applications, and their quality is crucial for optimal performance. They are commonly used in knowledge bases to represent textual data as dense vectors, enabling efficient similarity search and retrieval. In Retrieval Augmented Generation (RAG), embeddings are used to retrieve relevant passages from a corpus to provide [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/get-started-with-amazon-titan-text-embeddings-v2-a-new-state-of-the-art-embeddings-model-on-amazon-bedrock/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/02/get-started-titan-embedding.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Evaluate the reliability of Retrieval Augmented Generation ...",
+      "htmlTitle": "Evaluate the reliability of Retrieval Augmented Generation ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/evaluate-the-reliability-of-retrieval-augmented-generation-applications-using-amazon-bedrock/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Jun 20, 2024 ... ... LangChain, or LlamaIndex; Manual instrumentation \u2013 Add instrumentation code to your application at each location where you want to send trace information. To\u00a0...",
+      "htmlSnippet": "Jun 20, 2024 <b>...</b> ... <b>LangChain</b>, or LlamaIndex; Manual instrumentation \u2013 Add instrumentation code to your application at each location where you want to send trace information. To&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../evaluate-the-reliability-of-retrieval-augmented-g...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../evaluate-the-reliability-of-retrieval-augmented-g...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV0kyZJLTrUMIyL4MfqwXgqWmLLo6t9sgTe7Z4PA3KGSbZlBcDCPAANkc&s",
+            "width": "334",
+            "height": "151"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-06-20T09:04:43-08:00",
+            "noopener": "Retrieval Augmented Generation",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/06/ML-16629-rag-architecture-1-1260x571.jpg",
+            "articleBody": "Retrieval Augmented Generation (RAG) is a technique that enhances large language models (LLMs) by incorporating external knowledge sources. It allows LLMs to reference authoritative knowledge...",
+            "name": "Evaluate the reliability of Retrieval Augmented Generation applications using Amazon Bedrock",
+            "inLanguage": "en-US",
+            "headline": "Evaluate the reliability of Retrieval Augmented Generation applications using Amazon Bedrock",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/evaluate-the-reliability-of-retrieval-augmented-generation-applications-using-amazon-bedrock/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/06/ML-16629-rag-architecture-1-1260x571.jpg",
+            "og:image:width": "1260",
+            "article:published_time": "2024-06-20T09:04:43-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "In this post, we show you how to evaluate the performance, trustworthiness, and potential biases of your RAG pipelines and applications on Amazon Bedrock. Amazon Bedrock is a fully managed service that offers a choice of high-performing foundation models (FMs) from leading AI companies like AI21 Labs, Anthropic, Cohere, Meta, Mistral AI, Stability AI, and Amazon through a single API, along with a broad set of capabilities to build generative AI applications with security, privacy, and responsible AI.",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/06/ML-16629-rag-architecture-1-1260x571.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-10-25T12:38:00-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/06/ML-16629-rag-architecture-1-1260x571.jpg",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "Evaluate the reliability of Retrieval Augmented Generation applications using Amazon Bedrock | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Evaluate the reliability of Retrieval Augmented Generation applications using Amazon Bedrock | Amazon Web Services",
+            "og:image:height": "571",
+            "og:updated_time": "2024-10-25T12:38:00-08:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "In this post, we show you how to evaluate the performance, trustworthiness, and potential biases of your RAG pipelines and applications on Amazon Bedrock. Amazon Bedrock is a fully managed service that offers a choice of high-performing foundation models (FMs) from leading AI companies like AI21 Labs, Anthropic, Cohere, Meta, Mistral AI, Stability AI, and Amazon through a single API, along with a broad set of capabilities to build generative AI applications with security, privacy, and responsible AI.",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/evaluate-the-reliability-of-retrieval-augmented-generation-applications-using-amazon-bedrock/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/06/ML-16629-rag-architecture-1-1260x571.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Vitech uses Amazon Bedrock to revolutionize information access ...",
+      "htmlTitle": "Vitech uses Amazon Bedrock to revolutionize information access ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/vitech-uses-amazon-bedrock-to-revolutionize-information-access-with-ai-powered-chatbot/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "May 30, 2024 ... LangChain offered seamless machine learning (ML) model integration, allowing Vitech to build custom automated AI components and be model agnostic. LangChain's\u00a0...",
+      "htmlSnippet": "May 30, 2024 <b>...</b> <b>LangChain</b> offered seamless machine learning (ML) model integration, allowing Vitech to build custom automated AI components and be model agnostic. <b>LangChain&#39;s</b>&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../vitech-uses-amazon-bedrock-to-revolutionize-in...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../vitech-uses-amazon-bedrock-to-revolutionize-in...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ39Jjwt7y7LL45Wnf_FeJUwcMZyyMN7qH-CS7A1AlgyhDwmTedhFh0uM&s",
+            "width": "303",
+            "height": "166"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-05-30T10:18:32-08:00",
+            "noopener": "Vitech",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/09/ML-16138-ArchitectureDiagram-1148x630.jpg",
+            "articleBody": "This post is co-written with Murthy Palla and Madesh Subbanna from Vitech. Vitech is a global provider of cloud-centered benefit and investment administration software. Vitech helps group insurance...",
+            "name": "Vitech uses Amazon Bedrock to revolutionize information access with AI-powered chatbot",
+            "inLanguage": "en-US",
+            "headline": "Vitech uses Amazon Bedrock to revolutionize information access with AI-powered chatbot",
+            "articleSection": "Advanced (300)",
+            "url": "https://aws.amazon.com/blogs/machine-learning/vitech-uses-amazon-bedrock-to-revolutionize-information-access-with-ai-powered-chatbot/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/09/ML-16138-ArchitectureDiagram-1148x630.jpg",
+            "og:image:width": "1148",
+            "article:published_time": "2024-05-30T10:18:32-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "This post is co-written with Murthy Palla and Madesh Subbanna from Vitech. Vitech is a global provider of cloud-centered benefit and investment administration software. Vitech helps group insurance, pension fund administration, and investment clients expand their offerings and capabilities, streamline their operations, and gain analytical insights. To serve their customers, Vitech maintains a repository of [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/09/ML-16138-ArchitectureDiagram-1148x630.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-09-17T09:49:20-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/09/ML-16138-ArchitectureDiagram-1148x630.jpg",
+            "og:type": "article",
+            "article:section": "Advanced (300)",
+            "twitter:title": "Vitech uses Amazon Bedrock to revolutionize information access with AI-powered chatbot | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Vitech uses Amazon Bedrock to revolutionize information access with AI-powered chatbot | Amazon Web Services",
+            "og:image:height": "630",
+            "og:updated_time": "2024-09-17T09:49:20-08:00",
+            "article:tag": "Advanced (300)",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "This post is co-written with Murthy Palla and Madesh Subbanna from Vitech. Vitech is a global provider of cloud-centered benefit and investment administration software. Vitech helps group insurance, pension fund administration, and investment clients expand their offerings and capabilities, streamline their operations, and gain analytical insights. To serve their customers, Vitech maintains a repository of [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/vitech-uses-amazon-bedrock-to-revolutionize-information-access-with-ai-powered-chatbot/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/09/ML-16138-ArchitectureDiagram-1148x630.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Build knowledge-powered conversational applications using ...",
+      "htmlTitle": "Build knowledge-powered conversational applications using ...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-knowledge-powered-conversational-applications-using-llamaindex-and-llama-2-chat/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Apr 8, 2024 ... In this post, we explore how to harness the power of LlamaIndex, Llama 2-70B-Chat, and LangChain to build powerful Q&A applications.",
+      "htmlSnippet": "Apr 8, 2024 <b>...</b> In this post, we explore how to harness the power of LlamaIndex, Llama 2-70B-Chat, and <b>LangChain</b> to build powerful Q&amp;A applications.",
+      "formattedUrl": "https://aws.amazon.com/.../build-knowledge-powered-conversational-applic...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../build-knowledge-powered-conversational-applic...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm9MQlipjsHq24NFsMHPJA_x8R7EVMRxE2LmHO85YBxIUFl9GUZxTBLUek&s",
+            "width": "299",
+            "height": "169"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-04-08T09:03:47-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/08/build-knowledge-powered-conversation.jpg",
+            "articleBody": "Unlocking accurate and insightful answers from vast amounts of text is an exciting capability enabled by large language models (LLMs). When building LLM applications, it is often necessary...",
+            "name": "Build knowledge-powered conversational applications using LlamaIndex and Llama 2-Chat",
+            "inLanguage": "en-US",
+            "headline": "Build knowledge-powered conversational applications using LlamaIndex and Llama 2-Chat",
+            "articleSection": "Amazon SageMaker",
+            "url": "https://aws.amazon.com/blogs/machine-learning/build-knowledge-powered-conversational-applications-using-llamaindex-and-llama-2-chat/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/08/build-knowledge-powered-conversation.jpg",
+            "og:image:width": "895",
+            "article:published_time": "2024-04-08T09:03:47-08:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Unlocking accurate and insightful answers from vast amounts of text is an exciting capability enabled by large language models (LLMs). When building LLM applications, it is often necessary to connect and query external data sources to provide relevant context to the model. One popular approach is using Retrieval Augmented Generation (RAG) to create Q&A systems [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/08/build-knowledge-powered-conversation.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-04-08T09:03:48-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/08/build-knowledge-powered-conversation.jpg",
+            "og:type": "article",
+            "article:section": "Amazon SageMaker",
+            "twitter:title": "Build knowledge-powered conversational applications using LlamaIndex and Llama 2-Chat | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Build knowledge-powered conversational applications using LlamaIndex and Llama 2-Chat | Amazon Web Services",
+            "og:image:height": "505",
+            "og:updated_time": "2024-04-08T09:03:48-08:00",
+            "article:tag": "Amazon SageMaker",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Unlocking accurate and insightful answers from vast amounts of text is an exciting capability enabled by large language models (LLMs). When building LLM applications, it is often necessary to connect and query external data sources to provide relevant context to the model. One popular approach is using Retrieval Augmented Generation (RAG) to create Q&A systems [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/machine-learning/build-knowledge-powered-conversational-applications-using-llamaindex-and-llama-2-chat/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/04/08/build-knowledge-powered-conversation.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

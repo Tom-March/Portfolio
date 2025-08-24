@@ -1,0 +1,552 @@
+id,category,confidence
+0,Others,10
+1,Others,8
+2,SE for FM/LLM/GenAI-based Systems,9
+3,SE for FM/LLM/GenAI-based Systems,9
+4,SE for FM/LLM/GenAI-based Systems,9
+5,SE for FM/LLM/GenAI-based Systems,9
+6,Others,6
+7,SE for FM/LLM/GenAI-based Systems,9
+8,Others,4
+9,SE for FM/LLM/GenAI-based Systems,6
+10,Others,6
+11,SE for FM/LLM/GenAI-based Systems,9
+12,Others,7
+13,Others,7
+14,Others,8
+15,SE for FM/LLM/GenAI-based Systems,8
+16,SE for FM/LLM/GenAI-based Systems,9
+17,SE for FM/LLM/GenAI-based Systems,7
+18,Others,8
+19,SE for FM/LLM/GenAI-based Systems,9
+20,SE for FM/LLM/GenAI-based Systems,9
+21,Others,8
+22,Others,8
+23,Others,8
+24,SE for FM/LLM/GenAI-based Systems,8
+25,SE for FM/LLM/GenAI-based Systems,9
+26,Others,8
+27,Others,8
+28,Others,8
+29,Others,8
+30,SE for FM/LLM/GenAI-based Systems,6
+31,Others,8
+32,Others,9
+33,Others,8
+34,Others,10
+35,Others,8
+36,SE for FM/LLM/GenAI-based Systems,8
+37,Others,8
+38,Others,8
+39,SE for FM/LLM/GenAI-based Systems,8
+40,Others,8
+41,Others,8
+42,SE for FM/LLM/GenAI-based Systems,8
+43,Others,8
+44,Others,7
+45,Others,8
+46,Others,8
+47,Others,10
+48,Others,8
+49,Others,8
+50,Others,8
+51,Others,8
+52,Others,8
+53,Others,8
+54,Others,8
+55,Others,10
+56,Others,8
+57,Others,8
+58,Others,7
+59,Others,8
+60,SE for FM/LLM/GenAI-based Systems,7
+61,SE for FM/LLM/GenAI-based Systems,9
+62,SE for FM/LLM/GenAI-based Systems,8
+63,Others,8
+64,SE for FM/LLM/GenAI-based Systems,9
+65,Others,8
+66,SE for FM/LLM/GenAI-based Systems,9
+67,Others,8
+68,SE for FM/LLM/GenAI-based Systems,9
+69,Others,10
+70,Others,8
+71,Others,8
+72,Others,8
+73,Others,8
+74,SE for FM/LLM/GenAI-based Systems,9
+75,SE for FM/LLM/GenAI-based Systems,7
+76,Others,8
+77,Others,8
+78,Others,8
+79,Others,8
+80,SE for FM/LLM/GenAI-based Systems,7
+81,Others,8
+82,Others,8
+83,Others,6
+84,Others,8
+85,SE for FM/LLM/GenAI-based Systems,9
+86,SE for FM/LLM/GenAI-based Systems,9
+87,SE for FM/LLM/GenAI-based Systems,9
+88,SE for FM/LLM/GenAI-based Systems,9
+89,SE for FM/LLM/GenAI-based Systems,9
+90,SE for FM/LLM/GenAI-based Systems,9
+91,SE for FM/LLM/GenAI-based Systems,9
+92,SE for FM/LLM/GenAI-based Systems,9
+93,SE for FM/LLM/GenAI-based Systems,6
+94,SE for FM/LLM/GenAI-based Systems,9
+95,Others,8
+96,Others,7
+97,Others,8
+98,SE for FM/LLM/GenAI-based Systems,8
+99,Others,7
+100,Others,8
+101,Others,8
+102,SE for FM/LLM/GenAI-based Systems,9
+103,Others,7
+104,SE for FM/LLM/GenAI-based Systems,9
+105,Others,7
+106,SE for FM/LLM/GenAI-based Systems,9
+107,Others,7
+108,Others,7
+109,Others,6
+110,Others,8
+111,SE for FM/LLM/GenAI-based Systems,9
+112,Others,8
+113,Others,7
+114,SE for FM/LLM/GenAI-based Systems,8
+115,SE for FM/LLM/GenAI-based Systems,8
+116,Others,8
+117,SE for FM/LLM/GenAI-based Systems,8
+118,Others,8
+119,SE for FM/LLM/GenAI-based Systems,9
+120,SE for FM/LLM/GenAI-based Systems,9
+121,Others,8
+122,SE for FM/LLM/GenAI-based Systems,8
+123,SE for FM/LLM/GenAI-based Systems,8
+124,Others,8
+125,Others,8
+126,SE for FM/LLM/GenAI-based Systems,9
+127,Others,8
+128,Others,8
+129,SE for FM/LLM/GenAI-based Systems,8
+130,Others,8
+131,Others,8
+132,SE for FM/LLM/GenAI-based Systems,8
+133,Others,8
+134,SE for FM/LLM/GenAI-based Systems,9
+135,SE for FM/LLM/GenAI-based Systems,9
+136,Others,8
+137,SE for FM/LLM/GenAI-based Systems,8
+138,Others,8
+139,SE for FM/LLM/GenAI-based Systems,9
+140,SE for FM/LLM/GenAI-based Systems,9
+141,SE for FM/LLM/GenAI-based Systems,9
+142,SE for FM/LLM/GenAI-based Systems,9
+143,Others,8
+144,SE for FM/LLM/GenAI-based Systems,9
+145,Others,10
+146,SE for FM/LLM/GenAI-based Systems,9
+147,SE for FM/LLM/GenAI-based Systems,8
+148,Others,7
+149,Others,7
+150,Others,8
+151,Others,8
+152,SE for FM/LLM/GenAI-based Systems,9
+153,SE for FM/LLM/GenAI-based Systems,9
+154,SE for FM/LLM/GenAI-based Systems,9
+155,SE for FM/LLM/GenAI-based Systems,9
+156,SE for FM/LLM/GenAI-based Systems,8
+157,Others,7
+158,SE for FM/LLM/GenAI-based Systems,8
+159,Others,8
+160,Others,7
+161,Others,8
+162,Others,7
+163,SE for FM/LLM/GenAI-based Systems,9
+164,Others,8
+165,Others,6
+166,SE for FM/LLM/GenAI-based Systems,9
+167,Others,10
+168,Others,7
+169,Others,8
+170,SE for FM/LLM/GenAI-based Systems,9
+171,SE for FM/LLM/GenAI-based Systems,8
+172,Others,6
+173,SE for FM/LLM/GenAI-based Systems,8
+174,Others,8
+175,Others,8
+176,Others,8
+177,Others,7
+178,Others,7
+179,Others,9
+180,Others,8
+181,Others,8
+182,Others,8
+183,Others,7
+184,Others,8
+185,SE for FM/LLM/GenAI-based Systems,6
+186,Others,8
+187,Others,8
+188,Others,10
+189,Others,10
+190,Others,8
+191,Others,8
+192,Others,10
+193,Others,9
+194,Others,8
+195,Others,9
+196,Others,8
+197,SE for FM/LLM/GenAI-based Systems,5
+198,Others,8
+199,Others,8
+200,Others,9
+201,SE for FM/LLM/GenAI-based Systems,9
+202,SE for FM/LLM/GenAI-based Systems,9
+203,SE for FM/LLM/GenAI-based Systems,9
+204,SE for FM/LLM/GenAI-based Systems,9
+205,SE for FM/LLM/GenAI-based Systems,8
+206,SE for FM/LLM/GenAI-based Systems,9
+207,SE for FM/LLM/GenAI-based Systems,9
+208,SE for FM/LLM/GenAI-based Systems,9
+209,Others,7
+210,SE for FM/LLM/GenAI-based Systems,9
+211,Others,10
+212,Others,8
+213,Others,9
+214,Others,10
+215,Others,7
+216,Others,10
+217,Others,8
+218,Others,8
+219,Others,8
+220,Others,8
+221,SE for FM/LLM/GenAI-based Systems,9
+222,Others,8
+223,SE for FM/LLM/GenAI-based Systems,9
+224,Others,7
+225,Others,6
+226,Others,8
+227,SE for FM/LLM/GenAI-based Systems,9
+228,SE for FM/LLM/GenAI-based Systems,9
+229,SE for FM/LLM/GenAI-based Systems,9
+230,Others,8
+231,SE for FM/LLM/GenAI-based Systems,8
+232,Others,10
+233,SE for FM/LLM/GenAI-based Systems,9
+234,SE for FM/LLM/GenAI-based Systems,9
+235,SE for FM/LLM/GenAI-based Systems,9
+236,Others,10
+237,SE for FM/LLM/GenAI-based Systems,9
+238,SE for FM/LLM/GenAI-based Systems,8
+239,SE for FM/LLM/GenAI-based Systems,8
+240,Others,10
+241,SE for FM/LLM/GenAI-based Systems,9
+242,SE for FM/LLM/GenAI-based Systems,9
+243,SE for FM/LLM/GenAI-based Systems,9
+244,SE for FM/LLM/GenAI-based Systems,8
+245,SE for FM/LLM/GenAI-based Systems,9
+246,Others,8
+247,SE for FM/LLM/GenAI-based Systems,9
+248,SE for FM/LLM/GenAI-based Systems,9
+249,SE for FM/LLM/GenAI-based Systems,9
+250,SE for FM/LLM/GenAI-based Systems,9
+251,Others,8
+252,Others,8
+253,SE for FM/LLM/GenAI-based Systems,9
+254,Others,8
+255,SE for FM/LLM/GenAI-based Systems,9
+256,SE for FM/LLM/GenAI-based Systems,9
+257,Others,8
+258,SE for FM/LLM/GenAI-based Systems,9
+259,Others,8
+260,Others,10
+261,Others,8
+262,Others,8
+263,Others,8
+264,SE for FM/LLM/GenAI-based Systems,8
+265,Others,8
+266,SE for FM/LLM/GenAI-based Systems,9
+267,Others,8
+268,SE for FM/LLM/GenAI-based Systems,9
+269,SE for FM/LLM/GenAI-based Systems,8
+270,Others,8
+271,Others,6
+272,Others,10
+273,Others,8
+274,Others,10
+275,Others,8
+276,Others,8
+277,Others,8
+278,Others,8
+279,Others,8
+280,Others,8
+281,Others,10
+282,Others,8
+283,SE for FM/LLM/GenAI-based Systems,9
+284,Others,8
+285,Others,10
+286,Others,8
+287,Others,8
+288,Others,10
+289,Others,10
+290,Others,10
+291,Others,8
+292,Others,8
+293,Others,8
+294,Others,8
+295,Others,10
+296,Others,10
+297,Others,10
+298,Others,8
+299,SE for FM/LLM/GenAI-based Systems,9
+300,Others,7
+301,Others,8
+302,SE for FM/LLM/GenAI-based Systems,9
+303,SE for FM/LLM/GenAI-based Systems,9
+304,SE for FM/LLM/GenAI-based Systems,9
+305,SE for FM/LLM/GenAI-based Systems,9
+306,SE for FM/LLM/GenAI-based Systems,9
+307,SE for FM/LLM/GenAI-based Systems,9
+308,SE for FM/LLM/GenAI-based Systems,9
+309,SE for FM/LLM/GenAI-based Systems,9
+310,SE for FM/LLM/GenAI-based Systems,9
+311,SE for FM/LLM/GenAI-based Systems,9
+312,SE for FM/LLM/GenAI-based Systems,9
+313,SE for FM/LLM/GenAI-based Systems,9
+314,SE for FM/LLM/GenAI-based Systems,8
+315,SE for FM/LLM/GenAI-based Systems,9
+316,SE for FM/LLM/GenAI-based Systems,9
+317,Others,10
+318,Others,7
+319,SE for FM/LLM/GenAI-based Systems,9
+320,SE for FM/LLM/GenAI-based Systems,9
+321,Others,10
+322,SE for FM/LLM/GenAI-based Systems,9
+323,SE for FM/LLM/GenAI-based Systems,9
+324,Others,8
+325,SE for FM/LLM/GenAI-based Systems,9
+326,SE for FM/LLM/GenAI-based Systems,9
+327,SE for FM/LLM/GenAI-based Systems,6
+328,SE for FM/LLM/GenAI-based Systems,9
+329,Others,6
+330,SE for FM/LLM/GenAI-based Systems,9
+331,Others,7
+332,SE for FM/LLM/GenAI-based Systems,9
+333,SE for FM/LLM/GenAI-based Systems,9
+334,SE for FM/LLM/GenAI-based Systems,8
+335,SE for FM/LLM/GenAI-based Systems,9
+336,Others,8
+337,SE for FM/LLM/GenAI-based Systems,9
+338,SE for FM/LLM/GenAI-based Systems,9
+339,SE for FM/LLM/GenAI-based Systems,9
+340,SE for FM/LLM/GenAI-based Systems,9
+341,SE for FM/LLM/GenAI-based Systems,9
+342,SE for FM/LLM/GenAI-based Systems,9
+343,SE for FM/LLM/GenAI-based Systems,9
+344,SE for FM/LLM/GenAI-based Systems,9
+345,SE for FM/LLM/GenAI-based Systems,9
+346,Others,8
+347,SE for FM/LLM/GenAI-based Systems,9
+348,SE for FM/LLM/GenAI-based Systems,9
+349,SE for FM/LLM/GenAI-based Systems,9
+350,SE for FM/LLM/GenAI-based Systems,9
+351,Others,6
+352,Others,7
+353,SE for FM/LLM/GenAI-based Systems,9
+354,SE for FM/LLM/GenAI-based Systems,9
+355,SE for FM/LLM/GenAI-based Systems,9
+356,SE for FM/LLM/GenAI-based Systems,9
+357,Others,8
+358,Others,7
+359,Others,8
+360,SE for FM/LLM/GenAI-based Systems,9
+361,Others,9
+362,SE for FM/LLM/GenAI-based Systems,8
+363,SE for FM/LLM/GenAI-based Systems,9
+364,SE for FM/LLM/GenAI-based Systems,9
+365,Others,6
+366,SE for FM/LLM/GenAI-based Systems,9
+367,SE for FM/LLM/GenAI-based Systems,9
+368,Others,8
+369,SE for FM/LLM/GenAI-based Systems,8
+370,Others,7
+371,Others,10
+372,SE for FM/LLM/GenAI-based Systems,9
+373,Others,8
+374,Others,10
+375,Others,8
+376,SE for FM/LLM/GenAI-based Systems,9
+377,SE for FM/LLM/GenAI-based Systems,9
+378,SE for FM/LLM/GenAI-based Systems,9
+379,SE for FM/LLM/GenAI-based Systems,9
+380,Others,8
+381,SE for FM/LLM/GenAI-based Systems,9
+382,Others,6
+383,SE for FM/LLM/GenAI-based Systems,9
+384,Others,8
+385,SE for FM/LLM/GenAI-based Systems,9
+386,SE for FM/LLM/GenAI-based Systems,9
+387,SE for FM/LLM/GenAI-based Systems,9
+388,Others,8
+389,SE for FM/LLM/GenAI-based Systems,9
+390,Others,8
+391,Others,8
+392,Others,8
+393,SE for FM/LLM/GenAI-based Systems,9
+394,Others,7
+395,SE for FM/LLM/GenAI-based Systems,8
+396,SE for FM/LLM/GenAI-based Systems,9
+397,SE for FM/LLM/GenAI-based Systems,9
+398,SE for FM/LLM/GenAI-based Systems,9
+399,SE for FM/LLM/GenAI-based Systems,9
+400,Others,8
+401,Others,9
+402,Others,10
+403,SE for FM/LLM/GenAI-based Systems,9
+404,SE for FM/LLM/GenAI-based Systems,9
+405,SE for FM/LLM/GenAI-based Systems,7
+406,SE for FM/LLM/GenAI-based Systems,9
+407,Others,8
+408,Others,10
+409,Others,8
+410,Others,9
+411,Others,8
+412,Others,9
+413,Others,8
+414,Others,8
+415,Others,8
+416,Others,9
+417,SE for FM/LLM/GenAI-based Systems,7
+418,Others,8
+419,Others,8
+420,SE for FM/LLM/GenAI-based Systems,9
+421,SE for FM/LLM/GenAI-based Systems,8
+422,SE for FM/LLM/GenAI-based Systems,9
+423,SE for FM/LLM/GenAI-based Systems,8
+424,SE for FM/LLM/GenAI-based Systems,9
+425,SE for FM/LLM/GenAI-based Systems,8
+426,SE for FM/LLM/GenAI-based Systems,9
+427,SE for FM/LLM/GenAI-based Systems,9
+428,Others,10
+429,SE for FM/LLM/GenAI-based Systems,9
+430,SE for FM/LLM/GenAI-based Systems,8
+431,Others,10
+432,Others,8
+433,SE for FM/LLM/GenAI-based Systems,9
+434,SE for FM/LLM/GenAI-based Systems,9
+435,SE for FM/LLM/GenAI-based Systems,9
+436,SE for FM/LLM/GenAI-based Systems,9
+437,SE for FM/LLM/GenAI-based Systems,7
+438,SE for FM/LLM/GenAI-based Systems,9
+439,SE for FM/LLM/GenAI-based Systems,9
+440,SE for FM/LLM/GenAI-based Systems,8
+441,Others,8
+442,SE for FM/LLM/GenAI-based Systems,8
+443,SE for FM/LLM/GenAI-based Systems,9
+444,Others,8
+445,SE for FM/LLM/GenAI-based Systems,9
+446,SE for FM/LLM/GenAI-based Systems,9
+447,SE for FM/LLM/GenAI-based Systems,9
+448,SE for FM/LLM/GenAI-based Systems,9
+449,SE for FM/LLM/GenAI-based Systems,9
+450,SE for FM/LLM/GenAI-based Systems,9
+451,SE for FM/LLM/GenAI-based Systems,8
+452,Others,7
+453,SE for FM/LLM/GenAI-based Systems,8
+454,SE for FM/LLM/GenAI-based Systems,9
+455,SE for FM/LLM/GenAI-based Systems,9
+456,Others,8
+457,SE for FM/LLM/GenAI-based Systems,8
+458,SE for FM/LLM/GenAI-based Systems,9
+459,SE for FM/LLM/GenAI-based Systems,9
+460,Others,6
+461,Others,6
+462,Others,6
+463,Others,8
+464,SE for FM/LLM/GenAI-based Systems,8
+465,Others,6
+466,SE for FM/LLM/GenAI-based Systems,9
+467,SE for FM/LLM/GenAI-based Systems,8
+468,Others,8
+469,SE for FM/LLM/GenAI-based Systems,9
+470,Others,8
+471,SE for FM/LLM/GenAI-based Systems,9
+472,Others,8
+473,SE for FM/LLM/GenAI-based Systems,9
+474,SE for FM/LLM/GenAI-based Systems,9
+475,SE for FM/LLM/GenAI-based Systems,9
+476,SE for FM/LLM/GenAI-based Systems,9
+477,SE for FM/LLM/GenAI-based Systems,8
+478,SE for FM/LLM/GenAI-based Systems,9
+479,SE for FM/LLM/GenAI-based Systems,8
+480,Others,8
+481,SE for FM/LLM/GenAI-based Systems,9
+482,SE for FM/LLM/GenAI-based Systems,9
+483,SE for FM/LLM/GenAI-based Systems,9
+484,SE for FM/LLM/GenAI-based Systems,9
+485,SE for FM/LLM/GenAI-based Systems,8
+486,SE for FM/LLM/GenAI-based Systems,9
+487,SE for FM/LLM/GenAI-based Systems,9
+488,Others,7
+489,Others,8
+490,SE for FM/LLM/GenAI-based Systems,9
+491,Others,8
+492,SE for FM/LLM/GenAI-based Systems,8
+493,Others,10
+494,Others,8
+495,Others,10
+496,SE for FM/LLM/GenAI-based Systems,8
+497,SE for FM/LLM/GenAI-based Systems,8
+498,SE for FM/LLM/GenAI-based Systems,8
+499,Others,9
+500,Others,8
+501,Others,10
+502,Others,9
+503,Others,10
+504,Others,8
+505,Others,10
+506,Others,8
+507,Others,10
+508,Others,7
+509,Others,8
+510,Others,8
+511,Others,8
+512,Others,8
+513,Others,8
+514,Others,8
+515,Others,8
+516,Others,10
+517,SE for FM/LLM/GenAI-based Systems,9
+518,Others,8
+519,Others,8
+520,Others,8
+521,Others,9
+522,Others,8
+523,Others,10
+524,SE for FM/LLM/GenAI-based Systems,8
+525,Others,9
+526,Others,7
+527,SE for FM/LLM/GenAI-based Systems,8
+528,Others,8
+529,Others,9
+530,SE for FM/LLM/GenAI-based Systems,8
+531,Others,7
+532,Others,8
+533,Others,8
+534,Others,7
+535,Others,8
+536,Others,7
+537,Others,7
+538,Others,8
+539,SE for FM/LLM/GenAI-based Systems,8
+540,Others,7
+541,Others,8
+542,Others,8
+543,Others,8
+544,Others,8
+545,Others,8
+546,SE for FM/LLM/GenAI-based Systems,9
+547,SE for FM/LLM/GenAI-based Systems,7
+548,Others,7
+549,Others,10
+550,Others,8

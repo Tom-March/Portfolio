@@ -1,0 +1,445 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "51",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "51",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "51",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://blogs.oracle.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 21,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.236333,
+    "formattedSearchTime": "0.24",
+    "totalResults": "51",
+    "formattedTotalResults": "51"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Creaci\u00f3n de aplicaciones basadas en LLM con OCI Generative AI",
+      "htmlTitle": "Creaci\u00f3n de aplicaciones basadas en LLM con OCI Generative AI",
+      "link": "https://blogs.oracle.com/oracle-latinoamerica/post/creacion-de-aplicaciones-basadas-en-llm",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jan 31, 2024 ... Utilizaremos LangChain para prompts din\u00e1micos. Langchain permite interacciones fluidas con modelos de lenguaje, admitiendo varias funciones como plantillas\u00a0...",
+      "htmlSnippet": "Jan 31, 2024 <b>...</b> Utilizaremos <b>LangChain</b> para prompts din\u00e1micos. <b>Langchain</b> permite interacciones fluidas con modelos de lenguaje, admitiendo varias funciones como plantillas&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/oracle.../creacion-de-aplicaciones-basadas-en-llm",
+      "htmlFormattedUrl": "https://blogs.oracle.com/oracle.../creacion-de-aplicaciones-basadas-en-llm",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT2A9A4DA037E04A05BDA07412B49B3A40/Medium?cb=_cache_7c8d&format=jpg&channelToken=1c1bfee24de1450c888eeeb2b75b058a",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Creaci\u00f3n de aplicaciones basadas en LLM con OCI Generative AI",
+            "author": "Rehka Mathew",
+            "og:title": "Creaci\u00f3n de aplicaciones basadas en LLM con OCI Generative AI",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/oracle-latinoamerica/",
+            "title": "Creaci\u00f3n de aplicaciones basadas en LLM con OCI Generative AI",
+            "og:description": "La IA generativa se refiere a modelos de aprendizaje profundo que pueden generar texto, im\u00e1genes y otros contenidos basados en los datos con los que fueron entrenados. Descubre m\u00e1s.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT2A9A4DA037E04A05BDA07412B49B3A40/Medium?cb=_cache_7c8d&format=jpg&channelToken=1c1bfee24de1450c888eeeb2b75b058a",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "La IA generativa se refiere a modelos de aprendizaje profundo que pueden generar texto, im\u00e1genes y otros contenidos basados en los datos con los que fueron entrenados. Descubre m\u00e1s.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/oracle-latinoamerica/post/creacion-de-aplicaciones-basadas-en-llm",
+            "publish_date": "January 31, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle Latinoam\u00e9rica Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT2A9A4DA037E04A05BDA07412B49B3A40/Medium?cb=_cache_7c8d&format=jpg&channelToken=1c1bfee24de1450c888eeeb2b75b058a"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "From inference to RAG: Choosing CPUs for efficient generative AI ...",
+      "htmlTitle": "From inference to RAG: Choosing CPUs for efficient generative AI ...",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/inference-rag-cpus-efficient-generative-ai",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jun 27, 2024 ... As part of Ampere AI team's June software releases, a full support for LangChain, Llama Index-based RAG examples using Chroma DB as a vector database was\u00a0...",
+      "htmlSnippet": "Jun 27, 2024 <b>...</b> As part of Ampere AI team&#39;s June software releases, a full support for <b>LangChain</b>, <b>Llama Index</b>-based RAG examples using Chroma DB as a vector database was&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/ai-and.../inference-rag-cpus-efficient-generative-ai",
+      "htmlFormattedUrl": "https://blogs.oracle.com/ai-and.../inference-rag-cpus-efficient-generative-ai",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTAEA453A6A1714F269EA50DCF1DF48227/Medium?cb=_cache_6c8b&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "From inference to RAG: Choosing CPUs for efficient generative AI application deployments",
+            "author": "Amar Gowda,Coco Liu",
+            "og:title": "From inference to RAG: Choosing CPUs for efficient generative AI application deployments",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "From inference to RAG: Choosing CPUs for efficient generative AI application deployments",
+            "og:description": "Ampere ARM 64 CPUs are very cost efficient serving LLM generative AI agents that augment a response using your business data. This blog details the performance achievements and end to end examples for deploying container applications with OCI and firsthand customer experience working on this deployment stack.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTAEA453A6A1714F269EA50DCF1DF48227/Medium?cb=_cache_6c8b&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Ampere ARM 64 CPUs are very cost efficient serving LLM generative AI agents that augment a response using your business data. This blog details the performance achievements and end to end examples for deploying container applications with OCI and firsthand customer experience working on this deployment stack.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/inference-rag-cpus-efficient-generative-ai",
+            "category": "Learn Data Science",
+            "publish_date": "June 27, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTAEA453A6A1714F269EA50DCF1DF48227/Medium?cb=_cache_6c8b&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Anees Anakkot | Oracle Blogs",
+      "htmlTitle": "Anees Anakkot | Oracle Blogs",
+      "link": "https://blogs.oracle.com/authors/anees--anakkot",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Dec 21, 2023 ... This blog delves into creating an advanced chatbot using the LLaMA-2 model, Qdrant vector database, RAG framework, and LangChain, highlighting their integration\u00a0...",
+      "htmlSnippet": "Dec 21, 2023 <b>...</b> This blog delves into creating an advanced chatbot using the LLaMA-2 model, Qdrant vector database, RAG framework, and <b>LangChain</b>, highlighting their integration&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/authors/anees--anakkot",
+      "htmlFormattedUrl": "https://blogs.oracle.com/authors/anees--anakkot",
+      "pagemap": {
+        "metatags": [
+          {
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "author": "Anees  Anakkot",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/Blogs-Home/",
+            "title": "Anees  Anakkot"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Introducing AI Quick Actions in OCI Data Science",
+      "htmlTitle": "Introducing AI Quick Actions in OCI Data Science",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/ai-quick-actions-in-oci-data-science",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Apr 17, 2024 ... ... LangChain, and Streamlit.. Today, we're announcing the release of OCI Data Science AI Quick Actions, designed to enable anyone to easily deploy, fine-tune\u00a0...",
+      "htmlSnippet": "Apr 17, 2024 <b>...</b> ... <b>LangChain</b>, and Streamlit.. Today, we&#39;re announcing the release of OCI Data Science AI Quick Actions, designed to enable anyone to easily deploy, fine-tune&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/ai-and.../post/ai-quick-actions-in-oci-data-science",
+      "htmlFormattedUrl": "https://blogs.oracle.com/ai-and.../post/ai-quick-actions-in-oci-data-science",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT414AD33E306F4024BF73534956F2E06C/Medium?cb=_cache_f28b&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Introducing AI Quick Actions in OCI Data Science",
+            "author": "Wendy Yip",
+            "og:title": "Introducing AI Quick Actions in OCI Data Science",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Introducing AI Quick Actions in OCI Data Science",
+            "og:description": "AI Quick Actions is a new feature in OCI Data Science that makes it easy to deploy, fine-tune, and evaluate foundation models. AI Quick Actions aims to expand the reach of foundation models by providing customers with a streamlined, code-free, and efficient environment to work with foundation models.  This feature enables customers, with or without deep machine learning expertise, to work with foundation models.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT414AD33E306F4024BF73534956F2E06C/Medium?cb=_cache_f28b&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "AI Quick Actions is a new feature in OCI Data Science that makes it easy to deploy, fine-tune, and evaluate foundation models. AI Quick Actions aims to expand the reach of foundation models by providing customers with a streamlined, code-free, and efficient environment to work with foundation models.  This feature enables customers, with or without deep machine learning expertise, to work with foundation models.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/ai-quick-actions-in-oci-data-science",
+            "category": "Learn Data Science",
+            "publish_date": "April 17, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT414AD33E306F4024BF73534956F2E06C/Medium?cb=_cache_f28b&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Abhinav Kumar | Oracle Blogs",
+      "htmlTitle": "Abhinav Kumar | Oracle Blogs",
+      "link": "https://blogs.oracle.com/authors/abhinav-kumar",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Dec 21, 2023 ... This blog delves into creating an advanced chatbot using the LLaMA-2 model, Qdrant vector database, RAG framework, and LangChain, highlighting their integration\u00a0...",
+      "htmlSnippet": "Dec 21, 2023 <b>...</b> This blog delves into creating an advanced chatbot using the LLaMA-2 model, Qdrant vector database, RAG framework, and <b>LangChain</b>, highlighting their integration&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/authors/abhinav-kumar",
+      "htmlFormattedUrl": "https://blogs.oracle.com/authors/abhinav-kumar",
+      "pagemap": {
+        "metatags": [
+          {
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "author": "Abhinav Kumar",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/Blogs-Home/",
+            "title": "Abhinav Kumar"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Unlock the Power of Oracle AI: Near Real-Time data to Feed Your ...",
+      "htmlTitle": "Unlock the Power of Oracle AI: Near Real-Time data to Feed Your ...",
+      "link": "https://blogs.oracle.com/ateam/post/oracle-ai-near-real-time-data-to-feed-your-rag",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jun 3, 2024 ... A python script is executed to generate the embeddings for Sales Orders Data with Langchain Oracle Vector Store; ... https://github.com/langchain-ai/langchain/\u00a0...",
+      "htmlSnippet": "Jun 3, 2024 <b>...</b> A python script is executed to generate the embeddings for Sales Orders Data with <b>Langchain</b> Oracle Vector Store; ... https://github.com/<b>langchain</b>-ai/<b>langchain</b>/&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../oracle-ai-near-real-time-data-to-feed-your-rag",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../oracle-ai-near-real-time-data-to-feed-your-rag",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT2E5373EB9AB747EFAB2F239D28E3BDA0/Medium?cb=_cache_7710&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Oracle AI: Near Real-Time data to Feed Your RAG",
+            "author": "El\u00f3i Lopes",
+            "og:title": "Oracle AI: Near Real-Time data to Feed Your RAG",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ateam/",
+            "title": "RAG in Real Time with Oracle AI",
+            "og:description": "to fill..",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT2E5373EB9AB747EFAB2F239D28E3BDA0/Medium?cb=_cache_7710&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "to fill..",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ateam/post/oracle-ai-near-real-time-data-to-feed-your-rag",
+            "category": "Data Management",
+            "publish_date": "June 3, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "A-Team Chronicles"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT2E5373EB9AB747EFAB2F239D28E3BDA0/Medium?cb=_cache_7710&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Generative AI made easy in OCI Data Science",
+      "htmlTitle": "Generative AI made easy in OCI Data Science",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/gen-ai-made-easy-oci-data-science",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jan 23, 2024 ... Deploy LangChain applications as OCI model deployments \u00b7 Quick Action Technical Documentation \u00b7 Data Science Github repository. Tzvi Keisar. Director of Product\u00a0...",
+      "htmlSnippet": "Jan 23, 2024 <b>...</b> Deploy <b>LangChain</b> applications as OCI model deployments &middot; Quick Action Technical Documentation &middot; Data Science Github repository. Tzvi Keisar. Director of Product&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/ai-and.../post/gen-ai-made-easy-oci-data-science",
+      "htmlFormattedUrl": "https://blogs.oracle.com/ai-and.../post/gen-ai-made-easy-oci-data-science",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT59EC7280878C4776AD603AB8490C2F11/Medium?cb=_cache_663b&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Generative AI made easy in OCI Data Science",
+            "author": "Tzvi Keisar",
+            "og:title": "Generative AI made easy in OCI Data Science",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Generative AI made easy in OCI Data Science",
+            "og:description": "tbd",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT59EC7280878C4776AD603AB8490C2F11/Medium?cb=_cache_663b&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "tbd",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/gen-ai-made-easy-oci-data-science",
+            "category": "Oracle AI",
+            "publish_date": "January 23, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT59EC7280878C4776AD603AB8490C2F11/Medium?cb=_cache_663b&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Announcing the general availability of OCI Generative AI",
+      "htmlTitle": "Announcing the general availability of OCI Generative AI",
+      "link": "https://blogs.oracle.com/ai-and-datascience/post/ga-oci-generative-ai",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Mar 5, 2024 ... ... LangChain integration. For on-demand models, you only pay for what you consume, on a per-character basis, for each input processed by the model and response\u00a0...",
+      "htmlSnippet": "Mar 5, 2024 <b>...</b> ... <b>LangChain</b> integration. For on-demand models, you only pay for what you consume, on a per-character basis, for each input processed by the model and response&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/ai-and-datascience/post/ga-oci-generative-ai",
+      "htmlFormattedUrl": "https://blogs.oracle.com/ai-and-datascience/post/ga-oci-generative-ai",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTB82812CE92F84A799EECFE72680AAE2F/Medium?cb=_cache_f127&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Announcing the general availability of OCI Generative AI",
+            "author": "JR Gauthier",
+            "og:title": "Announcing the general availability of OCI Generative AI",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ai-and-datascience/",
+            "title": "Announcing the general availability of OCI Generative AI",
+            "og:description": "This blog announces the General Availability of OCI Generative AI.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTB82812CE92F84A799EECFE72680AAE2F/Medium?cb=_cache_f127&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "This blog announces the General Availability of OCI Generative AI.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ai-and-datascience/post/ga-oci-generative-ai",
+            "category": "Oracle AI",
+            "publish_date": "March 5, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "Oracle AI & Data Science Blog"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONTB82812CE92F84A799EECFE72680AAE2F/Medium?cb=_cache_f127&format=jpg&channelToken=4a09bbae54a44036929b7649645b8048"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Similarity Search in Oracle Autonomous Database 19c",
+      "htmlTitle": "Similarity Search in Oracle Autonomous Database 19c",
+      "link": "https://blogs.oracle.com/datawarehousing/post/similarity-search-in-oracle-autonomous-database-19c",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Jun 4, 2024 ... fdk==0.1.60 langchain langchain_openai. NOTE: if Langchain package is required, fdk package has to be an older version, otherwise it will throw unexpected error\u00a0...",
+      "htmlSnippet": "Jun 4, 2024 <b>...</b> fdk==0.1.60 <b>langchain</b> langchain_openai. NOTE: if <b>Langchain</b> package is required, fdk package has to be an older version, otherwise it will throw unexpected error&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../similarity-search-in-oracle-autonomous-database...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../similarity-search-in-oracle-autonomous-database...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4E7B0E6C3CE3479A959A41AD083A8C45/Medium?cb=_cache_e203&format=jpg&channelToken=fdad0ad9770042ca8b26b90b911924d1",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Similarity Search in Oracle Autonomous Database 19c",
+            "author": "John McHugh",
+            "og:title": "Similarity Search in Oracle Autonomous Database 19c",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/datawarehousing/",
+            "title": "Similarity Search in Oracle Autonomous Database 19c",
+            "og:description": "Vector search capabilities are available today in the Oracle Autonomous Database 19c. This blog is a step-by-step example of using vector search using 2 methods: PL/SQL and Python OCI Functions.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4E7B0E6C3CE3479A959A41AD083A8C45/Medium?cb=_cache_e203&format=jpg&channelToken=fdad0ad9770042ca8b26b90b911924d1",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "Vector search capabilities are available today in the Oracle Autonomous Database 19c. This blog is a step-by-step example of using vector search using 2 methods: PL/SQL and Python OCI Functions.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/datawarehousing/post/similarity-search-in-oracle-autonomous-database-19c",
+            "category": "Recent,Database Tools and AppDev,Autonomous Database",
+            "publish_date": "June 4, 2024",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "The Autonomous Database Insider"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4E7B0E6C3CE3479A959A41AD083A8C45/Medium?cb=_cache_e203&format=jpg&channelToken=fdad0ad9770042ca8b26b90b911924d1"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Extending SaaS by AI/ML - Part 3: Text classification without ...",
+      "htmlTitle": "Extending SaaS by AI/ML - Part 3: Text classification without ...",
+      "link": "https://blogs.oracle.com/ateam/post/extending-saas-by-aiml-part-3-text-classification-without-training-dataset",
+      "displayLink": "blogs.oracle.com",
+      "snippet": "Sep 13, 2023 ... Extending SaaS by AI/ML - Part 4: Using SaaS data with LangChain Prompt Templates for Few-Shot learning. Rekha Mathew | 7 min read. Resources for. About\u00a0...",
+      "htmlSnippet": "Sep 13, 2023 <b>...</b> Extending SaaS by AI/ML - Part 4: Using SaaS data with <b>LangChain</b> Prompt Templates for Few-Shot learning. Rekha Mathew | 7 min read. Resources for. About&nbsp;...",
+      "formattedUrl": "https://blogs.oracle.com/.../extending-saas-by-aiml-part-3-text-classification...",
+      "htmlFormattedUrl": "https://blogs.oracle.com/.../extending-saas-by-aiml-part-3-text-classification...",
+      "pagemap": {
+        "metatags": [
+          {
+            "country": "US",
+            "og:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4D60BF1F57CA496F87BE6672475BEFDF/Medium?cb=_cache_df40&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "og:type": "blog",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Extending SaaS by AI/ML - Part 3: Text classification without Training Dataset",
+            "author": "Dipak Chhablani",
+            "og:title": "Extending SaaS by AI/ML - Part 3: Text classification without Training Dataset",
+            "language": "en-US",
+            "prerender-site-prefix": "/site/ateam/",
+            "title": "Extending SaaS by AI/ML - Part 3: Text classification without Training Dataset",
+            "og:description": "This blog demonstrates a method for classifying item descriptions without relying on a training dataset, utilizing embeddings and cosine similarity. The concept behind this approach is to employ it as an initial solution in situations where there is no existing training data. As more data is collected through human/customer feedback, the intention is to subsequently train a Supervised Classification model for improved accuracy.",
+            "twitter:image": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4D60BF1F57CA496F87BE6672475BEFDF/Medium?cb=_cache_df40&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "twitter:description": "This blog demonstrates a method for classifying item descriptions without relying on a training dataset, utilizing embeddings and cosine similarity. The concept behind this approach is to employ it as an initial solution in situations where there is no existing training data. As more data is collected through human/customer feedback, the intention is to subsequently train a Supervised Classification model for improved accuracy.",
+            "siteid": "us",
+            "contenttype_id": "WM147046",
+            "og:url": "https://orasites-prodapp.cec.ocp.oraclecloud.com/site/ateam/post/extending-saas-by-aiml-part-3-text-classification-without-training-dataset",
+            "publish_date": "September 13, 2023",
+            "host_name": "https://orasites-prodapp.cec.ocp.oraclecloud.com",
+            "blog_name": "A-Team Chronicles"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://orasites-prodapp.cec.ocp.oraclecloud.com/content/published/api/v1.1/assets/CONT4D60BF1F57CA496F87BE6672475BEFDF/Medium?cb=_cache_df40&format=jpg&channelToken=12f676b76bf44b4e9b22e6b36ebfe358"
+          }
+        ]
+      }
+    }
+  ]
+}

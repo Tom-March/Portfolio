@@ -1,0 +1,519 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "126",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 1,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "126",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 11,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "126",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://www.alibabacloud.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 21,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.196438,
+    "formattedSearchTime": "0.20",
+    "totalResults": "126",
+    "formattedTotalResults": "126"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Solution 2: Build Your Llama2 LLM Solution with Compute Nest ...",
+      "htmlTitle": "Solution 2: Build Your Llama2 LLM Solution with Compute Nest ...",
+      "link": "https://www.alibabacloud.com/blog/solution-2-build-your-llama2-llm-solution-with-compute-nest-ecs-%2B-analyticdb-for-postgresql_600285",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Aug 13, 2023 ... Re-development Your Code. Reference: https://www.alibabacloud.com/blog/llm-chatbot-powered-by-llmllama2-%2B-langchain-%\u00a0...",
+      "htmlSnippet": "Aug 13, 2023 <b>...</b> Re-development Your Code. Reference: https://www.alibabacloud.com/blog/llm-chatbot-powered-by-llmllama2-%2B-<b>langchain</b>-%&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../solution-2-build-your-llama2-llm-solution...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../solution-2-build-your-llama2-llm-solution...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJklBTvv-lkpNsC_gp6qKWCcjJSLp6o7uTqx_kQEp0shMe3j2DukZA6xo&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/729c4e91e720713102b948292c91650e92695213.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Solution 2: Build Your Llama2 LLM Solution with Compute Nest (ECS + AnalyticDB for PostgreSQL)",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Solution 2: Build Your Llama2 LLM Solution with Compute Nest (ECS + AnalyticDB for PostgreSQL)",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "Explore the integration of AnalyticDB for PostgreSQL with large language models on Alibaba Cloud's Compute Nest, empowering businesses with efficiency.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/729c4e91e720713102b948292c91650e92695213.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "Explore the integration of AnalyticDB for PostgreSQL with large language models on Alibaba Cloud's Compute Nest, empowering businesses with efficiency.",
+            "csrf-token": "CKCLCMKRQ8",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/solution-2-build-your-llama2-llm-solution-with-compute-nest-ecs-%2B-analyticdb-for-postgresql_600285"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/729c4e91e720713102b948292c91650e92695213.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "D\u00e9clencher la r\u00e9volution de l'IA - Un voyage avec RAG et LangChain",
+      "htmlTitle": "D\u00e9clencher la r\u00e9volution de l&#39;IA - Un voyage avec RAG et <b>LangChain</b>",
+      "link": "https://www.alibabacloud.com/blog/d%C3%A9clencher-la-r%C3%A9volution-de-lia---un-voyage-avec-rag-et-langchain_601090",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Apr 28, 2024 ... Grands mod\u00e8les de langage et IA g\u00e9n\u00e9rative: les moteurs de l'innovation \u00b7 LangChain : le chef d'orchestre de votre symphonie IA \u00b7 Hugging Face : la m\u00e9tropole du\u00a0...",
+      "htmlSnippet": "Apr 28, 2024 <b>...</b> Grands mod\u00e8les de langage et IA g\u00e9n\u00e9rative: les moteurs de l&#39;innovation &middot; <b>LangChain</b> : le chef d&#39;orchestre de votre symphonie IA &middot; Hugging Face : la m\u00e9tropole du&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../d\u00e9clencher-la-r\u00e9volution-de-lia---un-voya...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../d\u00e9clencher-la-r\u00e9volution-de-lia---un-voya...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ1p3SClMkbRtqCpiNLF4XW224eVb7W276GASwMTPGwL9jstGZH6G9ID8&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/2151a071ec442f66efb5580cb900ae95f9653f5f.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "D\u00e9clencher la r\u00e9volution de l'IA - Un voyage avec RAG et LangChain",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "D\u00e9clencher la r\u00e9volution de l'IA - Un voyage avec RAG et LangChain",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "Cet article entra\u00eene les lecteurs dans une exploration instructive du chemin parcouru par la r\u00e9volution de l'IA transformative, en se plongeant dans l...",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/2151a071ec442f66efb5580cb900ae95f9653f5f.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "Cet article entra\u00eene les lecteurs dans une exploration instructive du chemin parcouru par la r\u00e9volution de l'IA transformative, en se plongeant dans l...",
+            "csrf-token": "8TBO4G8V5Y",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/d%C3%A9clencher-la-r%C3%A9volution-de-lia---un-voyage-avec-rag-et-langchain_601090"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/2151a071ec442f66efb5580cb900ae95f9653f5f.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Der Beginn der KI-Revolution \u2013 eine Reise mit RAG und LangChain ...",
+      "htmlTitle": "Der Beginn der KI-Revolution \u2013 eine Reise mit RAG und <b>LangChain</b> ...",
+      "link": "https://www.alibabacloud.com/blog/der-beginn-der-ki-revolution-eine-reise-mit-rag-und-langchain_601035",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Apr 15, 2024 ... Large Language Models; LLMs), LangChain, Hugging Face und die n\u00fctzliche Anwendung dieser RAG (Retrieval-Augmented Generation). Gro\u00dfe Sprachmodelle und\u00a0...",
+      "htmlSnippet": "Apr 15, 2024 <b>...</b> Large Language Models; LLMs), <b>LangChain</b>, Hugging Face und die n\u00fctzliche Anwendung dieser RAG (Retrieval-Augmented Generation). Gro\u00dfe Sprachmodelle und&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../der-beginn-der-ki-revolution-eine-reise-m...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../der-beginn-der-ki-revolution-eine-reise-m...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIm9sG-zfhfgntH6SfmYRBGr2iT8E0OcibdlxASRLUjOXfSdKP4WtQPo9k&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/a08c4e3fb33d7fd259810226e4f3f925c338c092.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Der Beginn der KI-Revolution \u2013 eine Reise mit RAG und LangChain",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Der Beginn der KI-Revolution \u2013 eine Reise mit RAG und LangChain",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "Dieser Artikel f\u00fchrt die Leser durch eine erkenntnisreiche Erforschung der umw\u00e4lzenden KI-Revolution und befasst sich mit den revolution\u00e4ren Konzepten...",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/a08c4e3fb33d7fd259810226e4f3f925c338c092.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "Dieser Artikel f\u00fchrt die Leser durch eine erkenntnisreiche Erforschung der umw\u00e4lzenden KI-Revolution und befasst sich mit den revolution\u00e4ren Konzepten...",
+            "csrf-token": "OHG165TYLR",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/der-beginn-der-ki-revolution-eine-reise-mit-rag-und-langchain_601035"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/a08c4e3fb33d7fd259810226e4f3f925c338c092.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "El inicio de la revoluci\u00f3n de la IA: un viaje con RAG y LangChain ...",
+      "htmlTitle": "El inicio de la revoluci\u00f3n de la IA: un viaje con RAG y <b>LangChain</b> ...",
+      "link": "https://www.alibabacloud.com/blog/601089",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Apr 28, 2024 ... Gracias a la comprensi\u00f3n enriquecida de LangChain, Hugging Face, los LLM, la IA generativa y la RAG mejorada para las bases de datos vectoriales, estamos por\u00a0...",
+      "htmlSnippet": "Apr 28, 2024 <b>...</b> Gracias a la comprensi\u00f3n enriquecida de <b>LangChain</b>, Hugging Face, los LLM, la IA generativa y la RAG mejorada para las bases de datos vectoriales, estamos por&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/blog/601089",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/blog/601089",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5TTPviUmWW46Nh7YWbYmyAhKwmL2oJnaVVMf8Fb8b1txaMr01hddh1XQC&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/6588e826aa9bbd022afc4e460678985f8e07ab05.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "El inicio de la revoluci\u00f3n de la IA: un viaje con RAG y LangChain",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "El inicio de la revoluci\u00f3n de la IA: un viaje con RAG y LangChain",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "En este art\u00edculo, se presenta una investigaci\u00f3n detallada sobre el proceso de la revoluci\u00f3n de la IA generativa y una mirada profunda sobre los concep...",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/6588e826aa9bbd022afc4e460678985f8e07ab05.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "En este art\u00edculo, se presenta una investigaci\u00f3n detallada sobre el proceso de la revoluci\u00f3n de la IA generativa y una mirada profunda sobre los concep...",
+            "csrf-token": "XYH1B07406",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/el-inicio-de-la-revoluci%C3%B3n-de-la-ia-un-viaje-con-rag-y-langchain_601089"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/6588e826aa9bbd022afc4e460678985f8e07ab05.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Alibaba Cloud PAI\u306e\u9ad8\u5ea6\u306aLLM\u3068LangChain\u306e\u6a5f\u80fd\u306b\u3088\u308b\u751f\u6210AI\u306e ...",
+      "htmlTitle": "Alibaba Cloud PAI\u306e\u9ad8\u5ea6\u306aLLM\u3068<b>LangChain</b>\u306e\u6a5f\u80fd\u306b\u3088\u308b\u751f\u6210AI\u306e ...",
+      "link": "https://www.alibabacloud.com/blog/alibaba-cloud-pai%E3%81%AE%E9%AB%98%E5%BA%A6%E3%81%AAllm%E3%81%A8langchain%E3%81%AE%E6%A9%9F%E8%83%BD%E3%81%AB%E3%82%88%E3%82%8B%E7%94%9F%E6%88%90ai%E3%81%AE%E5%BC%B7%E5%8C%96_600780",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Jan 19, 2024 ... \u672c\u8a18\u4e8b\u3067\u306f\u3001AI\u306e\u80fd\u529b\u3092Langchain\u3068LLM\u3068\u7d44\u307f\u5408\u308f\u305b\u305fAlibaba Cloud PAI\u3068\u3044\u3046\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0\u306b\u3064\u3044\u3066\u7d39\u4ecb\u3057\u307e\u3059\u3002",
+      "htmlSnippet": "Jan 19, 2024 <b>...</b> \u672c\u8a18\u4e8b\u3067\u306f\u3001AI\u306e\u80fd\u529b\u3092<b>Langchain</b>\u3068LLM\u3068\u7d44\u307f\u5408\u308f\u305b\u305fAlibaba Cloud PAI\u3068\u3044\u3046\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0\u306b\u3064\u3044\u3066\u7d39\u4ecb\u3057\u307e\u3059\u3002",
+      "formattedUrl": "https://www.alibabacloud.com/.../alibaba-cloud-pai\u306e\u9ad8\u5ea6\u306allm\u3068langchain...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../alibaba-cloud-pai\u306e\u9ad8\u5ea6\u306allm\u3068<b>langchain</b>...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYGQwvpiXP-zB54xu0lq8MBz0YEMOim6rVbQEeXS2NkP37WSTqTlKQChEU&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/c5a1140dcb64d66f21a4916925439e6259968e37.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Alibaba Cloud PAI\u306e\u9ad8\u5ea6\u306aLLM\u3068LangChain\u306e\u6a5f\u80fd\u306b\u3088\u308b\u751f\u6210AI\u306e\u5f37\u5316",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Alibaba Cloud PAI\u306e\u9ad8\u5ea6\u306aLLM\u3068LangChain\u306e\u6a5f\u80fd\u306b\u3088\u308b\u751f\u6210AI\u306e\u5f37\u5316",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "\u672c\u8a18\u4e8b\u3067\u306f\u3001AI\u306e\u80fd\u529b\u3092Langchain\u3068LLM\u3068\u7d44\u307f\u5408\u308f\u305b\u305fAlibaba Cloud PAI\u3068\u3044\u3046\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0\u306b\u3064\u3044\u3066\u7d39\u4ecb\u3057\u307e\u3059\u3002",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/c5a1140dcb64d66f21a4916925439e6259968e37.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "\u672c\u8a18\u4e8b\u3067\u306f\u3001AI\u306e\u80fd\u529b\u3092Langchain\u3068LLM\u3068\u7d44\u307f\u5408\u308f\u305b\u305fAlibaba Cloud PAI\u3068\u3044\u3046\u30d7\u30e9\u30c3\u30c8\u30d5\u30a9\u30fc\u30e0\u306b\u3064\u3044\u3066\u7d39\u4ecb\u3057\u307e\u3059\u3002",
+            "csrf-token": "34O62OI5QT",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/alibaba-cloud-pai%E3%81%AE%E9%AB%98%E5%BA%A6%E3%81%AAllm%E3%81%A8langchain%E3%81%AE%E6%A9%9F%E8%83%BD%E3%81%AB%E3%82%88%E3%82%8B%E7%94%9F%E6%88%90ai%E3%81%AE%E5%BC%B7%E5%8C%96_600780"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/c5a1140dcb64d66f21a4916925439e6259968e37.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Quickly Building a RAG Service on Compute Nest with LLM on PAI ...",
+      "htmlTitle": "Quickly Building a RAG Service on Compute Nest with LLM on PAI ...",
+      "link": "https://www.alibabacloud.com/blog/quickly-building-a-rag-service-on-compute-nest-with-llm-on-pai-eas-and-analyticdb-for-postgresql_600783",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Jan 22, 2024 ... ... Langchain for orchestration. Prerequisites. An active Alibaba Cloud account ... LangChain Documentation. Additional tutorials: Empowering Generative AI\u00a0...",
+      "htmlSnippet": "Jan 22, 2024 <b>...</b> ... <b>Langchain</b> for orchestration. Prerequisites. An active Alibaba Cloud account ... <b>LangChain</b> Documentation. Additional tutorials: Empowering Generative AI&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../quickly-building-a-rag-service-on-compu...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../quickly-building-a-rag-service-on-compu...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYRoSkCYlwHBIQTDKaKPBF7VBsXhvWxbeWLSEtqT7u1GJHnJvSmg46cqab&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/f888642b868fbb293f83a48b3019219981374171.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Quickly Building a RAG Service on Compute Nest with LLM on PAI-EAS and AnalyticDB for PostgreSQL",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Quickly Building a RAG Service on Compute Nest with LLM on PAI-EAS and AnalyticDB for PostgreSQL",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "This article describes how to create a RAG service using Compute Nest with LLMs on PAI-EAS, AnalyticDB for PostgreSQL as the vector store, Gradio for ...",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/f888642b868fbb293f83a48b3019219981374171.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "This article describes how to create a RAG service using Compute Nest with LLMs on PAI-EAS, AnalyticDB for PostgreSQL as the vector store, Gradio for ...",
+            "csrf-token": "K4WII40FYP",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/quickly-building-a-rag-service-on-compute-nest-with-llm-on-pai-eas-and-analyticdb-for-postgresql_600783"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/f888642b868fbb293f83a48b3019219981374171.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Exploring DevOps in the Era of AI Foundation Models Part I: ReAct ...",
+      "htmlTitle": "Exploring DevOps in the Era of AI Foundation Models Part I: ReAct ...",
+      "link": "https://www.alibabacloud.com/blog/exploring-devops-in-the-era-of-ai-foundation-models-part-i-react-engineering_601478",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Aug 7, 2024 ... With the rise of frameworks such as LangChain, AI has evolved from being just a tool to becoming a true tool man. AI acts as the real operator, using tools\u00a0...",
+      "htmlSnippet": "Aug 7, 2024 <b>...</b> With the rise of frameworks such as <b>LangChain</b>, AI has evolved from being just a tool to becoming a true tool man. AI acts as the real operator, using tools&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../exploring-devops-in-the-era-of-ai-founda...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../exploring-devops-in-the-era-of-ai-founda...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZZgWsw6MCI8kQQnLqGi-oCqY_iKe4Zee-r-v9nktHVtTyF3RBfj1kv7g&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/3bd46ae8da876b13f79521d9b5c28c5d7c2d1fc8.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Exploring DevOps in the Era of AI Foundation Models Part I: ReAct Engineering",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Exploring DevOps in the Era of AI Foundation Models Part I: ReAct Engineering",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "This article explores the potential integration of AI foundation models with DevOps, focusing on the concept of \"Agent + Tool\" in AI and its application in the LangChain framework.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/3bd46ae8da876b13f79521d9b5c28c5d7c2d1fc8.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "This article explores the potential integration of AI foundation models with DevOps, focusing on the concept of \"Agent + Tool\" in AI and its application in the LangChain framework.",
+            "csrf-token": "7YQYAU6J8O",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/exploring-devops-in-the-era-of-ai-foundation-models-part-i-react-engineering_601478"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/3bd46ae8da876b13f79521d9b5c28c5d7c2d1fc8.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Indonesia Hackathon 2023: Igniting Innovation with Generative AI ...",
+      "htmlTitle": "Indonesia Hackathon 2023: Igniting Innovation with Generative AI ...",
+      "link": "https://www.alibabacloud.com/blog/indonesia-hackathon-2023-igniting-innovation-with-generative-ai_600309",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Aug 23, 2023 ... Additionally, the Langchain Library was employed for history preservation. The Hackathon occurred in Jakarta, Bandung, Yogyakarta, and Makassar, with each\u00a0...",
+      "htmlSnippet": "Aug 23, 2023 <b>...</b> Additionally, the <b>Langchain</b> Library was employed for history preservation. The Hackathon occurred in Jakarta, Bandung, Yogyakarta, and Makassar, with each&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../indonesia-hackathon-2023-igniting-innov...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../indonesia-hackathon-2023-igniting-innov...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_UKC6c-D6w5aGIoQfQVPlJ85FvGcHedZN_FNLRaCSgD3CDuAGDCKK0Occ&s",
+            "width": "281",
+            "height": "179"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/e60781993af5061615d487d47996442ddea14ae5.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Indonesia Hackathon 2023: Igniting Innovation with Generative AI",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Indonesia Hackathon 2023: Igniting Innovation with Generative AI",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "Igniting Innovation with Generative AI with Indonesia GenAI Hackathon 2023.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/e60781993af5061615d487d47996442ddea14ae5.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "Igniting Innovation with Generative AI with Indonesia GenAI Hackathon 2023.",
+            "csrf-token": "GABI5YNDF1",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/indonesia-hackathon-2023-igniting-innovation-with-generative-ai_600309"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/e60781993af5061615d487d47996442ddea14ae5.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Solution 1: Build Your Llama2 LLM Solution with PAI-EAS and ...",
+      "htmlTitle": "Solution 1: Build Your Llama2 LLM Solution with PAI-EAS and ...",
+      "link": "https://www.alibabacloud.com/blog/solution1-build-your-llama2-llm-solution-with-pai-eas-and-adb-pg_600286",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Aug 13, 2023 ... Step 3. Use PAI-DSW and Langchain to Integrate Llama2 and AnalyticDB for PostgreSQL Vector Store \u00b7 1. Go to PAI Console \u00b7 2. In Interactive Modeling (DSW) panel,\u00a0...",
+      "htmlSnippet": "Aug 13, 2023 <b>...</b> Step 3. Use PAI-DSW and <b>Langchain</b> to Integrate Llama2 and AnalyticDB for PostgreSQL Vector Store &middot; 1. Go to PAI Console &middot; 2. In Interactive Modeling (DSW) panel,&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../solution1-build-your-llama2-llm-solution-...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../solution1-build-your-llama2-llm-solution-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlu04n6huYxu8dN5TkKF7HQVuleOWZl14yR8k5dmWMK2aYEaZTAZna2xeU&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/6c040252160e7c81887a3cf31e2ee2df6c87a53c.jpeg",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Solution 1: Build Your Llama2 LLM Solution with PAI-EAS and AnalyticDB for PostgreSQL",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Solution 1: Build Your Llama2 LLM Solution with PAI-EAS and AnalyticDB for PostgreSQL",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "Explore the integration of AnalyticDB for PostgreSQL with large language models on Alibaba Cloud's Compute Nest, empowering businesses with efficiency.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/6c040252160e7c81887a3cf31e2ee2df6c87a53c.jpeg",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "Explore the integration of AnalyticDB for PostgreSQL with large language models on Alibaba Cloud's Compute Nest, empowering businesses with efficiency.",
+            "csrf-token": "0SRCIC7F91",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/solution-1-build-your-llama2-llm-solution-with-pai-eas-and-analyticdb-for-postgresql_600286"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/6c040252160e7c81887a3cf31e2ee2df6c87a53c.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Deploy a Llama Model as a Web Application in EAS - Alibaba Cloud ...",
+      "htmlTitle": "Deploy a Llama Model as a Web Application in EAS - Alibaba Cloud ...",
+      "link": "https://www.alibabacloud.com/blog/deploy-a-llama-model-as-a-web-application-in-eas_600624",
+      "displayLink": "www.alibabacloud.com",
+      "snippet": "Dec 6, 2023 ... For example, please provide a financial learning plan . Click Send to start the dialogue. 4. FAQ. How Do I Use LangChain to Integrate My Business Data? \u2022 What\u00a0...",
+      "htmlSnippet": "Dec 6, 2023 <b>...</b> For example, please provide a financial learning plan . Click Send to start the dialogue. 4. FAQ. How Do I Use <b>LangChain</b> to Integrate My Business Data? \u2022 What&nbsp;...",
+      "formattedUrl": "https://www.alibabacloud.com/.../deploy-a-llama-model-as-a-web-applicati...",
+      "htmlFormattedUrl": "https://www.alibabacloud.com/.../deploy-a-llama-model-as-a-web-applicati...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjYE8M52fmh_r0AlNfRXEvuBvtplMlcoW8zp3lS8ASGUBd4j9hikPsakZ7&s",
+            "width": "284",
+            "height": "177"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://yqintl.alicdn.com/59957637dab9c3afa2a5290e5b99325f3b6e7d30.png",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Deploy a Llama Model as a Web Application in EAS",
+            "og:site_name": "Alibaba Cloud Community",
+            "og:title": "Deploy a Llama Model as a Web Application in EAS",
+            "og:image:type": "image/png",
+            "csrf-param": "yunqi_csrf",
+            "og:description": "This article describes how to deploy a Llama 2 model or a fine-tuned model as a ChatLLM-WebUI application, start the web UI, and perform model inference by using API operations.",
+            "twitter:creator": "Alibaba Cloud Community",
+            "aplus-rhost-g": "sg.mmstat.com",
+            "twitter:image:src": "https://yqintl.alicdn.com/59957637dab9c3afa2a5290e5b99325f3b6e7d30.png",
+            "viewport": "width=device-width, initial-scale=1.0",
+            "twitter:description": "This article describes how to deploy a Llama 2 model or a fine-tuned model as a ChatLLM-WebUI application, start the web UI, and perform model inference by using API operations.",
+            "csrf-token": "74GBHVXDMV",
+            "data-spm": "a2c65",
+            "aplus-rhost-v": "sg.mmstat.com",
+            "og:url": "https://www.alibabacloud.com/blog/deploy-a-llama-model-as-a-web-application-in-eas_600624"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://yqintl.alicdn.com/59957637dab9c3afa2a5290e5b99325f3b6e7d30.png"
+          }
+        ]
+      }
+    }
+  ]
+}

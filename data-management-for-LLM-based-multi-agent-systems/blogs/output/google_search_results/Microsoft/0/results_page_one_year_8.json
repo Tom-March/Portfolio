@@ -1,0 +1,635 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1890",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 61,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1890",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 71,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "1890",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://devblogs.microsoft.com/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 81,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.333224,
+    "formattedSearchTime": "0.33",
+    "totalResults": "1890",
+    "formattedTotalResults": "1,890"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Matthew Bolanos, Author at Semantic Kernel",
+      "htmlTitle": "Matthew Bolanos, Author at Semantic Kernel",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/author/mabolan/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Jul 30, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform ... One year in, Microsoft Semantic Kernel has already begun reshaping how AI\u00a0...",
+      "htmlSnippet": "Jul 30, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform ... One year in, <b>Microsoft Semantic Kernel</b> has already begun reshaping how AI&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/semantic-kernel/author/mabolan/",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/semantic-kernel/author/mabolan/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKdbUeqAbeCQzIAczEaYY6d88LZq_a7U338rznWug58cHTUqwhuzcD29E&s",
+            "width": "225",
+            "height": "225"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://secure.gravatar.com/avatar/1d86d1edaf0f5321940d7f33bd654187?s=500&d=mm&r=g",
+            "og:type": "profile",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Matthew Bolanos",
+            "awa-pagetype": "author",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/author/mabolan/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://secure.gravatar.com/avatar/1d86d1edaf0f5321940d7f33bd654187?s=500&d=mm&r=g"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Use Semantic Kernel to create a Restaurant Bookings Sample with ...",
+      "htmlTitle": "Use Semantic Kernel to create a Restaurant Bookings Sample with ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/use-semantic-kernel-to-create-a-restaurant-bookings-sample-with-java/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "May 17, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform ... AIJavaMicrosoft Semantic KernelSemantic Kernel. Author.",
+      "htmlSnippet": "May 17, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform ... AIJava<b>Microsoft Semantic Kernel</b>Semantic Kernel. Author.",
+      "formattedUrl": "https://devblogs.microsoft.com/.../use-semantic-kernel-to-create-a-restauran...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../use-semantic-kernel-to-create-a-restauran...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHq0clWECqa3D6jryuGKfTIufJZS2sD80A3Tt4h00d9PiOC6pla1NKcqM1&s",
+            "width": "302",
+            "height": "167"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Tutorial.png",
+            "og:type": "article",
+            "article:published_time": "2024-05-17T17:38:17+00:00",
+            "og:image:width": "327",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Sophia Lagerkrans-Pandey",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Use Semantic Kernel to create a Restaurant Bookings Sample with Java | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "181",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "We\u2019re looking forward to highlight a Java sample today focused on a Restaurant Bookings sample here. Booking\u00a0Restaurant\u00a0\u2013\u00a0Demo\u00a0Application This\u00a0sample\u00a0provides\u00a0a\u00a0practical\u00a0demonstration\u00a0of\u00a0how\u00a0to leverage\u00a0features\u00a0from the\u00a0Semantic Kernel\u00a0to build a\u00a0console\u00a0application. Specifically, the application utilizes the\u00a0Business Schedule and\u00a0Booking\u00a0API\u00a0through\u00a0Microsoft\u00a0Graph\u00a0to\u00a0enable\u00a0a Large Language Model (LLM) to book restaurant appointments efficiently. This guide will walk you\u00a0through\u00a0the\u00a0necessary\u00a0steps\u00a0to integrate these technologies seamlessly. This sample will introduce a kernel syntax [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/use-semantic-kernel-to-create-a-restaurant-bookings-sample-with-java/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Tutorial.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Track Your Token Usage and Costs with Semantic Kernel | Semantic ...",
+      "htmlTitle": "Track Your Token Usage and Costs with Semantic Kernel | Semantic ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/track-your-token-usage-and-costs-with-semantic-kernel/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Aug 30, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Aug 30, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../track-your-token-usage-and-costs-with-se...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../track-your-token-usage-and-costs-with-se...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLL92KcbZgBVLOxKcccAjOJwy6Xoz0THTWBzyGxEZA654VGu7egzpYS1et&s",
+            "width": "225",
+            "height": "225"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/08/token-telemetry.jpeg",
+            "og:type": "article",
+            "article:published_time": "2023-08-30T16:52:35+00:00",
+            "og:image:width": "1024",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Nilesh Acharya",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Track Your Token Usage and Costs with Semantic Kernel | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "1024",
+            "og:image:type": "image/jpeg",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "This is a follow up blog post to Unlock the Power of Telemetry in Semantic Kernel SDK. We are excited to share we have added logging and metering for prompt, completion, and total tokens for each request to Azure OpenAI/Open AI using Semantic Kernel. This feature will help you monitor and optimize your API usage [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2024-01-13T01:56:13+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/track-your-token-usage-and-costs-with-semantic-kernel/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/08/token-telemetry.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Sophia Lagerkrans-Pandey, Author at Semantic Kernel | Page 9 of 9",
+      "htmlTitle": "Sophia Lagerkrans-Pandey, Author at Semantic Kernel | Page 9 of 9",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/author/sopand/page/9/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Apr 4, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform ... Microsoft's Semantic Kernel offers powerful capabilities for natural\u00a0...",
+      "htmlSnippet": "Apr 4, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform ... <b>Microsoft&#39;s Semantic Kernel</b> offers powerful capabilities for natural&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/semantic-kernel/author/sopand/page/9/",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/semantic-kernel/author/sopand/page/9/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGrIt2jfXr3SASag_CfL3TvKXzSv2049X2etH-GgWwBqPWVEMXCBWbBbTX&s",
+            "width": "216",
+            "height": "233"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/02/Sophia-Pandey.jpeg",
+            "og:type": "profile",
+            "og:image:width": "1629",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Sophia Lagerkrans-Pandey",
+            "awa-pagetype": "author",
+            "og:image:height": "1753",
+            "og:image:type": "image/jpeg",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/author/sopand/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/02/Sophia-Pandey.jpeg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Announcing the Release of Semantic Kernel Python 1.0.0 ...",
+      "htmlTitle": "Announcing the Release of Semantic Kernel Python 1.0.0 ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/semantic-kernel-python-1-0-0-release/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "May 22, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform ... AIAnnouncementMicrosoft Semantic KernelpythonReleaseSDK. Author.",
+      "htmlSnippet": "May 22, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform ... AIAnnouncement<b>Microsoft Semantic Kernel</b>pythonReleaseSDK. Author.",
+      "formattedUrl": "https://devblogs.microsoft.com/.../semantic-kernel-python-1-0-0-release/",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../semantic-kernel-python-1-0-0-release/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfJPAuXbm1obmTypb-jY4V2YV-hanrefDTtP9FmSOfOWAoiAcJbm4RJWf8&s",
+            "width": "302",
+            "height": "167"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Enhanced-Automation-in-Python_-Auto-Tool-Calling-for-OpenAI-Models-in-the-Semantic-Kernel-SDK-1.png",
+            "og:type": "article",
+            "article:published_time": "2024-05-22T19:58:44+00:00",
+            "og:image:width": "327",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Evan Mattson",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Announcing the Release of Semantic Kernel Python 1.0.0 | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "181",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "We are thrilled to announce the release of the long-awaited Semantic Kernel Python SDK 1.0.0! This milestone version brings a plethora of enhancements and new features designed to empower AI and app developers with more robust and versatile tools. Exciting New Feature: Shared Prompts Across Languages One of the groundbreaking features of this release is [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2024-05-23T20:44:10+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/semantic-kernel-python-1-0-0-release/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Enhanced-Automation-in-Python_-Auto-Tool-Calling-for-OpenAI-Models-in-the-Semantic-Kernel-SDK-1.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Using Semantic Kernel to create a Time Plugin with Java | Semantic ...",
+      "htmlTitle": "Using Semantic Kernel to create a Time Plugin with Java | Semantic ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/using-semantic-kernel-to-create-a-time-plugin-with-java/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "May 17, 2024 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform ... AIJavaMicrosoft Semantic KernelSemantic Kernel. Author.",
+      "htmlSnippet": "May 17, 2024 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform ... AIJava<b>Microsoft Semantic Kernel</b>Semantic Kernel. Author.",
+      "formattedUrl": "https://devblogs.microsoft.com/.../using-semantic-kernel-to-create-a-time-pl...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../using-semantic-kernel-to-create-a-time-pl...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHq0clWECqa3D6jryuGKfTIufJZS2sD80A3Tt4h00d9PiOC6pla1NKcqM1&s",
+            "width": "302",
+            "height": "167"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Tutorial.png",
+            "og:type": "article",
+            "article:published_time": "2024-05-17T17:38:02+00:00",
+            "og:image:width": "327",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Sophia Lagerkrans-Pandey",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Using Semantic Kernel to create a Time Plugin with Java | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "181",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "Plugins are one of the most powerful features of Semantic Kernel and in this demo we show how you can easily use Plugins with the power of Auto Function Calling from AI Models with Java here. A Glimpse into the Demonstration\u00a0 Time Information Plugin\u00a0 In the demo we implement a simple class TimePlugin with one [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/using-semantic-kernel-to-create-a-time-plugin-with-java/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/03/Tutorial.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Migrating from the Sequential and Stepwise planners to the new ...",
+      "htmlTitle": "Migrating from the Sequential and Stepwise planners to the new ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/migrating-from-the-sequential-and-stepwise-planners-to-the-new-handlebars-and-stepwise-planner/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Dec 9, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Dec 9, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../migrating-from-the-sequential-and-stepw...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../migrating-from-the-sequential-and-stepw...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs2SXRlQ2kG82s5rWOnFSQbmppm3lwle-dyc340a5TKTT9XGAD5IDihio&s",
+            "width": "299",
+            "height": "168"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/12/Screenshot-2023-12-09-at-2.22.50\u202fPM.png",
+            "og:type": "article",
+            "article:published_time": "2023-12-09T14:23:18+00:00",
+            "og:image:width": "1966",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Matthew Bolanos",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "Migrating from the Sequential and Stepwise planners to the new Handlebars and Stepwise planner | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "1106",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "As part of our Ignite release, we shipped the new gen-4 and gen-5 planners developed by the Semantic Kernel team. These new planners can handle many more functions (2-3X more), leverage more complex logic (e.g., loops, conditionals, and complex objects), all while using fewer tokens. Because of just how much better these new planners are, [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "article:modified_time": "2024-02-29T22:08:40+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/migrating-from-the-sequential-and-stepwise-planners-to-the-new-handlebars-and-stepwise-planner/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/12/Screenshot-2023-12-09-at-2.22.50%E2%80%AFPM.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Infinite chat using a sliding window - Surface Duo Blog",
+      "htmlTitle": "Infinite chat using a sliding window - Surface Duo Blog",
+      "link": "https://devblogs.microsoft.com/surface-duo/android-openai-chatgpt-16/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Aug 31, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform ... The thread also suggests tools like Langchain can help to implement these\u00a0...",
+      "htmlSnippet": "Aug 31, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform ... The thread also suggests tools like <b>Langchain</b> can help to implement these&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/surface-duo/android-openai-chatgpt-16/",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/surface-duo/android-openai-chatgpt-16/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXF2UO7D1YOmw_3DPwKQWgWEVBN_pGVeK4AakVaNupSM1rIWNETlDK37yk&s",
+            "width": "361",
+            "height": "140"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/surface-duo/wp-content/uploads/sites/53/2023/08/a-screenshot-of-a-message-description-automatical.png",
+            "og:type": "article",
+            "article:published_time": "2023-08-31T18:19:46+00:00",
+            "og:image:width": "844",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Surface Duo Blog",
+            "author": "Craig Dunn",
+            "apple-mobile-web-app-title": "Surface Duo Blog - Build great Android experiences, from AI to foldable and large-screens.",
+            "og:title": "Infinite chat using a sliding window - Surface Duo Blog",
+            "awa-pagetype": "post",
+            "og:image:height": "327",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/surface-duo/wp-content/uploads/sites/53/2021/03/Microsoft-Favicon.png",
+            "og:description": "Hello prompt engineers, There are a number of different strategies to support an \u2018infinite chat\u2019 using an LLM, required because large language models do not store \u2018state\u2019 across API requests and there is a limit to how large a single request can be. In this OpenAI community question on token limit differences in API vs [\u2026]",
+            "awa-product": "Surface Duo Blog",
+            "article:modified_time": "2024-01-04T00:21:51+00:00",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/surface-duo/android-openai-chatgpt-16/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/surface-duo/wp-content/uploads/sites/53/2023/08/a-screenshot-of-a-message-description-automatical.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "GUEST POST: Semantic Kernel and Weaviate: Orchestrating ...",
+      "htmlTitle": "GUEST POST: Semantic Kernel and Weaviate: Orchestrating ...",
+      "link": "https://devblogs.microsoft.com/semantic-kernel/guest-post-semantic-kernel-and-weaviate-orchestrating-interactions-around-llms-with-long-term-memory/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Aug 16, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform ... GUEST POST: Getting Started with Semantic Kernel for LangChain users.",
+      "htmlSnippet": "Aug 16, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform ... GUEST POST: Getting Started with Semantic Kernel for <b>LangChain</b> users.",
+      "formattedUrl": "https://devblogs.microsoft.com/.../guest-post-semantic-kernel-and-weaviate-...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../guest-post-semantic-kernel-and-weaviate-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMu1Qq9z81yXRuRHSSg-2O4_1eTFVMhPWGPMK8ihwlsLYS1lKpZHoIOTI&s",
+            "width": "310",
+            "height": "163"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/08/Coverphoto_wsk.png",
+            "og:type": "article",
+            "article:published_time": "2023-08-16T18:55:50+00:00",
+            "og:image:width": "624",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Semantic Kernel",
+            "author": "Zain Hasan",
+            "apple-mobile-web-app-title": "Semantic Kernel - The latest news from the Semantic Kernel team for developers",
+            "og:title": "GUEST POST: Semantic Kernel and Weaviate: Orchestrating interactions around LLMs with long-term memory | Semantic Kernel",
+            "awa-pagetype": "post",
+            "og:image:height": "328",
+            "og:image:type": "image/png",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2024/10/Microsoft-favicon-300x300.jpg",
+            "og:description": "The Emerging LLM Stack In a recent interview, the co-founder of Cohere stated \u2013 \u201cFor the first time in the history of our planet, we have machines that we\u2019ve created that can use our language.\u201d A bold statement indeed, but it couldn\u2019t be more accurate and we\u2019ve all witnessed the incredible power of said machines. [\u2026]",
+            "awa-product": "Semantic Kernel",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/semantic-kernel/guest-post-semantic-kernel-and-weaviate-orchestrating-interactions-around-llms-with-long-term-memory/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/semantic-kernel/wp-content/uploads/sites/78/2023/08/Coverphoto_wsk.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Teams Toolkit for Visual Studio Code update \u2013 November 2023",
+      "htmlTitle": "Teams Toolkit for Visual Studio Code update \u2013 November 2023",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/teams-toolkit-for-visual-studio-code-update-november-2023/",
+      "displayLink": "devblogs.microsoft.com",
+      "snippet": "Nov 28, 2023 ... AutoGen \u00b7 DirectX \u00b7 OpenAPI \u00b7 Semantic Kernel \u00b7 SurfaceDuo \u00b7 Windows AI Platform. Languages. C++ \u00b7 C# \u00b7 F# \u00b7 TypeScript \u00b7 PowerShell Community \u00b7 PowerShell Team\u00a0...",
+      "htmlSnippet": "Nov 28, 2023 <b>...</b> <b>AutoGen</b> &middot; DirectX &middot; OpenAPI &middot; Semantic Kernel &middot; SurfaceDuo &middot; Windows AI Platform. Languages. C++ &middot; C# &middot; F# &middot; TypeScript &middot; PowerShell Community &middot; PowerShell Team&nbsp;...",
+      "formattedUrl": "https://devblogs.microsoft.com/.../teams-toolkit-for-visual-studio-code-upd...",
+      "htmlFormattedUrl": "https://devblogs.microsoft.com/.../teams-toolkit-for-visual-studio-code-upd...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSISwiTBf8ygnXGR4UfFvsdyGHcI4kikupJNoo812aGNHWtT2AI6NJIJWs&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "organization": [
+          {
+            "name": "Microsoft",
+            "logo": "https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png",
+            "url": "Microsoft"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2023/11/update-scaled.jpg",
+            "og:type": "article",
+            "article:published_time": "2023-11-28T16:00:28+00:00",
+            "og:image:width": "2500",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Microsoft 365 Developer Blog",
+            "author": "Junjie Li",
+            "apple-mobile-web-app-title": "Microsoft 365 Developer Blog - A developer platform for building collaborative apps for hybrid work",
+            "og:title": "Teams Toolkit for Visual Studio Code update \u2013 November 2023 - Microsoft 365 Developer Blog",
+            "awa-pagetype": "post",
+            "og:image:height": "1406",
+            "og:image:type": "image/jpeg",
+            "color-scheme": "dark light",
+            "msapplication-tileimage": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2021/08/msft-logo.png",
+            "og:description": "Make your Microsoft Teams app development experience even better with the latest version of Teams Toolkit for Visual Studio Code.",
+            "twitter:creator": "@https://twitter.com/MuyangAmigo",
+            "awa-product": "Microsoft 365 Developer Blog",
+            "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+            "apple-mobile-web-app-capable": "yes",
+            "mobile-web-app-capable": "yes",
+            "og:locale": "en_US",
+            "awa-ver": "light",
+            "og:url": "https://devblogs.microsoft.com/microsoft365dev/teams-toolkit-for-visual-studio-code-update-november-2023/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://devblogs.microsoft.com/microsoft365dev/wp-content/uploads/sites/73/2023/11/update-scaled.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

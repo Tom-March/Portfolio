@@ -1,0 +1,619 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 31,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 41,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "210",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://cloud.google.com/blog/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 51,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.285686,
+    "formattedSearchTime": "0.29",
+    "totalResults": "210",
+    "formattedTotalResults": "210"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Faster similarity search performance with pgvector indexes | Google ...",
+      "htmlTitle": "Faster similarity search performance with pgvector indexes | Google ...",
+      "link": "https://cloud.google.com/blog/products/databases/faster-similarity-search-performance-with-pgvector-indexes",
+      "displayLink": "cloud.google.com",
+      "snippet": "Dec 2, 2023 ... This was loaded into a PostgreSQL table called products . These long descriptions were processed using LangChain and embeddings were generated for each of the\u00a0...",
+      "htmlSnippet": "Dec 2, 2023 <b>...</b> This was loaded into a PostgreSQL table called products . These long descriptions were processed using <b>LangChain</b> and embeddings were generated for each of the&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../faster-similarity-search-performance-with-pgve...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../faster-similarity-search-performance-with-pgve...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOmvwbzrmJ91UmBvGsv3yCqfmtaJZU1xS4BYoN5hTCjbH81UFIJkskkIO9&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Faster similarity search performance with pgvector indexes",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/faster-similarity-search-performance-with-pgvector-indexes",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Cloud SQL for PostgreSQL: Faster similarity search performance with pgvector indexes.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Eeshan Gupta",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2023-12-02 01:12:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Faster similarity search performance with pgvector indexes | Google Cloud Blog",
+            "og:title": "Faster similarity search performance with pgvector indexes | Google Cloud Blog",
+            "track-metadata-page_last_published": "2023-12-02 01:12:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Cloud SQL for PostgreSQL: Faster similarity search performance with pgvector indexes.",
+            "track-metadata-page_post_author_role": "Software Engineer",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/faster-similarity-search-performance-with-pgvector-indexes"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/10_-_Databases.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Vertex AI transcription models are available in BigQuery | Google ...",
+      "htmlTitle": "Vertex AI transcription models are available in BigQuery | Google ...",
+      "link": "https://cloud.google.com/blog/products/data-analytics/vertex-ai-transcription-models-are-available-in-bigquery",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jan 5, 2024 ... After transcription, you can unlock powerful search functionalities by building indexes optimized for needle-in-the-haystack queries, made possible by\u00a0...",
+      "htmlSnippet": "Jan 5, 2024 <b>...</b> After transcription, you can unlock powerful search functionalities by building indexes optimized for needle-in-the-<b>haystack</b> queries, made possible by&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../vertex-ai-transcription-models-are-available-in-...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../vertex-ai-transcription-models-are-available-in-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp79zjTJbBSrldBJeWud4VYTto41XBRNaq990NyrR-EThPf9j9u9B1GA6q&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/09_-_Data_Analytics_tFH57V6.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Vertex AI transcription models are available in BigQuery",
+            "twitter:url": "https://cloud.google.com/blog/products/data-analytics/vertex-ai-transcription-models-are-available-in-bigquery",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Vertex AI transcription models in BigQuery let you transcribe speech files and combine them with structured data to build analytics and AI use cases.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/09_-_Data_Analytics_tFH57V6.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Gaurav Saxena",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-01-05 01:01:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Vertex AI transcription models are available in BigQuery | Google Cloud Blog",
+            "og:title": "Vertex AI transcription models are available in BigQuery | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-01-05 01:01:00",
+            "track-metadata-page_post_labels": "Data Analytics",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Vertex AI transcription models in BigQuery let you transcribe speech files and combine them with structured data to build analytics and AI use cases.",
+            "track-metadata-page_post_author_role": "Group Product Manager",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/data-analytics/vertex-ai-transcription-models-are-available-in-bigquery"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/09_-_Data_Analytics_tFH57V6.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Helping developers build Gen AI apps with Google Cloud ...",
+      "htmlTitle": "Helping developers build Gen AI apps with Google Cloud ...",
+      "link": "https://cloud.google.com/blog/products/databases/helping-developers-build-gen-ai-apps-with-google-cloud-databases",
+      "displayLink": "cloud.google.com",
+      "snippet": "Aug 29, 2023 ... Integrations with the AI ecosystem, including Vertex AI Extensions (coming later this year) and LangChain. Finally, we continue to offer the ability to call\u00a0...",
+      "htmlSnippet": "Aug 29, 2023 <b>...</b> Integrations with the AI ecosystem, including Vertex AI Extensions (coming later this year) and <b>LangChain</b>. Finally, we continue to offer the ability to call&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../helping-developers-build-gen-ai-apps-with-goo...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../helping-developers-build-gen-ai-apps-with-goo...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEGrUcD9pttCIw6gBQSkxNq_pFNSOE-jacBcMzAxCy5L9EdEa3MZVwnps&s",
+            "width": "348",
+            "height": "145"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/AlloyDB_AI_for_building_gen_AI_apps_Blog.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Helping developers build Gen AI apps with Google Cloud PostgreSQL databases",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/helping-developers-build-gen-ai-apps-with-google-cloud-databases",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Announcing a series of new features and capabilities to help developers build enterprise generative AI apps with Google Cloud PostgreSQL databases.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/AlloyDB_AI_for_building_gen_AI_apps_Blog.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Andi Gutmans",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2023-08-29 19:08:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Helping developers build Gen AI apps with Google Cloud PostgreSQL databases | Google Cloud Blog",
+            "og:title": "Helping developers build Gen AI apps with Google Cloud PostgreSQL databases | Google Cloud Blog",
+            "track-metadata-page_last_published": "2023-08-29 19:08:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Announcing a series of new features and capabilities to help developers build enterprise generative AI apps with Google Cloud PostgreSQL databases.",
+            "track-metadata-page_post_author_role": "GM & VP of Engineering, Databases",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/helping-developers-build-gen-ai-apps-with-google-cloud-databases"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/AlloyDB_AI_for_building_gen_AI_apps_Blog.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Announcing Anthropic's Claude 3.5 Sonnet on Vertex AI, providing ...",
+      "htmlTitle": "Announcing Anthropic&#39;s Claude 3.5 Sonnet on Vertex AI, providing ...",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-anthropics-claude-3-5-sonnet-on-vertex-ai-providing-more-choice-for-enterprises",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jun 20, 2024 ... Leverage robust enterprise tooling such as Auto SxS for model evaluation, LangChain integration for custom application building, and Colab Enterprise for\u00a0...",
+      "htmlSnippet": "Jun 20, 2024 <b>...</b> Leverage robust enterprise tooling such as Auto SxS for model evaluation, <b>LangChain</b> integration for custom application building, and Colab Enterprise for&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../announcing-anthropics-claude-3-5-sonnet-on-v...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../announcing-anthropics-claude-3-5-sonnet-on-v...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFtYcSrHAEm07GCZGebwdoVt636my4zpGtx2vN3VtUor9XENHuRC05Qvhy&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/021624c_GC_GIF_VertexAI_ModelGarden_LogoLo.max-2500x2500.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Announcing Anthropic\u2019s Claude 3.5 Sonnet on Vertex AI, providing more choice for enterprises",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-anthropics-claude-3-5-sonnet-on-vertex-ai-providing-more-choice-for-enterprises",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Expanding enterprise choice with Anthropic\u2019s Claude 3.5 Sonnet on Google Cloud",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/021624c_GC_GIF_VertexAI_ModelGarden_LogoLo.max-2500x2500.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Nenshad Bardoliwalla",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-06-21 01:06:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Announcing Anthropic\u2019s Claude 3.5 Sonnet on Vertex AI, providing more choice for enterprises | Google Cloud Blog",
+            "og:title": "Announcing Anthropic\u2019s Claude 3.5 Sonnet on Vertex AI, providing more choice for enterprises | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-06-20 14:06:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Expanding enterprise choice with Anthropic\u2019s Claude 3.5 Sonnet on Google Cloud",
+            "track-metadata-page_post_author_role": "Director, Product Management, Vertex AI",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-anthropics-claude-3-5-sonnet-on-vertex-ai-providing-more-choice-for-enterprises"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/021624c_GC_GIF_VertexAI_ModelGarden_LogoLo.max-2500x2500.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "RAG with databases on Google Cloud | Google Cloud Blog",
+      "htmlTitle": "RAG with databases on Google Cloud | Google Cloud Blog",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/rag-with-databases-on-google-cloud",
+      "displayLink": "cloud.google.com",
+      "snippet": "Jan 31, 2024 ... Building an enterprise gen AI app might seem difficult, but by utilizing open source-compatible tools such as LangChain and leveraging the resources of\u00a0...",
+      "htmlSnippet": "Jan 31, 2024 <b>...</b> Building an enterprise gen AI app might seem difficult, but by utilizing open source-compatible tools such as <b>LangChain</b> and leveraging the resources of&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/blog/.../ai.../rag-with-databases-on-google-cloud",
+      "htmlFormattedUrl": "https://cloud.google.com/blog/.../ai.../rag-with-databases-on-google-cloud",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrExAE3YfdJ6B1Uwg5wKAuIKaXBHUMsmfF_gHOobCcHvWeGuifNAVupgY&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "RAG with databases on Google Cloud",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/rag-with-databases-on-google-cloud",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "How to use RAG capabilities in Google Cloud to build enterprise generative AI apps that leverage real-time proprietary data.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Sean Rhee",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-01-31 01:01:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "RAG with databases on Google Cloud | Google Cloud Blog",
+            "og:title": "RAG with databases on Google Cloud | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-01-31 01:01:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "How to use RAG capabilities in Google Cloud to build enterprise generative AI apps that leverage real-time proprietary data.",
+            "track-metadata-page_post_author_role": "Product Management, Google Cloud",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/rag-with-databases-on-google-cloud"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Summarization techniques, iterative refinement and map-reduce for ...",
+      "htmlTitle": "Summarization techniques, iterative refinement and map-reduce for ...",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/long-document-summarization-with-workflows-and-gemini-models",
+      "displayLink": "cloud.google.com",
+      "snippet": "Apr 30, 2024 ... Open-source LLM orchestration frameworks like LangChain for Python and TypeScript developers, or LangChain4j for Java developers, integrate various components\u00a0...",
+      "htmlSnippet": "Apr 30, 2024 <b>...</b> Open-source LLM orchestration frameworks like <b>LangChain</b> for Python and TypeScript developers, or LangChain4j for Java developers, integrate various components&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../long-document-summarization-with-workflows...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../long-document-summarization-with-workflows...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrExAE3YfdJ6B1Uwg5wKAuIKaXBHUMsmfF_gHOobCcHvWeGuifNAVupgY&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Summarization techniques, iterative refinement and map-reduce for document workflows",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/long-document-summarization-with-workflows-and-gemini-models",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "new use case for orchestrating large language models with Workflows and implemented a long document summarization without the need for a dedicated LLM framework",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Guillaume Laforge",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-04-30 23:04:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Summarization techniques, iterative refinement and map-reduce for document workflows | Google Cloud Blog",
+            "og:title": "Summarization techniques, iterative refinement and map-reduce for document workflows | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-04-30 23:04:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "new use case for orchestrating large language models with Workflows and implemented a long document summarization without the need for a dedicated LLM framework",
+            "track-metadata-page_post_author_role": "Cloud Developer Advocate",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/long-document-summarization-with-workflows-and-gemini-models"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Google is a Leader in the 2024 Gartner\u00ae Magic Quadrant\u2122 for ...",
+      "htmlTitle": "Google is a Leader in the 2024 Gartner\u00ae Magic Quadrant\u2122 for ...",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/google-is-a-leader-in-the-2024-gartner-magic-quadrant-for-cloud-ai-developer-services",
+      "displayLink": "cloud.google.com",
+      "snippet": "May 1, 2024 ... ... LangChain on Vertex AI. Additionally, Vertex AI Agent Builder streamlines the process of grounding generative AI outputs in enterprise data. It offers not\u00a0...",
+      "htmlSnippet": "May 1, 2024 <b>...</b> ... <b>LangChain</b> on Vertex AI. Additionally, Vertex AI Agent Builder streamlines the process of grounding generative AI outputs in enterprise data. It offers not&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../google-is-a-leader-in-the-2024-gartner-magic-...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../google-is-a-leader-in-the-2024-gartner-magic-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrExAE3YfdJ6B1Uwg5wKAuIKaXBHUMsmfF_gHOobCcHvWeGuifNAVupgY&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Google is a Leader in the 2024 Gartner\u00ae Magic Quadrant\u2122 for Cloud AI Developer Services",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/google-is-a-leader-in-the-2024-gartner-magic-quadrant-for-cloud-ai-developer-services",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Google is named a Leader for the fifth consecutive year in the Gartner Magic Quadrant for Cloud AI Developer Services",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Burak Gokturk",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-05-01 22:05:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Google is a Leader in the 2024 Gartner\u00ae Magic Quadrant\u2122 for Cloud AI Developer Services | Google Cloud Blog",
+            "og:title": "Google is a Leader in the 2024 Gartner\u00ae Magic Quadrant\u2122 for Cloud AI Developer Services | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-05-01 16:05:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Google is named a Leader for the fifth consecutive year in the Gartner Magic Quadrant for Cloud AI Developer Services",
+            "track-metadata-page_post_author_role": "VP & GM, Cloud AI & Industry Solutions, Google Cloud",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/google-is-a-leader-in-the-2024-gartner-magic-quadrant-for-cloud-ai-developer-services"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_-_AI__Machine_Learning_H1ZyZG8.max-2600x2600.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Vertex AI I/O announcements: Gemini and Gemma models | Google ...",
+      "htmlTitle": "Vertex AI I/O announcements: Gemini and Gemma models | Google ...",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/vertex-ai-io-announcements",
+      "displayLink": "cloud.google.com",
+      "snippet": "May 15, 2024 ... With these new features, and existing support for LangChain on Vertex AI, open-source continues to be a key part of our mission to provide developers with\u00a0...",
+      "htmlSnippet": "May 15, 2024 <b>...</b> With these new features, and existing support for <b>LangChain</b> on Vertex AI, open-source continues to be a key part of our mission to provide developers with&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/blog/products/ai.../vertex-ai-io-announcements",
+      "htmlFormattedUrl": "https://cloud.google.com/blog/products/ai.../vertex-ai-io-announcements",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShMB_YRSk8Itld6xziZhLkwwZ4grtCRDIQbMs7ufPtSyqpnFuGbb7iKPE&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Vertex-AI-Adds-New-Models_4jSPjNu.max-2500x2500.png",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Vertex AI I/O announcements: Gemini and Gemma models",
+            "twitter:url": "https://cloud.google.com/blog/products/ai-machine-learning/vertex-ai-io-announcements",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Google Cloud announces Gemini 1.5 Flash on Vertex AI and previews Imagen 3, and Gemma 2",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Vertex-AI-Adds-New-Models_4jSPjNu.max-2500x2500.png",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Burak Gokturk",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-05-15 01:05:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Vertex AI I/O announcements: Gemini and Gemma models | Google Cloud Blog",
+            "og:title": "Vertex AI I/O announcements: Gemini and Gemma models | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-05-15 01:05:00",
+            "track-metadata-page_post_labels": "AI & Machine Learning",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Google Cloud announces Gemini 1.5 Flash on Vertex AI and previews Imagen 3, and Gemma 2",
+            "track-metadata-page_post_author_role": "VP & GM, Cloud AI & Industry Solutions, Google Cloud",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/ai-machine-learning/vertex-ai-io-announcements"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Vertex-AI-Adds-New-Models_4jSPjNu.max-2500x2500.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Memorystore for Redis Cluster updates at Next '24 | Google Cloud ...",
+      "htmlTitle": "Memorystore for Redis Cluster updates at Next &#39;24 | Google Cloud ...",
+      "link": "https://cloud.google.com/blog/products/databases/memorystore-for-redis-cluster-updates-at-next24",
+      "displayLink": "cloud.google.com",
+      "snippet": "Apr 11, 2024 ... ... LangChain integrations. A Memorystore for Redis instance can ... And with LangChain's surging popularity, we are pleased to offer open-source LangChain\u00a0...",
+      "htmlSnippet": "Apr 11, 2024 <b>...</b> ... <b>LangChain</b> integrations. A Memorystore for Redis instance can ... And with <b>LangChain&#39;s</b> surging popularity, we are pleased to offer open-source <b>LangChain</b>&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../memorystore-for-redis-cluster-updates-at-next2...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../memorystore-for-redis-cluster-updates-at-next2...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR55KPuHERwqdyg9HQdPD3Jn0KHRO9OxBwgSUcabAsX10IluN9Ll9YV3lrH&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Next24_Blog_blank_2-05.max-2500x2500.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Memorystore for Redis Cluster updates at Next \u201824",
+            "twitter:url": "https://cloud.google.com/blog/products/databases/memorystore-for-redis-cluster-updates-at-next24",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Updates to Memorystore for Redis Cluster include data persistence for both RDB and AOF, new nodes types, ultra-fast vector search and more.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Next24_Blog_blank_2-05.max-2500x2500.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Ankit Sud",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-04-11 23:04:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Memorystore for Redis Cluster updates at Next \u201824 | Google Cloud Blog",
+            "og:title": "Memorystore for Redis Cluster updates at Next \u201824 | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-04-11 23:04:00",
+            "track-metadata-page_post_labels": "Databases",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Updates to Memorystore for Redis Cluster include data persistence for both RDB and AOF, new nodes types, ultra-fast vector search and more.",
+            "track-metadata-page_post_author_role": "Senior Product Manager",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/databases/memorystore-for-redis-cluster-updates-at-next24"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Next24_Blog_blank_2-05.max-2500x2500.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Expanding Sensitive Data Protection to make it easier to protect data ...",
+      "htmlTitle": "Expanding Sensitive Data Protection to make it easier to protect data ...",
+      "link": "https://cloud.google.com/blog/products/identity-security/expanding-sensitive-data-protection-to-make-it-easier-to-protect-data-in-cloud-sql",
+      "displayLink": "cloud.google.com",
+      "snippet": "Mar 26, 2024 ... For example, Cloud SQL has become a crucial part of gen AI applications with its support for vector search and LangChain integration to enable Retrieval\u00a0...",
+      "htmlSnippet": "Mar 26, 2024 <b>...</b> For example, Cloud SQL has become a crucial part of gen AI applications with its support for vector search and <b>LangChain</b> integration to enable Retrieval&nbsp;...",
+      "formattedUrl": "https://cloud.google.com/.../expanding-sensitive-data-protection-to-make-it...",
+      "htmlFormattedUrl": "https://cloud.google.com/.../expanding-sensitive-data-protection-to-make-it...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJmsIQQcY6NNdymM9CBwGb5tT0vGRHTEdnvDJUPwfhKP0RmsBirCIRBxc&s",
+            "width": "320",
+            "height": "157"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/17_-_Security__Identity_NrORvDT.max-2600x2600.jpg",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Google Cloud Blog",
+            "track-metadata-page_post_title": "Expanding Sensitive Data Protection to make it easier to protect data in Cloud SQL",
+            "twitter:url": "https://cloud.google.com/blog/products/identity-security/expanding-sensitive-data-protection-to-make-it-easier-to-protect-data-in-cloud-sql",
+            "apple-mobile-web-app-title": "Google Cloud Blog",
+            "og:description": "Discover sensitive data and manage risks with Sensitive Data Protection for Cloud SQL. Here\u2019s what\u2019s new.",
+            "twitter:image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/17_-_Security__Identity_NrORvDT.max-2600x2600.jpg",
+            "track-metadata-page_hosting_platform": "blog_boq",
+            "track-metadata-page_post_author": "Jordanna Chord",
+            "msapplication-tap-highlight": "no",
+            "twitter:site": "@googlecloud",
+            "track-metadata-page_first_published": "2024-03-26 23:03:00",
+            "application-name": "Google Cloud Blog",
+            "og:type": "website",
+            "twitter:title": "Expanding Sensitive Data Protection to make it easier to protect data in Cloud SQL | Google Cloud Blog",
+            "og:title": "Expanding Sensitive Data Protection to make it easier to protect data in Cloud SQL | Google Cloud Blog",
+            "track-metadata-page_last_published": "2024-03-26 23:03:00",
+            "track-metadata-page_post_labels": "Security & Identity",
+            "referrer": "origin",
+            "apple-mobile-web-app-status-bar-style": "black",
+            "viewport": "initial-scale=1, width=device-width",
+            "apple-mobile-web-app-capable": "yes",
+            "twitter:description": "Discover sensitive data and manage risks with Sensitive Data Protection for Cloud SQL. Here\u2019s what\u2019s new.",
+            "track-metadata-page_post_author_role": "Senior Staff Software Engineer",
+            "mobile-web-app-capable": "yes",
+            "og:url": "https://cloud.google.com/blog/products/identity-security/expanding-sensitive-data-protection-to-make-it-easier-to-protect-data-in-cloud-sql"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://storage.googleapis.com/gweb-cloudblog-publish/images/17_-_Security__Identity_NrORvDT.max-2600x2600.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}

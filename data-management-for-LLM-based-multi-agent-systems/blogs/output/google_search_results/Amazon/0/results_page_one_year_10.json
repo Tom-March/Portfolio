@@ -1,0 +1,1105 @@
+{
+  "kind": "customsearch#search",
+  "url": {
+    "type": "application/json",
+    "template": "https://www.googleapis.com/customsearch/v1?q={searchTerms}&num={count?}&start={startIndex?}&lr={language?}&safe={safe?}&cx={cx?}&sort={sort?}&filter={filter?}&gl={gl?}&cr={cr?}&googlehost={googleHost?}&c2coff={disableCnTwTranslation?}&hq={hq?}&hl={hl?}&siteSearch={siteSearch?}&siteSearchFilter={siteSearchFilter?}&exactTerms={exactTerms?}&excludeTerms={excludeTerms?}&linkSite={linkSite?}&orTerms={orTerms?}&dateRestrict={dateRestrict?}&lowRange={lowRange?}&highRange={highRange?}&searchType={searchType}&fileType={fileType?}&rights={rights?}&imgSize={imgSize?}&imgType={imgType?}&imgColorType={imgColorType?}&imgDominantColor={imgDominantColor?}&alt=json"
+  },
+  "queries": {
+    "previousPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 81,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "request": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 91,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ],
+    "nextPage": [
+      {
+        "title": "Google Custom Search - \"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "totalResults": "160",
+        "searchTerms": "\"CrewAI\" OR \"LangChain\" OR \"Microsoft AutoGen\" OR \"AutoGen\"OR \"Llama Index\" OR \"Microsoft Semantic Kernel\" OR \"Dify\"OR \"Haystack\" OR \"EmbedChain\" OR \"SuperAGI\" OR \"AGIXT\"OR \"XAgent\" OR \"OpenAgents\" OR \"AI Legion\" OR \"Agent Protocol\"OR \"Agents.js\" OR \"minions\" OR \"Smolagents\" OR \"Flowise\"OR \"Pydantic AI\" OR \"Upsonic\" OR \"MetaGPT\"site:https://aws.amazon.com/blogs/ after:2023-08-10 before:2024-08-10",
+        "count": 10,
+        "startIndex": 101,
+        "inputEncoding": "utf8",
+        "outputEncoding": "utf8",
+        "safe": "off",
+        "cx": "168b30b6b5f5543c0"
+      }
+    ]
+  },
+  "context": {
+    "title": "memoire_search"
+  },
+  "searchInformation": {
+    "searchTime": 0.230456,
+    "formattedSearchTime": "0.23",
+    "totalResults": "160",
+    "formattedTotalResults": "160"
+  },
+  "items": [
+    {
+      "kind": "customsearch#result",
+      "title": "Amazon Kendra | AWS Machine Learning Blog",
+      "htmlTitle": "Amazon Kendra | AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/category/artificial-intelligence/amazon-kendra/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Dec 22, 2023 ... Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain. by Kyle Blocksom on 22 DEC 2023 in Amazon Bedrock\u00a0...",
+      "htmlSnippet": "Dec 22, 2023 <b>...</b> Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and <b>LangChain</b>. by Kyle Blocksom on 22 DEC 2023 in Amazon Bedrock&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/blogs/machine-learning/.../amazon-kendra/",
+      "htmlFormattedUrl": "https://aws.amazon.com/blogs/machine-learning/.../amazon-kendra/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToobheX220hd3mEKQIL4Q-cv8mqSF0lFpyGUt6hW8KAs1fTZOYgA9vU_wT&s",
+            "width": "295",
+            "height": "171"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2025-02-05T08:56:56-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2025/01/18/ML-17585-Build-a-multi-interface-AI-assistant-using-Amazon-Q-and-Slack-with-Amazon-CloudFront-clickable-references-from-an-Amazon-S3-bucket-architecture.png",
+            "bookmark": "Build a multi-interface AI assistant using Amazon Q and Slack with Amazon CloudFront clickable references from an Amazon S3 bucket",
+            "name": "Build a multi-interface AI assistant using Amazon Q and Slack with Amazon CloudFront clickable references from an Amazon S3 bucket",
+            "inLanguage": "en-US",
+            "description": "There is consistent customer feedback that AI assistants are the most useful when users can interface with them within the productivity tools they already use on a daily basis, to avoid switching...",
+            "headline": "Build a multi-interface AI assistant using Amazon Q and Slack with Amazon CloudFront clickable references from an Amazon S3 bucket",
+            "articleSection": "Amazon Bedrock",
+            "url": "Build a multi-interface AI assistant using Amazon Q and Slack with Amazon CloudFront clickable references from an Amazon S3 bucket"
+          },
+          {
+            "datePublished": "2025-01-28T09:42:39-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2025/01/17/ML-16454_solution_architecture.jpg",
+            "bookmark": "Develop a RAG-based application using Amazon Aurora with Amazon Kendra",
+            "name": "Develop a RAG-based application using Amazon Aurora with Amazon Kendra",
+            "inLanguage": "en-US",
+            "description": "RAG retrieves data from a preexisting knowledge base (your data), combines it with the LLM\u2019s knowledge, and generates responses with more human-like language. However, in order for generative...",
+            "headline": "Develop a RAG-based application using Amazon Aurora with Amazon Kendra",
+            "articleSection": "Advanced (300)",
+            "url": "Develop a RAG-based application using Amazon Aurora with Amazon Kendra"
+          },
+          {
+            "datePublished": "2024-12-04T09:28:17-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/12/03/featured-images-ML-kendra-1-1120x630.jpg",
+            "bookmark": "Introducing Amazon Kendra GenAI Index \u2013 Enhanced semantic search and retrieval capabilities",
+            "name": "Introducing Amazon Kendra GenAI Index \u2013 Enhanced semantic search and retrieval capabilities",
+            "inLanguage": "en-US",
+            "description": "Amazon has introduced the Amazon Kendra GenAI Index, a new offering designed to enhance semantic search and retrieval capabilities for enterprise AI applications. This index is optimized for...",
+            "headline": "Introducing Amazon Kendra GenAI Index \u2013 Enhanced semantic search and retrieval capabilities",
+            "articleSection": "Amazon Kendra",
+            "url": "Introducing Amazon Kendra GenAI Index \u2013 Enhanced semantic search and retrieval capabilities"
+          },
+          {
+            "datePublished": "2024-10-07T12:48:43-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/10/07/Screenshot-2024-10-07-at-1.33.03\u202fAM-1124x630.png",
+            "bookmark": "Build a generative AI Slack chat assistant using Amazon Bedrock and Amazon Kendra",
+            "name": "Build a generative AI Slack chat assistant using Amazon Bedrock and Amazon Kendra",
+            "inLanguage": "en-US",
+            "description": "In this post, we describe the development of a generative AI Slack application powered by Amazon Bedrock and Amazon Kendra. This is designed to be an internal-facing Slack chat assistant that...",
+            "headline": "Build a generative AI Slack chat assistant using Amazon Bedrock and Amazon Kendra",
+            "articleSection": "Amazon Bedrock",
+            "url": "Build a generative AI Slack chat assistant using Amazon Bedrock and Amazon Kendra"
+          },
+          {
+            "datePublished": "2024-09-20T11:36:16-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/09/20/Screenshot-2024-09-20-at-9.47.41\u202fAM.png",
+            "bookmark": "Introducing document-level sync reports: Enhanced data sync visibility in Amazon Kendra",
+            "name": "Introducing document-level sync reports: Enhanced data sync visibility in Amazon Kendra",
+            "inLanguage": "en-US",
+            "description": "In this post, we show you how the new document-level report in Amazon Kendra provides enhanced visibility and observability into the document processing lifecycle during data source sync jobs.",
+            "headline": "Introducing document-level sync reports: Enhanced data sync visibility in Amazon Kendra",
+            "articleSection": "Amazon Kendra",
+            "url": "Introducing document-level sync reports: Enhanced data sync visibility in Amazon Kendra"
+          },
+          {
+            "datePublished": "2024-07-30T09:25:40-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/07/15/app_demo.jpg",
+            "bookmark": "Enhance your media search experience using Amazon Q Business and Amazon Transcribe",
+            "name": "Enhance your media search experience using Amazon Q Business and Amazon Transcribe",
+            "inLanguage": "en-US",
+            "description": "In today\u2019s digital landscape, the demand for audio and video content is skyrocketing. Organizations are increasingly using media to engage with their audiences in innovative ways. From product...",
+            "headline": "Enhance your media search experience using Amazon Q Business and Amazon Transcribe",
+            "articleSection": "Amazon API Gateway",
+            "url": "Enhance your media search experience using Amazon Q Business and Amazon Transcribe"
+          },
+          {
+            "datePublished": "2024-05-09T08:02:22-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/05/09/FAST_Blog_Arch-1260x520.jpg",
+            "bookmark": "Unleashing the power of generative AI: Verisk\u2019s journey to an Instant Insight Engine for enhanced customer support",
+            "name": "Unleashing the power of generative AI: Verisk\u2019s journey to an Instant Insight Engine for enhanced customer support",
+            "inLanguage": "en-US",
+            "description": "This post is co-written with Tom Famularo, Abhay Shah and Nicolette Kontor from Verisk. Verisk (Nasdaq: VRSK) is a leading data analytics and technology partner for the global insurance industry....",
+            "headline": "Unleashing the power of generative AI: Verisk\u2019s journey to an Instant Insight Engine for enhanced customer support",
+            "articleSection": "Amazon Bedrock",
+            "url": "Unleashing the power of generative AI: Verisk\u2019s journey to an Instant Insight Engine for enhanced customer support"
+          },
+          {
+            "datePublished": "2024-03-14T11:53:35-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/03/14/pga-tour-on-aws.jpg",
+            "bookmark": "The journey of PGA TOUR\u2019s generative AI virtual assistant, from concept to development to prototype",
+            "name": "The journey of PGA TOUR\u2019s generative AI virtual assistant, from concept to development to prototype",
+            "inLanguage": "en-US",
+            "description": "This is a guest post co-written with Scott Gutterman from the PGA TOUR. Generative artificial intelligence (generative AI) has enabled new possibilities for building intelligent systems. Recent...",
+            "headline": "The journey of PGA TOUR\u2019s generative AI virtual assistant, from concept to development to prototype",
+            "articleSection": "Amazon Athena",
+            "url": "The journey of PGA TOUR\u2019s generative AI virtual assistant, from concept to development to prototype"
+          },
+          {
+            "datePublished": "2023-12-22T08:38:29-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/12/19/ML-15256-agent-1260x536.png",
+            "bookmark": "Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain",
+            "name": "Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain",
+            "inLanguage": "en-US",
+            "description": "Generative AI agents are capable of producing human-like responses and engaging in natural language conversations by orchestrating a chain of calls to foundation models (FMs) and other augmenting...",
+            "headline": "Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain",
+            "articleSection": "Amazon Bedrock",
+            "url": "Build generative AI agents with Amazon Bedrock, Amazon DynamoDB, Amazon Kendra, Amazon Lex, and LangChain"
+          }
+        ],
+        "metatags": [
+          {
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2025/01/18/ML-17585-Build-a-multi-interface-AI-assistant-using-Amazon-Q-and-Slack-with-Amazon-CloudFront-clickable-references-from-an-Amazon-S3-bucket-architecture.png",
+            "inlanguage": "en-US",
+            "viewport": "width=device-width, initial-scale=1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2025/01/18/ML-17585-Build-a-multi-interface-AI-assistant-using-Amazon-Q-and-Slack-with-Amazon-CloudFront-clickable-references-from-an-Amazon-S3-bucket-architecture.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Amazon Bedrock | AWS Machine Learning Blog",
+      "htmlTitle": "Amazon Bedrock | AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/category/artificial-intelligence/amazon-machine-learning/amazon-bedrock/page/38/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 24, 2023 ... Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models. by Jin Tan Ruan, Arjun\u00a0...",
+      "htmlSnippet": "Nov 24, 2023 <b>...</b> Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, <b>LangChain</b>, and large language models. by Jin Tan Ruan, Arjun&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/.../38/",
+      "htmlFormattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/.../38/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7lqrrMsdsMJyk4gIThpScoomtJHXHkfzZFoszGZUBE1cWsQq22XhVc-4&s",
+            "width": "297",
+            "height": "170"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-24T09:36:10-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/24/Picture1-5-2-1101x630.jpg",
+            "bookmark": "Automating product description generation with Amazon Bedrock",
+            "name": "Automating product description generation with Amazon Bedrock",
+            "inLanguage": "en-US",
+            "description": "In today\u2019s ever-evolving world of ecommerce, the influence of a compelling product description cannot be overstated. It can be the decisive factor that turns a potential visitor into a paying...",
+            "headline": "Automating product description generation with Amazon Bedrock",
+            "articleSection": "Amazon Bedrock",
+            "url": "Automating product description generation with Amazon Bedrock"
+          },
+          {
+            "datePublished": "2023-11-24T09:28:12-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/22/ML-15431-arch-high-5-1235x630.jpg",
+            "bookmark": "How SnapLogic built a text-to-pipeline application with Amazon Bedrock to translate business intent into action",
+            "name": "How SnapLogic built a text-to-pipeline application with Amazon Bedrock to translate business intent into action",
+            "inLanguage": "en-US",
+            "description": "This post was co-written with Greg Benson, Chief Scientist; Aaron Kesler, Sr. Product Manager; and Rich Dill, Enterprise Solutions Architect from SnapLogic. Many customers are building generative...",
+            "headline": "How SnapLogic built a text-to-pipeline application with Amazon Bedrock to translate business intent into action",
+            "articleSection": "Amazon Bedrock",
+            "url": "How SnapLogic built a text-to-pipeline application with Amazon Bedrock to translate business intent into action"
+          },
+          {
+            "datePublished": "2023-11-22T06:18:22-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/16/15593-2-826x630.png",
+            "bookmark": "Geospatial generative AI with Amazon Bedrock and Amazon Location Service",
+            "name": "Geospatial generative AI with Amazon Bedrock and Amazon Location Service",
+            "inLanguage": "en-US",
+            "description": "Today, geospatial workflows typically consist of loading data, transforming it, and then producing visual insights like maps, text, or charts. Generative AI can automate these tasks through...",
+            "headline": "Geospatial generative AI with Amazon Bedrock and Amazon Location Service",
+            "articleSection": "Amazon Bedrock",
+            "url": "Geospatial generative AI with Amazon Bedrock and Amazon Location Service"
+          },
+          {
+            "datePublished": "2023-11-17T08:18:55-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/14/ML-15539-agents-arch-diagram.png",
+            "bookmark": "Build a foundation model (FM) powered customer service bot with Amazon Bedrock agents",
+            "name": "Build a foundation model (FM) powered customer service bot with Amazon Bedrock agents",
+            "inLanguage": "en-US",
+            "description": "From enhancing the conversational experience to agent assistance, there are plenty of ways that generative artificial intelligence (AI) and foundation models (FMs) can help deliver faster,...",
+            "headline": "Build a foundation model (FM) powered customer service bot with Amazon Bedrock agents",
+            "articleSection": "Advanced (300)",
+            "url": "Build a foundation model (FM) powered customer service bot with Amazon Bedrock agents"
+          },
+          {
+            "datePublished": "2023-11-15T09:28:53-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/13/ml-15724-image001-930x630.png",
+            "bookmark": "Principal Financial Group uses AWS Post Call Analytics solution to extract omnichannel customer insights",
+            "name": "Principal Financial Group uses AWS Post Call Analytics solution to extract omnichannel customer insights",
+            "inLanguage": "en-US",
+            "description": "An established financial services firm with over 140 years in business, Principal is a global investment management leader and serves more than 62 million customers around the world. Principal...",
+            "headline": "Principal Financial Group uses AWS Post Call Analytics solution to extract omnichannel customer insights",
+            "articleSection": "Amazon Bedrock",
+            "url": "Principal Financial Group uses AWS Post Call Analytics solution to extract omnichannel customer insights"
+          },
+          {
+            "datePublished": "2023-11-14T09:00:29-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/09/ml-14799-image001.png",
+            "bookmark": "Harness large language models in fake news detection",
+            "name": "Harness large language models in fake news detection",
+            "inLanguage": "en-US",
+            "description": "Fake news, defined as news that conveys or incorporates false, fabricated, or deliberately misleading information, has been around as early as the emergence of the printing press. The rapid...",
+            "headline": "Harness large language models in fake news detection",
+            "articleSection": "Amazon Bedrock",
+            "url": "Harness large language models in fake news detection"
+          },
+          {
+            "datePublished": "2023-11-07T09:31:33-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/02/ML-15684-00-1-1017x630.png",
+            "bookmark": "Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models",
+            "name": "Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models",
+            "inLanguage": "en-US",
+            "description": "Large language models (LLMs) with their broad knowledge, can generate human-like text on almost any topic. However, their training on massive datasets also limits their usefulness for specialized...",
+            "headline": "Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models",
+            "articleSection": "Amazon Bedrock",
+            "url": "Harnessing the power of enterprise data with generative AI: Insights from Amazon Kendra, LangChain, and large language models"
+          },
+          {
+            "datePublished": "2023-11-06T15:10:06-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/06/featured-images-ml15703-1120x630.jpg",
+            "bookmark": "Use generative AI to increase agent productivity through automated call summarization",
+            "name": "Use generative AI to increase agent productivity through automated call summarization",
+            "inLanguage": "en-US",
+            "description": "Your contact center serves as the vital link between your business and your customers. Every call to your contact center is an opportunity to learn more about your customers\u2019 needs and how...",
+            "headline": "Use generative AI to increase agent productivity through automated call summarization",
+            "articleSection": "Amazon Bedrock",
+            "url": "Use generative AI to increase agent productivity through automated call summarization"
+          },
+          {
+            "datePublished": "2023-11-02T08:36:43-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/27/ml-14559-image1a.jpg",
+            "bookmark": "Develop generative AI applications to improve teaching and learning experiences",
+            "name": "Develop generative AI applications to improve teaching and learning experiences",
+            "inLanguage": "en-US",
+            "description": "Recently, teachers and institutions have looked for different ways to incorporate artificial intelligence (AI) into their curriculums, whether it be teaching about machine learning (ML) or...",
+            "headline": "Develop generative AI applications to improve teaching and learning experiences",
+            "articleSection": "Amazon Bedrock",
+            "url": "Develop generative AI applications to improve teaching and learning experiences"
+          }
+        ],
+        "metatags": [
+          {
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/24/Picture1-5-2-1101x630.jpg",
+            "inlanguage": "en-US",
+            "viewport": "width=device-width, initial-scale=1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/24/Picture1-5-2-1024x586.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Amazon DocumentDB | AWS Database Blog",
+      "htmlTitle": "Amazon DocumentDB | AWS Database Blog",
+      "link": "https://aws.amazon.com/blogs/database/category/database/amazon-document-db/page/2/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Jun 4, 2024 ... You can use the same application code written using MongoDB API (versions 3.6, 4.0, and 5.0) compatible drivers, and tools to run, manage, and [\u2026] Use LangChain\u00a0...",
+      "htmlSnippet": "Jun 4, 2024 <b>...</b> You can use the same application code written using MongoDB API (versions 3.6, 4.0, and 5.0) compatible drivers, and tools to run, manage, and [\u2026] Use <b>LangChain</b>&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/blogs/database/category/database/amazon.../2/",
+      "htmlFormattedUrl": "https://aws.amazon.com/blogs/database/category/database/amazon.../2/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe8URwFHzrFq_zscFKnc_UlG70rN5dLNw2z9r2u5SvatMNmGFPyfcXM88&s",
+            "width": "300",
+            "height": "168"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-06-04T09:05:18-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/05/24/DBBLOG-3820-featured-images-1120x630.jpg",
+            "bookmark": "Scale your connections with Amazon DocumentDB using mongobetween",
+            "name": "Scale your connections with Amazon DocumentDB using mongobetween",
+            "inLanguage": "en-US",
+            "description": "Amazon DocumentDB (with MongoDB compatibility) is a fully managed native JSON document database that makes it easy and cost-effective to operate critical document workloads at virtually any...",
+            "headline": "Scale your connections with Amazon DocumentDB using mongobetween",
+            "articleSection": "Advanced (300)",
+            "url": "Scale your connections with Amazon DocumentDB using mongobetween"
+          },
+          {
+            "datePublished": "2024-05-20T10:09:38-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/05/20/DBBLOG-3649-featured-images-1120x630.jpg",
+            "bookmark": "Use LangChain and vector search on Amazon DocumentDB to build a generative AI chatbot",
+            "name": "Use LangChain and vector search on Amazon DocumentDB to build a generative AI chatbot",
+            "inLanguage": "en-US",
+            "description": "Amazon DocumentDB (with MongoDB compatibility) offers benefits to customers building modern applications across multiple domains, including healthcare, gaming, and finance. As a fully managed...",
+            "headline": "Use LangChain and vector search on Amazon DocumentDB to build a generative AI chatbot",
+            "articleSection": "Amazon Bedrock",
+            "url": "Use LangChain and vector search on Amazon DocumentDB to build a generative AI chatbot"
+          },
+          {
+            "datePublished": "2024-04-30T08:16:09-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/04/30/DBBLOG-3819-featured-images-1120x630.jpg",
+            "bookmark": "Improve query performance using partial indexes in Amazon DocumentDB",
+            "name": "Improve query performance using partial indexes in Amazon DocumentDB",
+            "inLanguage": "en-US",
+            "description": "Amazon DocumentDB (with MongoDB compatibility) is a fully managed native JSON document database that makes it easy and cost effective to operate critical document workloads at virtually any...",
+            "headline": "Improve query performance using partial indexes in Amazon DocumentDB",
+            "articleSection": "Amazon DocumentDB",
+            "url": "Improve query performance using partial indexes in Amazon DocumentDB"
+          },
+          {
+            "datePublished": "2024-04-16T12:37:50-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/04/16/DBBLOG-3806-featured-images-1120x630.jpg",
+            "bookmark": "Mask sensitive Amazon DocumentDB log data with Amazon CloudWatch Logs data protection",
+            "name": "Mask sensitive Amazon DocumentDB log data with Amazon CloudWatch Logs data protection",
+            "inLanguage": "en-US",
+            "description": "Amazon DocumentDB (with MongoDB compatibility) is a highly efficient, scalable, and fully managed enterprise document database service designed to handle native JSON workloads. Amazon DocumentDB...",
+            "headline": "Mask sensitive Amazon DocumentDB log data with Amazon CloudWatch Logs data protection",
+            "articleSection": "Advanced (300)",
+            "url": "Mask sensitive Amazon DocumentDB log data with Amazon CloudWatch Logs data protection"
+          },
+          {
+            "datePublished": "2024-04-16T09:45:37-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/04/16/DBBLOG-3934-featured-images-1120x630.jpg",
+            "bookmark": "Scale write performance on Amazon DocumentDB elastic clusters",
+            "name": "Scale write performance on Amazon DocumentDB elastic clusters",
+            "inLanguage": "en-US",
+            "description": "Amazon DocumentDB (with MongoDB compatibility) is a scalable, highly durable, and fully managed document database service that makes it straightforward to store, query, and index native JSON...",
+            "headline": "Scale write performance on Amazon DocumentDB elastic clusters",
+            "articleSection": "Amazon DocumentDB",
+            "url": "Scale write performance on Amazon DocumentDB elastic clusters"
+          },
+          {
+            "datePublished": "2024-04-15T09:25:39-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/04/15/DBBLOG-3813-featured-images-1120x630.jpg",
+            "bookmark": "Reduce cost and improve performance by migrating to Amazon DocumentDB 5.0",
+            "name": "Reduce cost and improve performance by migrating to Amazon DocumentDB 5.0",
+            "inLanguage": "en-US",
+            "description": "Amazon DocumentDB (with MongoDB compatibility) is a fully managed native JSON document database that makes it easy and cost effective to operate critical document workloads at virtually any...",
+            "headline": "Reduce cost and improve performance by migrating to Amazon DocumentDB 5.0",
+            "articleSection": "Amazon DocumentDB",
+            "url": "Reduce cost and improve performance by migrating to Amazon DocumentDB 5.0"
+          },
+          {
+            "datePublished": "2024-04-10T09:29:39-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/03/28/DBBLOG-3844-featured-images-1120x630.jpg",
+            "bookmark": "Run complex queries on massive amounts of data stored on your Amazon DocumentDB clusters using Apache Spark running on Amazon EMR",
+            "name": "Run complex queries on massive amounts of data stored on your Amazon DocumentDB clusters using Apache Spark running on Amazon EMR",
+            "inLanguage": "en-US",
+            "description": "In this post, we demonstrate how to set up Amazon EMR to run complex queries on massive amounts of data stored in your Amazon DocumentDB (with MongoDB compatibility) clusters using Apache Spark....",
+            "headline": "Run complex queries on massive amounts of data stored on your Amazon DocumentDB clusters using Apache Spark running on Amazon EMR",
+            "articleSection": "Advanced (300)",
+            "url": "Run complex queries on massive amounts of data stored on your Amazon DocumentDB clusters using Apache Spark running on Amazon EMR"
+          },
+          {
+            "datePublished": "2024-04-05T08:30:13-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/03/26/DBBLOG-3673-featured-images-1120x630.jpg",
+            "bookmark": "Upgrade Amazon DocumentDB 3.6 to 5.0 with near-zero downtime",
+            "name": "Upgrade Amazon DocumentDB 3.6 to 5.0 with near-zero downtime",
+            "inLanguage": "en-US",
+            "description": "Amazon DocumentDB (with MongoDB compatibility) is a fully managed native JSON database designed for scaling enterprise workloads. You can use the same MongoDB API 3.6, 4.0, and 5.0 application...",
+            "headline": "Upgrade Amazon DocumentDB 3.6 to 5.0 with near-zero downtime",
+            "articleSection": "Advanced (300)",
+            "url": "Upgrade Amazon DocumentDB 3.6 to 5.0 with near-zero downtime"
+          },
+          {
+            "datePublished": "2024-03-28T12:54:16-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/03/28/DBBLOG-3994-featured-images-1120x630.jpg",
+            "bookmark": "Update your Amazon DocumentDB TLS certificates: Expiring in 2024",
+            "name": "Update your Amazon DocumentDB TLS certificates: Expiring in 2024",
+            "inLanguage": "en-US",
+            "description": "August, 2024: Updated for accuracy. You may have seen the recent notifications to rotate your SSL/TLS certificates in Amazon RDS and Amazon Aurora, or you may have already received notification...",
+            "headline": "Update your Amazon DocumentDB TLS certificates: Expiring in 2024",
+            "articleSection": "Amazon DocumentDB",
+            "url": "Update your Amazon DocumentDB TLS certificates: Expiring in 2024"
+          }
+        ],
+        "metatags": [
+          {
+            "image": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/05/24/DBBLOG-3820-featured-images-1120x630.jpg",
+            "inlanguage": "en-US",
+            "viewport": "width=device-width, initial-scale=1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/887309d048beef83ad3eabf2a79a64a389ab1c9f/2024/05/24/DBBLOG-3820-featured-images-1024x576.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Let's Architect! Discovering Generative AI on AWS | AWS ...",
+      "htmlTitle": "Let&#39;s Architect! Discovering Generative AI on AWS | AWS ...",
+      "link": "https://aws.amazon.com/blogs/architecture/lets-architect-generative-ai/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Apr 24, 2024 ... Building with Amazon Bedrock and LangChain demonstrates how an existing fully-managed service provided by AWS can be used when you work with foundational\u00a0...",
+      "htmlSnippet": "Apr 24, 2024 <b>...</b> Building with Amazon Bedrock and <b>LangChain</b> demonstrates how an existing fully-managed service provided by AWS can be used when you work with foundational&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/blogs/architecture/lets-architect-generative-ai/",
+      "htmlFormattedUrl": "https://aws.amazon.com/blogs/architecture/lets-architect-generative-ai/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFmXbazhWUAJCrrbd1ouPPvinET553R0wiCW4M5BX9meP-X-4Ew8JSQGw&s",
+            "width": "321",
+            "height": "157"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-04-24T13:21:26-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2022/04/20/Site-Merch_Lets-Architect_REVIEW.jpg",
+            "keywords": "Let's Architect, machine learning",
+            "articleBody": "Generative artificial intelligence (generative AI) is a type of AI used to generate content, including conversations, images, videos, and music. Generative AI can be used directly to build...",
+            "name": "Let\u2019s Architect! Discovering Generative AI on AWS",
+            "inLanguage": "en-US",
+            "tag": "Let's Architect",
+            "headline": "Let\u2019s Architect! Discovering Generative AI on AWS",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/architecture/lets-architect-generative-ai/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2022/04/20/Site-Merch_Lets-Architect_REVIEW.jpg",
+            "image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2022/04/20/Site-Merch_Lets-Architect_REVIEW.jpg",
+            "og:type": "article",
+            "og:image:width": "452",
+            "article:section": "Amazon Bedrock",
+            "article:published_time": "2024-04-24T13:21:26-07:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Let\u2019s Architect! Discovering Generative AI on AWS | Amazon Web Services",
+            "og:site_name": "Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Let\u2019s Architect! Discovering Generative AI on AWS | Amazon Web Services",
+            "og:image:height": "221",
+            "og:updated_time": "2024-08-02T09:16:00-07:00",
+            "og:description": "Generative artificial intelligence (generative AI) is a type of AI used to generate content, including conversations, images, videos, and music. Generative AI can be used directly to build customer-facing features (a chatbot or an image generator), or it can serve as an underlying component in a more complex system. For example, it can generate embeddings [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2022/04/20/Site-Merch_Lets-Architect_REVIEW.jpg",
+            "article:tag": "Amazon Bedrock",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-08-02T09:16:00-07:00",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Generative artificial intelligence (generative AI) is a type of AI used to generate content, including conversations, images, videos, and music. Generative AI can be used directly to build customer-facing features (a chatbot or an image generator), or it can serve as an underlying component in a more complex system. For example, it can generate embeddings [\u2026]",
+            "og:locale": "en_US",
+            "og:url": "https://aws.amazon.com/blogs/architecture/lets-architect-generative-ai/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2022/04/20/Site-Merch_Lets-Architect_REVIEW.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Amazon Titan | AWS Big Data Blog",
+      "htmlTitle": "Amazon Titan | AWS Big Data Blog",
+      "link": "https://aws.amazon.com/blogs/big-data/category/artificial-intelligence/amazon-machine-learning/amazon-bedrock/amazon-titan/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "May 28, 2024 ... ... LangChain. To get data from Amazon OpenSearch Service, we chunk, and convert the source data chunks to vectors using Amazon Titan Text Embeddings model\u00a0...",
+      "htmlSnippet": "May 28, 2024 <b>...</b> ... <b>LangChain</b>. To get data from Amazon OpenSearch Service, we chunk, and convert the source data chunks to vectors using Amazon Titan Text Embeddings model&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/blogs/big-data/category/.../amazon-titan/",
+      "htmlFormattedUrl": "https://aws.amazon.com/blogs/big-data/category/.../amazon-titan/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5htFIAYN5l5FgmaHIBQIPkbCZLh-wMhp4koBSRXAsVjwdAfznvtipynSi&s",
+            "width": "308",
+            "height": "164"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-05-28T09:56:35-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/BDB-3835_001new-1185x630.png",
+            "bookmark": "Build a decentralized semantic search engine on heterogeneous data stores using autonomous agents",
+            "name": "Build a decentralized semantic search engine on heterogeneous data stores using autonomous agents",
+            "inLanguage": "en-US",
+            "description": "In this post, we show how to build a Q&A bot with RAG (Retrieval Augmented Generation). RAG uses data sources like Amazon Redshift and Amazon OpenSearch Service to retrieve documents that augment...",
+            "headline": "Build a decentralized semantic search engine on heterogeneous data stores using autonomous agents",
+            "articleSection": "Advanced (300)",
+            "url": "Build a decentralized semantic search engine on heterogeneous data stores using autonomous agents"
+          }
+        ],
+        "metatags": [
+          {
+            "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/BDB-3835_001new-1185x630.png",
+            "inlanguage": "en-US",
+            "viewport": "width=device-width, initial-scale=1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/BDB-3835_001new-1024x545.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Amazon Comprehend | AWS Machine Learning Blog",
+      "htmlTitle": "Amazon Comprehend | AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/category/artificial-intelligence/amazon-comprehend/page/3/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Sep 13, 2023 ... Searching for insights in a repository of free-form text documents can be like finding a needle in a haystack. A traditional approach might be to use word\u00a0...",
+      "htmlSnippet": "Sep 13, 2023 <b>...</b> Searching for insights in a repository of free-form text documents can be like finding a needle in a <b>haystack</b>. A traditional approach might be to use word&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/artificial.../3/",
+      "htmlFormattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/artificial.../3/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNrvu_ITJdChHJcAKGiB8_kOA_UI8URWbQIyr7qJfMdLQ0iVj-tF7ifG3y&s",
+            "width": "318",
+            "height": "158"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-09-13T08:23:42-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/13/visualize-comprehend-wordcloud.jpg",
+            "bookmark": "Visualize an Amazon Comprehend analysis with a word cloud in Amazon QuickSight",
+            "name": "Visualize an Amazon Comprehend analysis with a word cloud in Amazon QuickSight",
+            "inLanguage": "en-US",
+            "description": "Searching for insights in a repository of free-form text documents can be like finding a needle in a haystack. A traditional approach might be to use word counting or other basic analysis to...",
+            "headline": "Visualize an Amazon Comprehend analysis with a word cloud in Amazon QuickSight",
+            "articleSection": "Amazon Athena",
+            "url": "Visualize an Amazon Comprehend analysis with a word cloud in Amazon QuickSight"
+          },
+          {
+            "datePublished": "2023-09-08T08:38:41-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/08/featured-images-ML-13969-1120x630.jpg",
+            "bookmark": "Semantic image search for articles using Amazon Rekognition, Amazon SageMaker foundation models, and Amazon OpenSearch Service",
+            "name": "Semantic image search for articles using Amazon Rekognition, Amazon SageMaker foundation models, and Amazon OpenSearch Service",
+            "inLanguage": "en-US",
+            "description": "Digital publishers are continuously looking for ways to streamline and automate their media workflows in order to generate and publish new content as rapidly as they can. Publishers can have...",
+            "headline": "Semantic image search for articles using Amazon Rekognition, Amazon SageMaker foundation models, and Amazon OpenSearch Service",
+            "articleSection": "Advanced (300)",
+            "url": "Semantic image search for articles using Amazon Rekognition, Amazon SageMaker foundation models, and Amazon OpenSearch Service"
+          },
+          {
+            "datePublished": "2023-08-03T13:03:51-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/07/26/How-to-get-started.png",
+            "bookmark": "Enhancing AWS intelligent document processing with generative AI",
+            "name": "Enhancing AWS intelligent document processing with generative AI",
+            "inLanguage": "en-US",
+            "description": "Data classification, extraction, and analysis can be challenging for organizations that deal with volumes of documents. Traditional document processing solutions are manual, expensive, error...",
+            "headline": "Enhancing AWS intelligent document processing with generative AI",
+            "articleSection": "Amazon Bedrock",
+            "url": "Enhancing AWS intelligent document processing with generative AI"
+          },
+          {
+            "datePublished": "2023-06-28T08:08:29-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/06/28/safe-image-generation.jpg",
+            "bookmark": "Safe image generation and diffusion models with Amazon AI content moderation services",
+            "name": "Safe image generation and diffusion models with Amazon AI content moderation services",
+            "inLanguage": "en-US",
+            "description": "Generative AI technology is improving rapidly, and it\u2019s now possible to generate text and images based on text input. Stable Diffusion is a text-to-image model that empowers you to create...",
+            "headline": "Safe image generation and diffusion models with Amazon AI content moderation services",
+            "articleSection": "Advanced (300)",
+            "url": "Safe image generation and diffusion models with Amazon AI content moderation services"
+          },
+          {
+            "datePublished": "2023-04-24T10:07:18-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/04/24/identify-objections.jpg",
+            "bookmark": "Identify objections in customer conversations using Amazon Comprehend to enhance customer experience without ML expertise",
+            "name": "Identify objections in customer conversations using Amazon Comprehend to enhance customer experience without ML expertise",
+            "inLanguage": "en-US",
+            "description": "According to a PWC report, 32% of retail customers churn after one negative experience, and 73% of customers say that customer experience influences their purchase decisions. In the global...",
+            "headline": "Identify objections in customer conversations using Amazon Comprehend to enhance customer experience without ML expertise",
+            "articleSection": "Advanced (300)",
+            "url": "Identify objections in customer conversations using Amazon Comprehend to enhance customer experience without ML expertise"
+          },
+          {
+            "datePublished": "2023-04-19T12:33:47-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/04/19/comprehend-custom-classifier-layout-support.jpg",
+            "bookmark": "Amazon Comprehend document classifier adds layout support for higher accuracy",
+            "name": "Amazon Comprehend document classifier adds layout support for higher accuracy",
+            "inLanguage": "en-US",
+            "description": "The ability to effectively handle and process enormous amounts of documents has become essential for enterprises in the modern world. Due to the continuous influx of information that all enterprise...",
+            "headline": "Amazon Comprehend document classifier adds layout support for higher accuracy",
+            "articleSection": "Amazon Comprehend",
+            "url": "Amazon Comprehend document classifier adds layout support for higher accuracy"
+          },
+          {
+            "datePublished": "2023-03-31T09:03:55-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/03/31/build-end-to-end-document-processing.jpg",
+            "bookmark": "Build end-to-end document processing pipelines with Amazon Textract IDP CDK Constructs",
+            "name": "Build end-to-end document processing pipelines with Amazon Textract IDP CDK Constructs",
+            "inLanguage": "en-US",
+            "description": "September 2023: This post was reviewed and updated. Intelligent document processing (IDP) with AWS helps automate information extraction from documents of different types and formats, quickly...",
+            "headline": "Build end-to-end document processing pipelines with Amazon Textract IDP CDK Constructs",
+            "articleSection": "Amazon Comprehend",
+            "url": "Build end-to-end document processing pipelines with Amazon Textract IDP CDK Constructs"
+          },
+          {
+            "datePublished": "2023-03-29T08:58:03-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/03/22/Picture5-ML-13352.png",
+            "bookmark": "How the UNDP Independent Evaluation Office is using AWS AI/ML services to enhance the use of evaluation to support progress toward the Sustainable Development Goals",
+            "name": "How the UNDP Independent Evaluation Office is using AWS AI/ML services to enhance the use of evaluation to support progress toward the Sustainable Development Goals",
+            "inLanguage": "en-US",
+            "description": "The United Nations (UN) was founded in 1945 by 51 original Member States committed to maintaining international peace and security, developing friendly relations among nations, and promoting...",
+            "headline": "How the UNDP Independent Evaluation Office is using AWS AI/ML services to enhance the use of evaluation to support progress toward the Sustainable Development Goals",
+            "articleSection": "Amazon Comprehend",
+            "url": "How the UNDP Independent Evaluation Office is using AWS AI/ML services to enhance the use of evaluation to support progress toward the Sustainable Development Goals"
+          },
+          {
+            "datePublished": "2023-03-01T07:28:11-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/02/28/simplify-continuous-learning-comprehend-flywheel.jpg",
+            "bookmark": "Simplify continuous learning of Amazon Comprehend custom models using Comprehend flywheel",
+            "name": "Simplify continuous learning of Amazon Comprehend custom models using Comprehend flywheel",
+            "inLanguage": "en-US",
+            "description": "Amazon Comprehend is a managed AI service that uses natural language processing (NLP) with ready-made intelligence to extract insights about the content of documents. It develops insights by...",
+            "headline": "Simplify continuous learning of Amazon Comprehend custom models using Comprehend flywheel",
+            "articleSection": "Advanced (300)",
+            "url": "Simplify continuous learning of Amazon Comprehend custom models using Comprehend flywheel"
+          }
+        ],
+        "metatags": [
+          {
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/13/visualize-comprehend-wordcloud.jpg",
+            "inlanguage": "en-US",
+            "viewport": "width=device-width, initial-scale=1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/13/visualize-comprehend-wordcloud.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Amazon Comprehend | AWS Machine Learning Blog",
+      "htmlTitle": "Amazon Comprehend | AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/category/artificial-intelligence/amazon-comprehend/page/2/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Nov 22, 2023 ... Build trust and safety for generative AI applications with Amazon Comprehend and LangChain. by Wrick Talukdar, Anjan Biswas, Chinmayee Rane, and Nikhil Jha\u00a0...",
+      "htmlSnippet": "Nov 22, 2023 <b>...</b> Build trust and safety for generative AI applications with Amazon Comprehend and <b>LangChain</b>. by Wrick Talukdar, Anjan Biswas, Chinmayee Rane, and Nikhil Jha&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/artificial.../2/",
+      "htmlFormattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/artificial.../2/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyLs7SCvUExll9p2UO0Zjk9VOk-4dzkkmQyHQq2kVaMzmXvooXfe3LSSY&s",
+            "width": "317",
+            "height": "159"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-11-22T06:40:50-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/22/architected-idp-solutions-part-5-1255x630.jpg",
+            "bookmark": "Build well-architected IDP solutions with a custom lens \u2013 Part 5: Cost optimization",
+            "name": "Build well-architected IDP solutions with a custom lens \u2013 Part 5: Cost optimization",
+            "inLanguage": "en-US",
+            "description": "Building a production-ready solution in the cloud involves a series of trade-off between resources, time, customer expectation, and business outcome. The AWS Well-Architected Framework helps...",
+            "headline": "Build well-architected IDP solutions with a custom lens \u2013 Part 5: Cost optimization",
+            "articleSection": "Amazon Comprehend",
+            "url": "Build well-architected IDP solutions with a custom lens \u2013 Part 5: Cost optimization"
+          },
+          {
+            "datePublished": "2023-11-22T06:40:45-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/22/architected-idp-solutions-part-6-1260x630.jpg",
+            "bookmark": "Build well-architected IDP solutions with a custom lens \u2013 Part 6: Sustainability",
+            "name": "Build well-architected IDP solutions with a custom lens \u2013 Part 6: Sustainability",
+            "inLanguage": "en-US",
+            "description": "An intelligent document processing (IDP) project typically combines optical character recognition (OCR) and natural language processing (NLP) to automatically read and understand documents....",
+            "headline": "Build well-architected IDP solutions with a custom lens \u2013 Part 6: Sustainability",
+            "articleSection": "Amazon Comprehend",
+            "url": "Build well-architected IDP solutions with a custom lens \u2013 Part 6: Sustainability"
+          },
+          {
+            "datePublished": "2023-11-15T09:28:53-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/13/ml-15724-image001-930x630.png",
+            "bookmark": "Principal Financial Group uses AWS Post Call Analytics solution to extract omnichannel customer insights",
+            "name": "Principal Financial Group uses AWS Post Call Analytics solution to extract omnichannel customer insights",
+            "inLanguage": "en-US",
+            "description": "An established financial services firm with over 140 years in business, Principal is a global investment management leader and serves more than 62 million customers around the world. Principal...",
+            "headline": "Principal Financial Group uses AWS Post Call Analytics solution to extract omnichannel customer insights",
+            "articleSection": "Amazon Bedrock",
+            "url": "Principal Financial Group uses AWS Post Call Analytics solution to extract omnichannel customer insights"
+          },
+          {
+            "datePublished": "2023-11-14T13:10:49-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/14/flag-harmful-content.jpg",
+            "bookmark": "Flag harmful content using Amazon Comprehend toxicity detection",
+            "name": "Flag harmful content using Amazon Comprehend toxicity detection",
+            "inLanguage": "en-US",
+            "description": "Online communities are driving user engagement across industries like gaming, social media, ecommerce, dating, and e-learning. Members of these online communities trust platform owners to provide...",
+            "headline": "Flag harmful content using Amazon Comprehend toxicity detection",
+            "articleSection": "Amazon Comprehend",
+            "url": "Flag harmful content using Amazon Comprehend toxicity detection"
+          },
+          {
+            "datePublished": "2023-11-10T12:39:56-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/07/ml-15084-image010-new-1153x630.png",
+            "bookmark": "Build trust and safety for generative AI applications with Amazon Comprehend and LangChain",
+            "name": "Build trust and safety for generative AI applications with Amazon Comprehend and LangChain",
+            "inLanguage": "en-US",
+            "description": "We are witnessing a rapid increase in the adoption of large language models (LLM) that power generative AI applications across industries. LLMs are capable of a variety of tasks, such as generating...",
+            "headline": "Build trust and safety for generative AI applications with Amazon Comprehend and LangChain",
+            "articleSection": "Amazon Comprehend",
+            "url": "Build trust and safety for generative AI applications with Amazon Comprehend and LangChain"
+          },
+          {
+            "datePublished": "2023-11-01T08:45:00-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/23/Second-Pass-Detection-ML-13421-825x630.png",
+            "bookmark": "How Reveal\u2019s Logikcull used Amazon Comprehend to detect and redact PII from legal documents at scale",
+            "name": "How Reveal\u2019s Logikcull used Amazon Comprehend to detect and redact PII from legal documents at scale",
+            "inLanguage": "en-US",
+            "description": "Today, personally identifiable information (PII) is everywhere. PII is in emails, slack messages, videos, PDFs, and so on. It refers to any data or information that can be used to identify...",
+            "headline": "How Reveal\u2019s Logikcull used Amazon Comprehend to detect and redact PII from legal documents at scale",
+            "articleSection": "Amazon Comprehend",
+            "url": "How Reveal\u2019s Logikcull used Amazon Comprehend to detect and redact PII from legal documents at scale"
+          },
+          {
+            "datePublished": "2023-10-19T08:57:49-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/10/11/sagemaker-pipelines.png",
+            "bookmark": "Automatically redact PII for machine learning using Amazon SageMaker Data Wrangler",
+            "name": "Automatically redact PII for machine learning using Amazon SageMaker Data Wrangler",
+            "inLanguage": "en-US",
+            "description": "Customers increasingly want to use deep learning approaches such as large language models (LLMs) to automate the extraction of data and insights. For many industries, data that is useful for...",
+            "headline": "Automatically redact PII for machine learning using Amazon SageMaker Data Wrangler",
+            "articleSection": "Amazon Comprehend",
+            "url": "Automatically redact PII for machine learning using Amazon SageMaker Data Wrangler"
+          },
+          {
+            "datePublished": "2023-10-05T09:21:48-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/14/ml-13080-image5.png",
+            "bookmark": "Improve prediction quality in custom classification models with Amazon Comprehend",
+            "name": "Improve prediction quality in custom classification models with Amazon Comprehend",
+            "inLanguage": "en-US",
+            "description": "In this post, we explain how to build and optimize a custom classification model using Amazon Comprehend. We demonstrate this using an Amazon Comprehend custom classification to build a multi-label...",
+            "headline": "Improve prediction quality in custom classification models with Amazon Comprehend",
+            "articleSection": "Amazon Comprehend",
+            "url": "Improve prediction quality in custom classification models with Amazon Comprehend"
+          },
+          {
+            "datePublished": "2023-09-19T08:23:49-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/09/08/Picture1-6-1203x630.png",
+            "bookmark": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets",
+            "name": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets",
+            "inLanguage": "en-US",
+            "description": "Multi-modal data is a valuable component of the financial industry, encompassing market, economic, customer, news and social media, and risk data. Financial organizations generate, collect,...",
+            "headline": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets",
+            "articleSection": "Amazon Bedrock",
+            "url": "Generative AI and multi-modal agents in AWS: The key to unlocking new value in financial markets"
+          }
+        ],
+        "metatags": [
+          {
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/22/architected-idp-solutions-part-5-1255x630.jpg",
+            "inlanguage": "en-US",
+            "viewport": "width=device-width, initial-scale=1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2023/11/22/architected-idp-solutions-part-5-1024x514.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Amazon Bedrock Is Now Generally Available \u2013 Build and Scale ...",
+      "htmlTitle": "Amazon Bedrock Is Now Generally Available \u2013 Build and Scale ...",
+      "link": "https://aws.amazon.com/blogs/aws/amazon-bedrock-is-now-generally-available-build-and-scale-generative-ai-applications-with-foundation-models/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Sep 28, 2023 ... You can access available FMs in Amazon Bedrock through the AWS Management Console, AWS SDKs, and open-source frameworks such as LangChain. In the Amazon\u00a0...",
+      "htmlSnippet": "Sep 28, 2023 <b>...</b> You can access available FMs in Amazon Bedrock through the AWS Management Console, AWS SDKs, and open-source frameworks such as <b>LangChain</b>. In the Amazon&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../amazon-bedrock-is-now-generally-available-bui...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../amazon-bedrock-is-now-generally-available-bui...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVS56J62ZPpMcx_p70MnHIQKh7l-0nH5K01q4n0XBez-tgAqmhHG_Hljr0&s",
+            "width": "319",
+            "height": "158"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2023-09-28T06:36:13-07:00",
+            "noopener": "Antje",
+            "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2023/07/20/Site-Merch_GenerativeAI_Blog.png",
+            "articleBody": "Update October 10, 2023 \u2014 Amazon Bedrock is now available in 3 regions globally: US East (N. Virginia), US West (Oregon), and Asia Pacific (Tokyo). This April, we announced Amazon Bedrock...",
+            "name": "Amazon Bedrock Is Now Generally Available \u2013 Build and Scale Generative AI Applications with Foundation Models",
+            "inLanguage": "en-US",
+            "noreferrer": "Antje",
+            "headline": "Amazon Bedrock Is Now Generally Available \u2013 Build and Scale Generative AI Applications with Foundation Models",
+            "articleSection": "Amazon Bedrock",
+            "url": "https://aws.amazon.com/blogs/aws/amazon-bedrock-is-now-generally-available-build-and-scale-generative-ai-applications-with-foundation-models/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2023/07/20/Site-Merch_GenerativeAI_Blog.png",
+            "image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2023/07/20/Site-Merch_GenerativeAI_Blog.png",
+            "og:type": "article",
+            "og:image:width": "374",
+            "article:section": "Amazon Bedrock",
+            "article:published_time": "2023-09-28T06:36:13-07:00",
+            "twitter:card": "summary_large_image",
+            "twitter:title": "Amazon Bedrock Is Now Generally Available \u2013 Build and Scale Generative AI Applications with Foundation Models | Amazon Web Services",
+            "og:site_name": "Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Amazon Bedrock Is Now Generally Available \u2013 Build and Scale Generative AI Applications with Foundation Models | Amazon Web Services",
+            "og:image:height": "186",
+            "og:updated_time": "2023-10-10T16:14:37-07:00",
+            "og:description": "Update October 10, 2023 \u2014 Amazon Bedrock is now available in 3 regions globally: US East (N. Virginia), US West (Oregon), and Asia Pacific (Tokyo). This April, we announced Amazon Bedrock as part of a set of new tools for building with generative AI on AWS. Amazon Bedrock is a fully managed service that offers [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2023/07/20/Site-Merch_GenerativeAI_Blog.png",
+            "article:tag": "Amazon Bedrock",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2023-10-10T16:14:37-07:00",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Update October 10, 2023 \u2014 Amazon Bedrock is now available in 3 regions globally: US East (N. Virginia), US West (Oregon), and Asia Pacific (Tokyo). This April, we announced Amazon Bedrock as part of a set of new tools for building with generative AI on AWS. Amazon Bedrock is a fully managed service that offers [\u2026]",
+            "og:locale": "en_US",
+            "og:url": "https://aws.amazon.com/blogs/aws/amazon-bedrock-is-now-generally-available-build-and-scale-generative-ai-applications-with-foundation-models/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2023/07/20/Site-Merch_GenerativeAI_Blog.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Amazon Lex | AWS Machine Learning Blog",
+      "htmlTitle": "Amazon Lex | AWS Machine Learning Blog",
+      "link": "https://aws.amazon.com/blogs/machine-learning/category/artificial-intelligence/amazon-lex/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Jun 20, 2024 ... Create a next generation chat assistant with Amazon Bedrock, Amazon Connect, Amazon Lex, LangChain, and WhatsApp. by Kenton Blacutt, Harrison Chase, Erick\u00a0...",
+      "htmlSnippet": "Jun 20, 2024 <b>...</b> Create a next generation chat assistant with Amazon Bedrock, Amazon Connect, Amazon Lex, <b>LangChain</b>, and WhatsApp. by Kenton Blacutt, Harrison Chase, Erick&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/.../amazon-lex/",
+      "htmlFormattedUrl": "https://aws.amazon.com/blogs/machine-learning/category/.../amazon-lex/",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY0JJqgk08RFUCk8Vcar-SToXOhQIINRGJQsl_iD06vOawvBKcDcUJ6KI&s",
+            "width": "320",
+            "height": "158"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2025-01-23T08:50:06-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2025/01/10/diagram-1260x621.png",
+            "bookmark": "Enhance your customer\u2019s omnichannel experience with Amazon Bedrock and Amazon Lex",
+            "name": "Enhance your customer\u2019s omnichannel experience with Amazon Bedrock and Amazon Lex",
+            "inLanguage": "en-US",
+            "description": "In this post, we show you how to set up Amazon Lex for an omnichannel chatbot experience and Amazon Bedrock to be your secondary validation layer. This allows your customers to potentially...",
+            "headline": "Enhance your customer\u2019s omnichannel experience with Amazon Bedrock and Amazon Lex",
+            "articleSection": "Amazon Bedrock",
+            "url": "Enhance your customer\u2019s omnichannel experience with Amazon Bedrock and Amazon Lex"
+          },
+          {
+            "datePublished": "2025-01-21T12:10:55-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/09/05/Screenshot-2024-09-05-at-9.52.41\u202fAM-1120x630.png",
+            "bookmark": "Enabling generative AI self-service using Amazon Lex, Amazon Bedrock, and ServiceNow",
+            "name": "Enabling generative AI self-service using Amazon Lex, Amazon Bedrock, and ServiceNow",
+            "inLanguage": "en-US",
+            "description": "In this post, we show how you can integrate Amazon Lex with Amazon Bedrock Knowledge Bases and ServiceNow to provide 24/7 automated support and self-service options.",
+            "headline": "Enabling generative AI self-service using Amazon Lex, Amazon Bedrock, and ServiceNow",
+            "articleSection": "Advanced (300)",
+            "url": "Enabling generative AI self-service using Amazon Lex, Amazon Bedrock, and ServiceNow"
+          },
+          {
+            "datePublished": "2024-12-23T06:06:37-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/12/23/featured-images-ML-14790-1120x630.jpg",
+            "bookmark": "Using transcription confidence scores to improve slot filling in Amazon Lex",
+            "name": "Using transcription confidence scores to improve slot filling in Amazon Lex",
+            "inLanguage": "en-US",
+            "description": "When building voice-enabled chatbots with Amazon Lex, one of the biggest challenges is accurately capturing user speech input for slot values. Transcription confidence scores can help ensure...",
+            "headline": "Using transcription confidence scores to improve slot filling in Amazon Lex",
+            "articleSection": "Amazon Lex",
+            "url": "Using transcription confidence scores to improve slot filling in Amazon Lex"
+          },
+          {
+            "datePublished": "2024-10-30T08:19:24-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/10/30/multi-region-resiliency-lex-1120x630.jpg",
+            "bookmark": "Achieve multi-Region resiliency for your conversational AI chatbots with Amazon Lex",
+            "name": "Achieve multi-Region resiliency for your conversational AI chatbots with Amazon Lex",
+            "inLanguage": "en-US",
+            "description": "Global Resiliency is a new Amazon Lex capability that enables near real-time replication of your Amazon Lex V2 bots in a second AWS Region. When you activate this feature, all resources, versions,...",
+            "headline": "Achieve multi-Region resiliency for your conversational AI chatbots with Amazon Lex",
+            "articleSection": "Amazon Connect",
+            "url": "Achieve multi-Region resiliency for your conversational AI chatbots with Amazon Lex"
+          },
+          {
+            "datePublished": "2024-10-23T10:46:57-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/10/23/Screenshot-2024-10-23-at-10.49.46\u202fAM-1126x630.png",
+            "bookmark": "Create a next generation chat assistant with Amazon Bedrock, Amazon Connect, Amazon Lex, LangChain, and WhatsApp",
+            "name": "Create a next generation chat assistant with Amazon Bedrock, Amazon Connect, Amazon Lex, LangChain, and WhatsApp",
+            "inLanguage": "en-US",
+            "description": "In this post, we demonstrate how to deploy a contextual AI assistant. We build a solution which provides users with a familiar and convenient interface using Amazon Bedrock Knowledge Bases,...",
+            "headline": "Create a next generation chat assistant with Amazon Bedrock, Amazon Connect, Amazon Lex, LangChain, and WhatsApp",
+            "articleSection": "Amazon Bedrock",
+            "url": "Create a next generation chat assistant with Amazon Bedrock, Amazon Connect, Amazon Lex, LangChain, and WhatsApp"
+          },
+          {
+            "datePublished": "2024-07-25T09:47:11-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/07/25/ML-16716-Manual-testing-a-conversational-agent.jpg",
+            "bookmark": "Evaluate conversational AI agents with Amazon Bedrock",
+            "name": "Evaluate conversational AI agents with Amazon Bedrock",
+            "inLanguage": "en-US",
+            "description": "As conversational artificial intelligence (AI) agents gain traction across industries, providing reliability and consistency is crucial for delivering seamless and trustworthy user experiences....",
+            "headline": "Evaluate conversational AI agents with Amazon Bedrock",
+            "articleSection": "Advanced (300)",
+            "url": "Evaluate conversational AI agents with Amazon Bedrock"
+          },
+          {
+            "datePublished": "2024-07-23T12:01:37-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/07/23/detect-and-protect-1121x630.jpg",
+            "bookmark": "Detect and protect sensitive data with Amazon Lex and Amazon CloudWatch Logs",
+            "name": "Detect and protect sensitive data with Amazon Lex and Amazon CloudWatch Logs",
+            "inLanguage": "en-US",
+            "description": "In today\u2019s digital landscape, the protection of personally identifiable information (PII) is not just a regulatory requirement, but a cornerstone of consumer trust and business integrity....",
+            "headline": "Detect and protect sensitive data with Amazon Lex and Amazon CloudWatch Logs",
+            "articleSection": "Amazon CloudWatch",
+            "url": "Detect and protect sensitive data with Amazon Lex and Amazon CloudWatch Logs"
+          },
+          {
+            "datePublished": "2024-07-01T10:57:30-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/26/GenAI-RAG-Arch-LexQnA-latest-945x630.png",
+            "bookmark": "Build a self-service digital assistant using Amazon Lex and Amazon Bedrock Knowledge Bases",
+            "name": "Build a self-service digital assistant using Amazon Lex and Amazon Bedrock Knowledge Bases",
+            "inLanguage": "en-US",
+            "description": "Organizations strive to implement efficient, scalable, cost-effective, and automated customer support solutions without compromising the customer experience. Generative artificial intelligence...",
+            "headline": "Build a self-service digital assistant using Amazon Lex and Amazon Bedrock Knowledge Bases",
+            "articleSection": "Advanced (300)",
+            "url": "Build a self-service digital assistant using Amazon Lex and Amazon Bedrock Knowledge Bases"
+          },
+          {
+            "datePublished": "2024-06-24T12:08:54-08:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2024/06/24/implement-exact-match.jpg",
+            "bookmark": "Implement exact match with Amazon Lex QnAIntent",
+            "name": "Implement exact match with Amazon Lex QnAIntent",
+            "inLanguage": "en-US",
+            "description": "This post is a continuation of Creating Natural Conversations with Amazon Lex QnAIntent and Amazon Bedrock Knowledge Base. In summary, we explored new capabilities available through Amazon...",
+            "headline": "Implement exact match with Amazon Lex QnAIntent",
+            "articleSection": "Amazon Bedrock",
+            "url": "Implement exact match with Amazon Lex QnAIntent"
+          }
+        ],
+        "metatags": [
+          {
+            "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2025/01/10/diagram-1260x621.png",
+            "inlanguage": "en-US",
+            "viewport": "width=device-width, initial-scale=1"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2025/01/10/diagram-1024x505.png"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "customsearch#result",
+      "title": "Exploring real-time streaming for generative AI Applications | AWS ...",
+      "htmlTitle": "Exploring real-time streaming for generative AI Applications | AWS ...",
+      "link": "https://aws.amazon.com/blogs/big-data/exploring-real-time-streaming-for-generative-ai-applications/",
+      "displayLink": "aws.amazon.com",
+      "snippet": "Mar 25, 2024 ... Furthermore, you can use libraries such as LangChain to integrate with these endpoints. Building a batch process can help you convert your knowledge base\u00a0...",
+      "htmlSnippet": "Mar 25, 2024 <b>...</b> Furthermore, you can use libraries such as <b>LangChain</b> to integrate with these endpoints. Building a batch process can help you convert your knowledge base&nbsp;...",
+      "formattedUrl": "https://aws.amazon.com/.../exploring-real-time-streaming-for-generative-ai-...",
+      "htmlFormattedUrl": "https://aws.amazon.com/.../exploring-real-time-streaming-for-generative-ai-...",
+      "pagemap": {
+        "cse_thumbnail": [
+          {
+            "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ4-tN4q9o68C97Mw8PM0gmmTzR1asO1hNEIsGuGlFTqnlwqHEO2jk7ww&s",
+            "width": "297",
+            "height": "169"
+          }
+        ],
+        "TechArticle": [
+          {
+            "datePublished": "2024-03-25T10:21:20-07:00",
+            "noopener": "generative AI",
+            "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/bdb-4022-image001.jpg",
+            "articleBody": "Foundation models (FMs) are large machine learning (ML) models trained on a broad spectrum of unlabeled and generalized datasets. FMs, as the name suggests, provide the foundation to build...",
+            "name": "Exploring real-time streaming for generative AI Applications",
+            "inLanguage": "en-US",
+            "headline": "Exploring real-time streaming for generative AI Applications",
+            "articleSection": "Amazon Data Firehose",
+            "url": "https://aws.amazon.com/blogs/big-data/exploring-real-time-streaming-for-generative-ai-applications/"
+          }
+        ],
+        "metatags": [
+          {
+            "og:image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/bdb-4022-image001.jpg",
+            "og:image:width": "596",
+            "article:published_time": "2024-03-25T10:21:20-07:00",
+            "twitter:card": "summary_large_image",
+            "og:site_name": "Amazon Web Services",
+            "og:description": "Foundation models (FMs) are large machine learning (ML) models trained on a broad spectrum of unlabeled and generalized datasets. FMs, as the name suggests, provide the foundation to build more specialized downstream applications, and are unique in their adaptability. They can perform a wide range of different tasks, such as natural language processing, classifying images, [\u2026]",
+            "article:publisher": "https://www.facebook.com/amazonwebservices",
+            "twitter:image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/bdb-4022-image001.jpg",
+            "bp-token-api": "https://auth.aws.amazon.com",
+            "twitter:site": "@awscloud",
+            "article:modified_time": "2024-03-25T10:21:20-07:00",
+            "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/bdb-4022-image001.jpg",
+            "og:type": "article",
+            "article:section": "Amazon Data Firehose",
+            "twitter:title": "Exploring real-time streaming for generative AI Applications | Amazon Web Services",
+            "twitter:domain": "https://aws.amazon.com/blogs/",
+            "inlanguage": "en-US",
+            "og:title": "Exploring real-time streaming for generative AI Applications | Amazon Web Services",
+            "og:image:height": "340",
+            "og:updated_time": "2024-03-25T10:21:20-07:00",
+            "article:tag": "Amazon Data Firehose",
+            "bp-app-id": "awt-prod",
+            "viewport": "width=device-width, initial-scale=1",
+            "twitter:description": "Foundation models (FMs) are large machine learning (ML) models trained on a broad spectrum of unlabeled and generalized datasets. FMs, as the name suggests, provide the foundation to build more specialized downstream applications, and are unique in their adaptability. They can perform a wide range of different tasks, such as natural language processing, classifying images, [\u2026]",
+            "og:locale": "en_US",
+            "bp-token-cookie-key": "awsm-session",
+            "og:url": "https://aws.amazon.com/blogs/big-data/exploring-real-time-streaming-for-generative-ai-applications/"
+          }
+        ],
+        "cse_image": [
+          {
+            "src": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2024/03/25/bdb-4022-image001.jpg"
+          }
+        ]
+      }
+    }
+  ]
+}
